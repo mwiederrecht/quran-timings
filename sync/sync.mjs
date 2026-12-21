@@ -44,10 +44,14 @@ const bump = (v, part) => {
 const srcCommit = execFileSync("git", ["-C", SOURCE, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
 const snap = mkdtempSync(join(tmpdir(), "qt-sync-"));
 const tarPath = join(snap, "src.tar");
+// letters/ (beta) only when some are committed: git archive fails on a pathspec that matches nothing
+const hasLetterFiles = execFileSync("git", ["-C", SOURCE, "ls-tree", "-r", "--name-only", "HEAD", "data/timings"],
+  { encoding: "utf8", maxBuffer: 1 << 28 }).split("\n").some((f) => /\/letters\/\d{3}\.json$/.test(f));
 execFileSync("git", ["-C", SOURCE, "archive", "--format=tar", "-o", tarPath, "HEAD", "--",
   ":(glob)data/timings/*/recording.json", ":(glob)data/timings/*/qf/*.json",
   ":(glob)data/timings/*/audio_manifest.json", ":(glob)data/timings/*/checks.json",
-  ":(glob)data/timings/*/run_log.jsonl"], { stdio: "inherit" });
+  ":(glob)data/timings/*/run_log.jsonl", ...(hasLetterFiles ? [":(glob)data/timings/*/letters/*.json"] : [])],
+  { stdio: "inherit" });
 execFileSync("tar", ["-xf", "src.tar"], { cwd: snap });
 const TIM = join(snap, "data", "timings");
 
@@ -131,6 +135,40 @@ function convertSurah(qf, man, id, n, flags) {
   return out;
 }
 
+/**
+ * Letter timings (beta) for one surah, fitted to the published words: the ayahs and word segments
+ * must match one for one (same positions in the same order), or the surah gets no letters.
+ * First letter starts at the word's start, last ends at its end, each letter ends where the next starts.
+ */
+function convertLetters(L, s) {
+  if (!L || !Array.isArray(L.ayahs)) return null;
+  const byAyah = new Map(L.ayahs.map((a) => [a.ayah, a]));
+  const ayahs = [];
+  for (const a of s.ayahs) {
+    const la = byAyah.get(a.ayah);
+    if (!la || la.words.length !== a.words.length) return null;
+    const words = [];
+    for (let i = 0; i < a.words.length; i++) {
+      const [pos, ws, we] = a.words[i];
+      const lw = la.words[i];
+      if (lw.position !== pos || !lw.letters.length) return null;
+      const st = [];
+      for (const [idx, t0] of lw.letters) {
+        const t = st.length ? Math.min(Math.max(t0, st[st.length - 1][1] + 1), we - 1) : ws;
+        if (st.length && t <= st[st.length - 1][1]) continue;
+        st.push([idx, t]);
+      }
+      const letters = st.map(([idx, t], k) => [idx, t, k + 1 < st.length ? st[k + 1][1] : we]);
+      const w = { position: pos, letters };
+      if (lw.approx?.length) w.approx = lw.approx.filter((x) => st.some(([idx]) => idx === x));
+      if (w.approx && !w.approx.length) delete w.approx;
+      words.push(w);
+    }
+    ayahs.push({ ayah: a.ayah, words });
+  }
+  return { letters_version: L.version || "beta", ayahs };
+}
+
 // ------------------------------------------------------------- 3. walk the source
 const prevIndex = readJSON(join(V1, "index.json"), { recordings: [] });
 const changes = [];
@@ -171,7 +209,8 @@ for (const slug of slugs.sort()) {
     if (!p) added.push(n); else if (p.hash !== hash) changed.push(n);
     const nWords = s.ayahs.reduce((a, v) => a + new Set(v.words.map((w) => w[0])).size, 0);
     words += nWords;
-    surahs.push({ s, hash, n, nWords, fit: c.fit_median ?? null });
+    const letters = convertLetters(readJSON(join(dir, "letters", f)), s);
+    surahs.push({ s, hash, n, nWords, fit: c.fit_median ?? null, letters });
   }
   if (!surahs.length) { skipped[slug] = "no surahs"; continue; }
 
@@ -228,20 +267,25 @@ for (const slug of slugs.sort()) {
       words: x.nWords,
       fit_median: x.fit,
       flags: x.s.flags,
+      ...(x.letters ? { has_letters: true } : {}),
       hash: x.hash,
-      version: prevHashes[x.n] && prevHashes[x.n].hash === x.hash ? prevHashes[x.n].version : null,
+      version: prevHashes[x.n] && prevHashes[x.n].hash === x.hash && (!x.letters || prevHashes[x.n].has_letters)
+        ? prevHashes[x.n].version : null,
     })),
   };
+  const lettersNew = surahs.filter((x) => x.letters && !prevHashes[x.n]?.has_letters && prevHashes[x.n]).map((x) => x.n);
+  if (surahs.some((x) => x.letters)) record.has_letters = true;
 
   // versioning
   let note = null;
   if (!prev) {
     record.version = "1.0.0";
     note = `First published: ${surahs.length} surahs.`;
-  } else if (added.length || changed.length) {
+  } else if (added.length || changed.length || lettersNew.length) {
     record.version = bump(prev.version, "minor");
     note = [added.length && `${added.length} surahs added (${added.join(", ")})`,
-            changed.length && `${changed.length} surahs re-aligned (${changed.join(", ")})`].filter(Boolean).join("; ") + ".";
+            changed.length && `${changed.length} surahs re-aligned (${changed.join(", ")})`,
+            lettersNew.length && `letter timings (beta) added for ${lettersNew.length} surahs`].filter(Boolean).join("; ") + ".";
   } else {
     const strip = (r) => JSON.stringify({ ...r, version: 0, updated: 0, changelog: 0, method: { ...r.method, source_commit: 0 } });
     if (strip({ ...record, surahs: record.surahs.map((s) => ({ ...s, version: s.version || prevHashes[s.surah]?.version })) }) !== strip(prev)) {
@@ -271,6 +315,13 @@ if (!DRY) {
     for (const x of surahs) {
       const v = record.surahs.find((s) => s.surah === x.n).version;
       writeJSON(join(V1, "recordings", record.id, "surahs", `${x.n}.json`), { ...x.s, version: v });
+      if (x.letters) {
+        writeJSON(join(V1, "recordings", record.id, "surahs", String(x.n), "letters.json"),
+          { recording: record.id, surah: x.n, version: v, letters_version: x.letters.letters_version, beta: true,
+            audio: { url: x.s.audio.url, bytes: x.s.audio.bytes, sha256: x.s.audio.sha256, duration_ms: x.s.audio.duration_ms },
+            format: "letters: [index, start_ms, end_ms]; index = 0-based base letter (Unicode Lo) in the word's Uthmani spelling; see API.md",
+            ayahs: x.letters.ayahs });
+      }
     }
   }
   // ayah-level files: small, for players that only need ayah starts and ends
@@ -347,6 +398,7 @@ if (!DRY) {
       surah_ayahs: "recordings/{id}/surahs/{n}/ayahs.json",
       recording_ayahs: "recordings/{id}/ayahs.json",
       surah_ayahs_all_recordings: "surahs/{n}/ayahs.json",
+      ...(recs.some((r) => r.has_letters) ? { letters: "recordings/{id}/surahs/{n}/letters.json (beta)" } : {}),
       exports: "export/{id}/{n}/{words.vtt|ayahs.vtt|words.srt|ayahs.srt|lyrics.lrc|qf.json|tanzil.txt}",
       bundle: "recordings/{id}/bundle.json",
       who_covers_surah: "surahs/{n}.json",
