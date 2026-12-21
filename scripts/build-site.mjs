@@ -167,7 +167,7 @@ write("index.html", page({
 <section class="card" aria-labelledby="c-timings">
 <h3 id="c-timings">Quran Timings Library <span class="tag">new</span></h3>
 <p>Word-by-word and ayah timings for whole-surah recitations: ${statsLine}. A free static JSON API, an npm client, and subtitles (VTT, SRT, LRC) for video makers. Every timing is tied to the publisher's exact audio file.</p>
-<div class="links"><a href="/timings/">Docs and live demo</a><a href="/timings/api/">API</a><a href="${GH}">GitHub</a></div>
+<div class="links"><a href="/timings/">Docs and live demo</a><a href="/timings/api/">API</a><a href="https://www.npmjs.com/package/quran-timings">npm</a><a href="${GH}">GitHub</a></div>
 </section>
 <section class="card" aria-labelledby="c-ghunna">
 <h3 id="c-ghunna">ghunna</h3>
@@ -224,7 +224,7 @@ write("ar/index.html", page({
 <section class="card" aria-labelledby="a-timings">
 <h3 id="a-timings">مكتبة توقيتات التلاوة <span class="tag">جديد</span></h3>
 <p>توقيت كل كلمة وكل آية في تلاوات السور كاملة: ${fmt(C.recordings)} تسجيلًا لـ${fmt(C.reciters)} قارئًا، و${fmt(C.words_timed)} كلمة موقَّتة. واجهة برمجية مجانية بملفات JSON، وحزمة npm، وملفات ترجمة (VTT وSRT وLRC) لصانعي المقاطع. كل توقيت مربوط بملف الصوت الأصلي عند ناشره.</p>
-<div class="links"><a href="/timings/" lang="en">Docs</a><a href="/timings/#demo">جرّبها الآن</a><a href="${GH}">GitHub</a></div>
+<div class="links"><a href="/timings/" lang="en">Docs</a><a href="/timings/#demo">جرّبها الآن</a><a href="https://www.npmjs.com/package/quran-timings">npm</a><a href="${GH}">GitHub</a></div>
 </section>
 <section class="card" aria-labelledby="a-ghunna">
 <h3 id="a-ghunna">غُنّة (ghunna)</h3>
