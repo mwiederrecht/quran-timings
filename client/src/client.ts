@@ -76,14 +76,14 @@ export function createClient(opts: ClientOptions = {}): Client {
     getRecordings: () => get<{ recordings: RecordingSummary[] }>("recordings.json").then((r) => r.recordings),
     getReciters: () => get<{ reciters: (Name & { recordings: string[] })[] }>("reciters.json").then((r) => r.reciters),
     getRecording: (id) => get<Recording>(`recordings/${enc(id)}.json`),
-    getSurahTimings: (id, n) => { checkSurah(n); return get<SurahTimings>(`recordings/${enc(id)}/surahs/${n}.json`); },
+    getSurahTimings: async (id, n) => { checkSurah(n); return get<SurahTimings>(`recordings/${enc(id)}/surahs/${n}.json`); },
     async getAyahTimings(id, n, a) {
       const t = await client.getSurahTimings(id, n);
       const x = t.ayahs.find((v) => v.ayah === a);
       if (!x) throw new TimingsError(`No ayah ${n}:${a} in ${id}`, 404);
       return x;
     },
-    getSurahCoverage: (n) => { checkSurah(n); return get<SurahCoverage>(`surahs/${n}.json`); },
+    getSurahCoverage: async (n) => { checkSurah(n); return get<SurahCoverage>(`surahs/${n}.json`); },
     async lookup(q) {
       const L = await get<Lookup>("lookup.json");
       if (q.mp3quranMoshaf != null) return L.mp3quran_moshaf[String(q.mp3quranMoshaf)] ?? null;

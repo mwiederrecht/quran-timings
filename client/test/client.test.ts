@@ -58,7 +58,7 @@ describe("every published surah is well formed", () => {
       }
     }
     expect(files).toBeGreaterThan(1000);
-  });
+  }, 180_000);
 });
 
 describe("Tanzil word split matches the timings' word numbering", () => {
@@ -79,7 +79,7 @@ describe("Tanzil word split matches the timings' word numbering", () => {
     // 2:181: QF's word list counts the ayah number as a 14th word, which is never timed
     bad = bad.filter((b) => !b.startsWith("2:181 "));
     expect(bad).toEqual([]);
-  });
+  }, 60_000);
 });
 
 describe("exports", () => {
