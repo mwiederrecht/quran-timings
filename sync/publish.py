@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "logs" / "publish.log"
 LOCK = ROOT / "logs" / "publish.lock"
 MAC_DIR = "~/AgentJobs/timings-library"
-LIVE = os.environ.get("QT_LIVE", "https://quran-software.pages.dev/timings/v1/index.json")
+LIVE = os.environ.get("QT_LIVE", "https://quran.software/timings/v1/index.json")
 NOWIN = 0x08000000 if os.name == "nt" else 0  # CREATE_NO_WINDOW: no console pops up
 sys.path.insert(0, r"C:\Users\Owner\Scripts\secrets")
 
@@ -110,7 +110,7 @@ def main():
         log(f"release {tag}: {len(zips)} zips")
 
         # verify live
-        for _ in range(10):
+        for _ in range(14):  # the API's edge copy lives up to 5 minutes
             try:
                 live = json.load(urllib.request.urlopen(LIVE + f"?t={int(time.time())}", timeout=30))
                 if live.get("source_commit", "")[:7] == summary["source"]:

@@ -140,8 +140,8 @@ recitations* (v1) [Data set]. https://quran.software/timings · see [CITATION.cf
 - `scripts/build-site.mjs`: builds quran.software (hub, docs, demo, catalogue, API files) into `dist/`.
 - `scripts/release.mjs`: zips per recording (JSON + CSV) for GitHub releases.
 - `sync/publish.py`: the scheduled job (every 6 hours): sync, commit, push, build and deploy, release zips.
-- `scripts/mac-deploy.sh`: builds the site and deploys it to Cloudflare Pages.
-- `functions/`: Cloudflare Pages Functions for the generated endpoints (ayahs, subtitles, QF shape).
+- `scripts/mac-deploy.sh`: builds the site, uploads the API files to R2 (`scripts/r2-sync.mjs`) and deploys the site to Cloudflare Pages.
+- `functions/`: Cloudflare Pages Functions: the API files from R2 (`timings/v1/[[path]].ts`) and the generated endpoints (ayahs, subtitles, QF shape).
 - `client/`: the npm package `quran-timings`.
 
 Part of [quran.software](https://quran.software): open tools and data for Quran apps.

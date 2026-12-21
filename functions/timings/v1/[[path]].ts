@@ -25,12 +25,16 @@ export const onRequest = async ({ request, env, params, waitUntil }: Ctx) => {
   const cache = (caches as any).default as Cache;
   const cacheKey = new Request(new URL(request.url).origin + new URL(request.url).pathname, { method: "GET" });
   let res = await cache.match(cacheKey);
-  if (!res) {
+  if (res) { res = new Response(res.body, res); res.headers.set("cache-control", base["cache-control"]); }
+  else {
     const obj = await env.DATA.get("v1/" + path);
     if (!obj) return notFound();
     const ext = path.split(".").pop() || "";
     res = new Response(obj.body, { headers: { ...base, "content-type": obj.httpMetadata?.contentType || types[ext] || "application/octet-stream", etag: obj.httpEtag } });
-    waitUntil(cache.put(cacheKey, res.clone()));
+    // the edge keeps its copy 5 minutes (so a publish shows within 5 minutes); browsers keep theirs an hour
+    const edge = new Response(res.clone().body, res);
+    edge.headers.set("cache-control", "public, max-age=300");
+    waitUntil(cache.put(cacheKey, edge));
   }
   const etag = res.headers.get("etag");
   if (etag && request.headers.get("if-none-match") === etag) return new Response(null, { status: 304, headers: { ...base, etag } });

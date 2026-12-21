@@ -274,9 +274,9 @@ when a problem is found, and the changelog says why.
 
 ## Why it is built this way
 
-- **Static files first.** Apps need the same few thousand files over and over. Static JSON on a
-  CDN is fast everywhere, costs nothing to run, cannot go down for lack of a server, and can be
-  mirrored by anyone (jsDelivr, a copy of the repository, your own bucket).
+- **Plain files first.** Apps need the same few thousand files over and over. Plain JSON files
+  (kept in Cloudflare R2 and served from Cloudflare's edge cache) are fast everywhere, cheap to
+  run, and can be mirrored by anyone (jsDelivr, a copy of the repository, your own bucket).
 - **One file per recording per surah.** That is the unit a player loads: one audio file, one
   timing file. Surahs are small (Al-Baqarah is about 150 kB, 40 kB gzipped). Ayah endpoints
   exist for hifz tools that want one ayah, but they are cut from the surah file.
@@ -284,7 +284,7 @@ when a problem is found, and the changelog says why.
   encode and played on another. Each surah names its file, its size and its SHA-256.
 - **Words as `[position, start, end]`.** The same triple Quran Foundation uses, so existing
   code reads it, and compact (a whole recording is about 2 MB).
-- **Generated endpoints apart.** Subtitles, other formats and single ayahs are cut from the surah file on request, under their own prefixes (`export/`, `ayah/`), so the static files never wait on code.
+- **Generated endpoints apart.** Subtitles, other formats and single ayahs are cut from the surah file on request, under their own prefixes (`export/`, `ayah/`); everything else is a file served as it is.
 - **Exports for people who do not write code.** Video and reel makers need `.srt`/`.vtt` in a
   subtitle editor, not JSON.
 - **Ids you already have.** Apps already store mp3quran.net, quran.com and QUL ids; `lookup.json`
