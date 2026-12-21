@@ -73,8 +73,8 @@ async function load() {
       frag.append(m, " ");
     }
     box.replaceChildren(frag);
-    const base = `${API}recordings/${id}/surahs/${n}`;
-    dl.innerHTML = `Download this surah: <a href="${base}.json">JSON</a> · <a href="${base}/words.vtt">words.vtt</a> · <a href="${base}/ayahs.vtt">ayahs.vtt</a> · <a href="${base}/words.srt">words.srt</a> · <a href="${base}/lyrics.lrc">lyrics.lrc</a> · <a href="${base}/qf.json">QF shape</a>` +
+    const ex = `${API}export/${id}/${n}`;
+    dl.innerHTML = `Download this surah: <a href="${API}recordings/${id}/surahs/${n}.json">JSON</a> · <a href="${ex}/words.vtt">words.vtt</a> · <a href="${ex}/ayahs.vtt">ayahs.vtt</a> · <a href="${ex}/words.srt">words.srt</a> · <a href="${ex}/lyrics.lrc">lyrics.lrc</a> · <a href="${ex}/qf.json">QF shape</a>` +
       (t.flags.length ? `<br><span class="muted">Automatic checks flagged this surah: ${t.flags.join("; ")}.</span>` : "");
     now.textContent = "Press play, or click a word.";
     history.replaceState(null, "", `?r=${id}&s=${n}#demo`);

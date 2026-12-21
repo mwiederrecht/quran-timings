@@ -21,12 +21,12 @@ mirror; the generated endpoints (marked *generated* below) are on quran.software
 | Reciters (people), each with their recordings | `reciters.json` | |
 | One recording: metadata, quality, changelog, every surah's audio file and hash | `recordings/{id}.json` | |
 | **One surah: audio file + ayah and word timings** | `recordings/{id}/surahs/{n}.json` | |
-| One ayah | `recordings/{id}/surahs/{n}/ayahs/{a}.json` | generated |
-| WebVTT subtitles, one cue per word / per ayah | `recordings/{id}/surahs/{n}/words.vtt`, `.../ayahs.vtt` | generated |
-| SubRip subtitles | `recordings/{id}/surahs/{n}/words.srt`, `.../ayahs.srt` | generated |
-| LRC lyrics, word-tagged, one line per ayah | `recordings/{id}/surahs/{n}/lyrics.lrc` | generated |
-| The same surah in Quran Foundation's `chapter_recitations` shape | `recordings/{id}/surahs/{n}/qf.json` | generated |
-| Tanzil timing file (one ayah start per line) | `recordings/{id}/surahs/{n}/tanzil.txt` | generated |
+| One ayah | `ayah/{id}/{n}/{a}.json` | generated |
+| WebVTT subtitles, one cue per word / per ayah | `export/{id}/{n}/words.vtt`, `export/{id}/{n}/ayahs.vtt` | generated |
+| SubRip subtitles | `export/{id}/{n}/words.srt`, `export/{id}/{n}/ayahs.srt` | generated |
+| LRC lyrics, word-tagged, one line per ayah | `export/{id}/{n}/lyrics.lrc` | generated |
+| The same surah in Quran Foundation's `chapter_recitations` shape | `export/{id}/{n}/qf.json` | generated |
+| Tanzil timing file (one ayah start per line) | `export/{id}/{n}/tanzil.txt` | generated |
 | A whole recording in one file, for offline use | `recordings/{id}/bundle.json` | quran.software only |
 | Which recordings cover surah n | `surahs/{n}.json` | |
 | Find a recording from an mp3quran.net moshaf id, a QF or QUL recitation id, or an audio URL | `lookup.json` | |
@@ -158,6 +158,7 @@ when a problem is found, and the changelog says why.
   encode and played on another. Each surah names its file, its size and its SHA-256.
 - **Words as `[position, start, end]`.** The same triple Quran Foundation uses, so existing
   code reads it, and compact (a whole recording is about 2 MB).
+- **Generated endpoints apart.** Subtitles, other formats and single ayahs are cut from the surah file on request, under their own prefixes (`export/`, `ayah/`), so the static files never wait on code.
 - **Exports for people who do not write code.** Video and reel makers need `.srt`/`.vtt` in a
   subtitle editor, not JSON.
 - **Ids you already have.** Apps already store mp3quran.net, quran.com and QUL ids; `lookup.json`

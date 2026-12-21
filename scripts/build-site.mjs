@@ -304,9 +304,9 @@ audio.play();</code></pre>
 <h3>Swift, Kotlin, Dart, Python</h3>
 <p>There is nothing to install: it is plain JSON over HTTPS with open CORS. Fetch the surah file, decode <code>ayahs[].words</code> as arrays of three integers, and binary-search the start times against your player's position. To ship it inside an app, download <code>recordings/{id}/bundle.json</code> (one recording, every surah) or a zip from the <a href="${GH}/releases/latest">releases page</a>.</p>
 <h3>Video, reels and subtitles</h3>
-<p>Every surah has ready-made subtitle files with the Arabic words: <code>words.vtt</code> (one cue per word, for karaoke-style captions), <code>ayahs.srt</code> (one per ayah), <code>lyrics.lrc</code> (word-tagged lyrics). Pick a recording and surah in the demo above and use the download links, or see the <a href="/timings/api/">API</a>. Use the publisher's own audio file: another copy may be cut differently.</p>
+<p>Every surah has ready-made subtitle files with the Arabic words, at <code>export/{id}/{n}/…</code>: <code>words.vtt</code> (one cue per word, for karaoke-style captions), <code>ayahs.srt</code> (one per ayah), <code>lyrics.lrc</code> (word-tagged lyrics). Pick a recording and surah in the demo above and use the download links, or see the <a href="/timings/api/">API</a>. Use the publisher's own audio file: another copy may be cut differently.</p>
 <h3>Already using quran.com's timings?</h3>
-<p><code>recordings/{id}/surahs/{n}/qf.json</code> returns the same <code>audio_file.verse_timings[].segments</code> shape as the Quran Foundation API, and the word numbering is the same, so your player code reads it unchanged.</p>
+<p><code>export/{id}/{n}/qf.json</code> returns the same <code>audio_file.verse_timings[].segments</code> shape as the Quran Foundation API, and the word numbering is the same, so your player code reads it unchanged.</p>
 
 <h2 id="quality">How the timings are made, and how good they are</h2>
 <p><strong>These timings are machine-aligned, not hand-marked.</strong> Each recording is aligned with <a href="https://github.com/mwiederrecht/quran-align-anything">quran-align-anything</a>, an open CTC forced aligner built on the wav2vec2 Arabic speech model <code>jonatasgrosman/wav2vec2-large-xlsr-53-arabic</code>. It finds the isti'adha and basmala, follows the reciter when he goes back over words, and puts ayah boundaries in the pauses.</p>
@@ -390,7 +390,7 @@ write("_headers", `/*
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 `);
-write("_routes.json", JSON.stringify({ version: 1, include: ["/timings/v1/recordings/*/surahs/*/*"], exclude: [] }, null, 1));
+write("_routes.json", JSON.stringify({ version: 1, include: ["/timings/v1/export/*", "/timings/v1/ayah/*"], exclude: [] }, null, 1));
 
 const count = (d) => readdirSync(d, { withFileTypes: true }).reduce((a, e) => a + (e.isDirectory() ? count(join(d, e.name)) : 1), 0);
 const n = count(DIST);

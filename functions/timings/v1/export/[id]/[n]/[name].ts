@@ -1,16 +1,14 @@
 /**
- * Generated endpoints, cut and converted from the static surah file:
- *   recordings/{id}/surahs/{n}/ayahs/{a}.json
- *   recordings/{id}/surahs/{n}/words.vtt | ayahs.vtt | words.srt | ayahs.srt | lyrics.lrc
- *   recordings/{id}/surahs/{n}/qf.json | tanzil.txt
+ * Generated endpoints, converted from the static surah file recordings/{id}/surahs/{n}.json:
+ *   export/{id}/{n}/words.vtt | ayahs.vtt | words.srt | ayahs.srt | lyrics.lrc | qf.json | tanzil.txt
  * Subtitles carry the Tanzil Uthmani words unless ?text=keys.
  */
-import { toVTT, toSRT, toLRC, toQF, toTanzil } from "../../../../../../../client/src/exports";
-import { tanzilWords } from "../../../../../../../client/src/text";
-import type { SurahTimings } from "../../../../../../../client/src/types";
+import { toVTT, toSRT, toLRC, toQF, toTanzil } from "../../../../../../client/src/exports";
+import { tanzilWords } from "../../../../../../client/src/text";
+import type { SurahTimings } from "../../../../../../client/src/types";
 
 interface Env { ASSETS: { fetch: (r: Request | string) => Promise<Response> } }
-type Ctx = { request: Request; env: Env; params: { id: string; n: string; rest: string[] } };
+type Ctx = { request: Request; env: Env; params: { id: string; n: string; name: string } };
 
 let TEXT: Record<number, Record<number, string[]>> | null = null;
 const TANZIL_NOTE = "Quran text: Tanzil Uthmani, tanzil.net, CC BY 3.0 (verbatim).";
@@ -25,20 +23,12 @@ const notFound = (msg: string) => new Response(JSON.stringify({ error: msg }), {
 
 export const onRequestGet = async ({ request, env, params }: Ctx) => {
   const { id, n } = params;
-  const rest = (params.rest || []).join("/");
+  const rest = params.name;
   if (!/^[a-z0-9-]+$/.test(id) || !/^\d{1,3}$/.test(n)) return notFound("bad id or surah");
   const src = await env.ASSETS.fetch(new URL(`/timings/v1/recordings/${id}/surahs/${Number(n)}.json`, request.url).toString());
   if (!src.ok || !(src.headers.get("content-type") || "").includes("json")) return notFound(`no surah ${n} in recording ${id}`);
   const t = (await src.json()) as SurahTimings;
 
-  const ay = rest.match(/^ayahs\/(\d{1,3})\.json$/);
-  if (ay) {
-    const a = t.ayahs.find((x) => x.ayah === Number(ay[1]));
-    if (!a) return notFound(`no ayah ${n}:${ay[1]}`);
-    const reps = t.repeats.map((p) => ({ ...p, words: p.words.filter((w) => w[0] === a.ayah) })).filter((p) => p.words.length);
-    return new Response(JSON.stringify({ recording: t.recording, surah: t.surah, version: t.version, audio: t.audio, ...a, repeats: reps, flags: t.flags }),
-      { headers: headers("application/json; charset=utf-8") });
-  }
 
   const keys = new URL(request.url).searchParams.get("text") === "keys";
   let text: ((a: number, w?: number) => string) | undefined;

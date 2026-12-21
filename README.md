@@ -74,7 +74,7 @@ integers and binary-search the start times against your player's position. For o
 [releases page](https://github.com/mwiederrecht/quran-timings/releases/latest).
 
 Video and reels: every surah has subtitle files with the Arabic words,
-`…/surahs/{n}/words.vtt` (karaoke, one cue per word), `…/ayahs.srt`, `…/lyrics.lrc`.
+`export/{id}/{n}/words.vtt` (karaoke, one cue per word), `export/{id}/{n}/ayahs.srt`, `export/{id}/{n}/lyrics.lrc`.
 
 ## API
 
@@ -84,9 +84,9 @@ Video and reels: every surah has subtitle files with the Arabic words,
 | `recordings.json`, `reciters.json` | the catalogue |
 | `recordings/{id}.json` | one recording: source, licence, quality, changelog, every audio file + hash |
 | `recordings/{id}/surahs/{n}.json` | **one surah: audio file + ayah and word timings** |
-| `recordings/{id}/surahs/{n}/ayahs/{a}.json` | one ayah |
-| `recordings/{id}/surahs/{n}/words.vtt`, `ayahs.vtt`, `words.srt`, `ayahs.srt`, `lyrics.lrc` | subtitles (`?text=keys` for verse keys) |
-| `recordings/{id}/surahs/{n}/qf.json`, `tanzil.txt` | Quran Foundation shape, Tanzil timing file |
+| `ayah/{id}/{n}/{a}.json` | one ayah |
+| `export/{id}/{n}/words.vtt`, `ayahs.vtt`, `words.srt`, `ayahs.srt`, `lyrics.lrc` | subtitles (`?text=keys` for verse keys) |
+| `export/{id}/{n}/qf.json`, `tanzil.txt` | Quran Foundation shape, Tanzil timing file |
 | `recordings/{id}/bundle.json` | the whole recording, for offline use |
 | `surahs/{n}.json` | which recordings cover surah n |
 | `lookup.json` | from mp3quran.net moshaf id, quran.com / QUL recitation id, or audio URL to our id |
