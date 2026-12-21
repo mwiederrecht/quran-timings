@@ -37,7 +37,10 @@ await qt.getRecordings();                     // [{ id, reciter: {name_en, name_
 await qt.getReciters();                       // people, each with recording ids
 await qt.getRecording("badr-turki-r1");       // source, licence, quality, changelog, audio files + hashes
 await qt.getSurahTimings("badr-turki-r1", 2); // one surah
-await qt.getAyahTimings("badr-turki-r1", 2, 255);
+await qt.getAyahTimings("badr-turki-r1", 2, 255);   // one ayah with its words
+await qt.getAyahTimings("badr-turki-r1", 36);       // ayah starts/ends only: { audio, ayahs: [[ayah, start, end], ...] }
+await qt.getRecordingAyahs("badr-turki-r1");        // every ayah of the recording, one small file
+await qt.getSurahAyahsAllRecordings(36);            // Ya-Sin's ayah timings in every recording
 await qt.getSurahCoverage(18);                // which recordings have Al-Kahf
 await qt.lookup({ mp3quranMoshaf: 254 });     // -> "badr-turki-r1" (or { audioUrl })
 ```
@@ -62,6 +65,7 @@ await offline.getSurahTimings("badr-turki-r1", 112);
 | `words(t, { repeats? })` | every word on the timeline, sorted; includes the reciter's repeats unless `repeats: false` |
 | `span(t, { ayah, word?, toAyah? })` | `[start, end]` to seek to: an ayah, a word, or a range (hifz loops) |
 | `ayah(t, n)` | one ayah's timing |
+| `ayahStarts(t)` | ayah start times in ms, `[0]` is ayah 1 (from word timings or an ayahs.json) |
 
 `ms` is milliseconds from the start of `t.audio.url`.
 

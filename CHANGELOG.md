@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21 (source 05176ee)
+
+- fahad-kandari-r1 1.1.0: 8 surahs re-aligned (2, 6, 12, 14, 17, 18, 19, 22).
+
 ## 2026-12-21 (source f3a839a)
 
 - abdulaziz-turki-r1 1.0.0: First published: 114 surahs.

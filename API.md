@@ -21,7 +21,10 @@ mirror; the generated endpoints (marked *generated* below) are on quran.software
 | Reciters (people), each with their recordings | `reciters.json` | |
 | One recording: metadata, quality, changelog, every surah's audio file and hash | `recordings/{id}.json` | |
 | **One surah: audio file + ayah and word timings** | `recordings/{id}/surahs/{n}.json` | |
-| One ayah | `ayah/{id}/{n}/{a}.json` | generated |
+| **Ayah starts and ends only** for one surah (small): `[[ayah, start, end], ...]` + the audio file | `recordings/{id}/surahs/{n}/ayahs.json` | |
+| Every ayah of a whole recording in one file (~150 kB, ~40 kB gzipped) | `recordings/{id}/ayahs.json` | |
+| One surah's ayah timings in every recording that has it | `surahs/{n}/ayahs.json` | |
+| One ayah with its words | `ayah/{id}/{n}/{a}.json` | generated |
 | WebVTT subtitles, one cue per word / per ayah | `export/{id}/{n}/words.vtt`, `export/{id}/{n}/ayahs.vtt` | generated |
 | SubRip subtitles | `export/{id}/{n}/words.srt`, `export/{id}/{n}/ayahs.srt` | generated |
 | LRC lyrics, word-tagged, one line per ayah | `export/{id}/{n}/lyrics.lrc` | generated |
@@ -91,6 +94,46 @@ Bulk downloads (a zip per recording with JSON and CSV, and one zip with everythi
 - `flags`: why the automatic checks say a person should listen to this surah (for example
   "3 stretch(es) of speech not in the text"). Empty when nothing was flagged. Flagged surahs
   are still usable; the flag says where to look.
+
+## Ayah starts only
+
+Many players only need to know where each ayah starts: to jump to an ayah, show an ayah list,
+repeat an ayah, or highlight the whole ayah. The ayah files carry just that, plus the audio file
+they fit:
+
+`GET recordings/badr-turki-r1/surahs/112/ayahs.json`
+
+```json
+{
+  "recording": "badr-turki-r1",
+  "surah": 112,
+  "version": "1.0.0",
+  "audio": { "url": "https://cdn.mp3quran.net/audio/badr-turki/r1/112.mp3", "bytes": 431228,
+             "sha256": "0019cf764ac2146326795a340da2b2a73e5dd47774e3cf2cc7420df2fcd13d88", "duration_ms": 16823 },
+  "preamble": [{ "type": "basmala", "start": 618, "end": 4445 }],
+  "ayahs": [[1, 4445, 6845], [2, 6845, 8645], [3, 8645, 11445], [4, 11445, 16405]]
+}
+```
+
+`recordings/{id}/ayahs.json` is the same for all surahs of a recording at once
+(`{recording, reciter, version, surahs: [{surah, version, audio, preamble, ayahs}]}`), small enough to
+ship inside an app. `surahs/{n}/ayahs.json` gives one surah in every recording
+(`{surah, recordings: [{recording, reciter, style, version, audio, preamble, ayahs}]}`), for a
+reciter picker that switches recordings and keeps the place.
+
+## Letters (planned)
+
+Letter-by-letter timings are being prototyped. They will come as an optional extra, so nothing above
+changes:
+
+- a separate file per surah, `recordings/{id}/surahs/{n}/letters.json`, so word-level files stay small:
+  `{recording, surah, version, audio, ayahs: [{ayah, words: [{position, letters: [[index, start, end], ...]}]}]}`,
+  where `index` is the 0-based position of the letter in the word's Uthmani spelling (the exact letter
+  convention will be documented with the release);
+- `has_letters: true` on recordings and surahs in `recordings/{id}.json` that have them;
+- `letters` in `index.json`'s endpoints.
+
+Clients that ignore unknown fields need no change.
 
 ## Word numbering
 

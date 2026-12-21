@@ -273,6 +273,23 @@ if (!DRY) {
       writeJSON(join(V1, "recordings", record.id, "surahs", `${x.n}.json`), { ...x.s, version: v });
     }
   }
+  // ayah-level files: small, for players that only need ayah starts and ends
+  const ayahRows = (t) => t.ayahs.map((a) => [a.ayah, a.start, a.end]);
+  const audioOf = (t) => ({ url: t.audio.url, bytes: t.audio.bytes, sha256: t.audio.sha256, duration_ms: t.audio.duration_ms });
+  const bySurah = {};
+  for (const { record, surahs } of recordings) {
+    const all = [];
+    for (const x of surahs) {
+      const v = record.surahs.find((s) => s.surah === x.n).version;
+      const row = { surah: x.n, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s) };
+      writeJSON(join(V1, "recordings", record.id, "surahs", String(x.n), "ayahs.json"), { recording: record.id, ...row });
+      all.push(row);
+      (bySurah[x.n] ||= []).push({ recording: record.id, reciter: record.reciter, style: record.style, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s) });
+    }
+    writeJSON(join(V1, "recordings", record.id, "ayahs.json"), { recording: record.id, reciter: record.reciter, version: record.version, format: "ayahs: [ayah, start_ms, end_ms]", surahs: all });
+  }
+  for (let n = 1; n <= 114; n++) writeJSON(join(V1, "surahs", String(n), "ayahs.json"), { surah: n, format: "ayahs: [ayah, start_ms, end_ms]", recordings: bySurah[n] || [] });
+
   const summary = (r) => ({
     id: r.id, reciter: r.reciter, riwayah: r.riwayah.id, style: r.style, source: r.source.name,
     surahs: r.coverage.count, complete: r.coverage.complete, words_timed: r.stats.words_timed,
@@ -327,6 +344,9 @@ if (!DRY) {
       recording: "recordings/{id}.json",
       surah: "recordings/{id}/surahs/{n}.json",
       ayah: "ayah/{id}/{n}/{a}.json",
+      surah_ayahs: "recordings/{id}/surahs/{n}/ayahs.json",
+      recording_ayahs: "recordings/{id}/ayahs.json",
+      surah_ayahs_all_recordings: "surahs/{n}/ayahs.json",
       exports: "export/{id}/{n}/{words.vtt|ayahs.vtt|words.srt|ayahs.srt|lyrics.lrc|qf.json|tanzil.txt}",
       bundle: "recordings/{id}/bundle.json",
       who_covers_surah: "surahs/{n}.json",

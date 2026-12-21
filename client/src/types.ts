@@ -148,6 +148,36 @@ export interface Bundle {
   surahs: Record<string, SurahTimings>;
 }
 
+/** An ayah's timing in the ayah-level files: [ayah, start ms, end ms]. */
+export type AyahRow = [ayah: number, start: number, end: number];
+
+/** The audio file block of the ayah-level files. */
+export interface AudioRef { url: string; bytes: number; sha256: string; duration_ms: number }
+
+/** GET {base}/recordings/{id}/surahs/{n}/ayahs.json: ayah starts and ends only (small). */
+export interface SurahAyahs {
+  recording: string;
+  surah: number;
+  version: string;
+  audio: AudioRef;
+  preamble: Preamble[];
+  ayahs: AyahRow[];
+}
+
+/** GET {base}/recordings/{id}/ayahs.json: every ayah of a whole recording. */
+export interface RecordingAyahs {
+  recording: string;
+  reciter: Name;
+  version: string;
+  surahs: Omit<SurahAyahs, "recording">[];
+}
+
+/** GET {base}/surahs/{n}/ayahs.json: one surah's ayah timings in every recording that has it. */
+export interface SurahAyahsAllRecordings {
+  surah: number;
+  recordings: (Omit<SurahAyahs, "surah"> & { reciter: Name; style: string })[];
+}
+
 /** A word on the timeline, as returned by wordAt() and words(). */
 export interface TimedWord {
   ayah: number;

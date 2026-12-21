@@ -1,4 +1,4 @@
-import type { AyahTiming, SurahTimings, TimedWord } from "./types.js";
+import type { AyahTiming, SurahTimings, TimedWord, SurahAyahs } from "./types.js";
 
 const cache = new WeakMap<SurahTimings, { words: TimedWord[]; withRepeats: TimedWord[] }>();
 
@@ -75,4 +75,12 @@ export function span(t: SurahTimings, q: { ayah: number; word?: number; toAyah?:
   }
   const b = q.toAyah != null ? ayah(t, q.toAyah) : a;
   return b ? [a.start, b.end] : null;
+}
+
+/**
+ * Ayah start times in ms, in order: from a surah's word timings or from its small ayahs.json.
+ * `ayahStarts(t)[0]` is ayah 1. Handy for seeking, an ayah list, or Tanzil-style players.
+ */
+export function ayahStarts(t: SurahTimings | SurahAyahs): number[] {
+  return (t.ayahs as (AyahTiming | [number, number, number])[]).map((a) => (Array.isArray(a) ? a[1] : a.start));
 }

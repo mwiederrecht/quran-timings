@@ -1,6 +1,6 @@
 {
   "name": "quran-timings",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Word-by-word and verse timings for whole-surah Quran recordings: a tiny typed client for the Quran Timings Library API, with wordAt/ayahAt lookups, <audio> highlight sync and WebVTT/SRT/LRC export.",
   "license": "MIT",
   "type": "module",

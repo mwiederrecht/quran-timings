@@ -7,7 +7,7 @@
  "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
  "updated": "2026-12-21",
- "source_commit": "f3a839a9b5966da9aef7a12659b1261dd3e41078",
+ "source_commit": "05176eeaeefd341dde195807871b684ca1da99dc",
  "counts": {
   "recordings": 23,
   "reciters": 22,
@@ -21,6 +21,9 @@
   "recording": "recordings/{id}.json",
   "surah": "recordings/{id}/surahs/{n}.json",
   "ayah": "ayah/{id}/{n}/{a}.json",
+  "surah_ayahs": "recordings/{id}/surahs/{n}/ayahs.json",
+  "recording_ayahs": "recordings/{id}/ayahs.json",
+  "surah_ayahs_all_recordings": "surahs/{n}/ayahs.json",
   "exports": "export/{id}/{n}/{words.vtt|ayahs.vtt|words.srt|ayahs.srt|lyrics.lrc|qf.json|tanzil.txt}",
   "bundle": "recordings/{id}/bundle.json",
   "who_covers_surah": "surahs/{n}.json",
@@ -74,7 +77,7 @@
   },
   {
    "id": "fahad-kandari-r1",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "updated": "2026-12-21"
   },
   {

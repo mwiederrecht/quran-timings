@@ -143,11 +143,17 @@
   "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
   "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
-  "source_commit": "f3a839a9b5966da9aef7a12659b1261dd3e41078"
+  "source_commit": "05176eeaeefd341dde195807871b684ca1da99dc"
  },
- "version": "1.0.0",
+ "version": "1.1.0",
  "updated": "2026-12-21",
  "changelog": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-21",
+   "changes": "8 surahs re-aligned (2, 6, 12, 14, 17, 18, 19, 22).",
+   "source_commit": "05176ee"
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-21",
@@ -189,8 +195,8 @@
    "flags": [
     "21 stretch(es) of speech not in the text"
    ],
-   "hash": "4a1f363ee11841b2",
-   "version": "1.0.0"
+   "hash": "f19564ef49f6a356",
+   "version": "1.1.0"
   },
   {
    "surah": 6,
@@ -208,8 +214,8 @@
    "flags": [
     "21 stretch(es) of speech not in the text"
    ],
-   "hash": "df917c4537d11bb5",
-   "version": "1.0.0"
+   "hash": "7c9e79cb75854644",
+   "version": "1.1.0"
   },
   {
    "surah": 12,
@@ -227,8 +233,8 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
-   "hash": "02fa20dacb1a898c",
-   "version": "1.0.0"
+   "hash": "6185fc779e13968b",
+   "version": "1.1.0"
   },
   {
    "surah": 14,
@@ -246,8 +252,8 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
-   "hash": "b458a09f41a07f9e",
-   "version": "1.0.0"
+   "hash": "bbb8f018f08901b2",
+   "version": "1.1.0"
   },
   {
    "surah": 17,
@@ -265,8 +271,8 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
-   "hash": "e824bf3f654894ef",
-   "version": "1.0.0"
+   "hash": "59de57a4160727da",
+   "version": "1.1.0"
   },
   {
    "surah": 18,
@@ -284,8 +290,8 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
-   "hash": "b41c24f6e98a411c",
-   "version": "1.0.0"
+   "hash": "e1f60ecc892ee7bb",
+   "version": "1.1.0"
   },
   {
    "surah": 19,
@@ -303,8 +309,8 @@
    "flags": [
     "4 stretch(es) of speech not in the text"
    ],
-   "hash": "c29346eeee042954",
-   "version": "1.0.0"
+   "hash": "6fd99916e1c250ec",
+   "version": "1.1.0"
   },
   {
    "surah": 22,
@@ -322,8 +328,8 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
-   "hash": "7c0b23031ace8875",
-   "version": "1.0.0"
+   "hash": "386f5e11ac85c73a",
+   "version": "1.1.0"
   },
   {
    "surah": 23,

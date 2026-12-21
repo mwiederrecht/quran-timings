@@ -87,7 +87,10 @@ Video and reels: every surah has subtitle files with the Arabic words,
 | `recordings.json`, `reciters.json` | the catalogue |
 | `recordings/{id}.json` | one recording: source, licence, quality, changelog, every audio file + hash |
 | `recordings/{id}/surahs/{n}.json` | **one surah: audio file + ayah and word timings** |
-| `ayah/{id}/{n}/{a}.json` | one ayah |
+| `recordings/{id}/surahs/{n}/ayahs.json` | **ayah starts and ends only**, `[[ayah, start, end], ...]` + audio file |
+| `recordings/{id}/ayahs.json` | every ayah of a whole recording, one small file |
+| `surahs/{n}/ayahs.json` | one surah's ayah timings in every recording |
+| `ayah/{id}/{n}/{a}.json` | one ayah with its words |
 | `export/{id}/{n}/words.vtt`, `ayahs.vtt`, `words.srt`, `ayahs.srt`, `lyrics.lrc` | subtitles (`?text=keys` for verse keys) |
 | `export/{id}/{n}/qf.json`, `tanzil.txt` | Quran Foundation shape, Tanzil timing file |
 | `recordings/{id}/bundle.json` | the whole recording, for offline use |

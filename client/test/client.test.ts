@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import {
-  createClient, createOfflineClient, wordAt, ayahAt, words, span, toVTT, toSRT, toLRC, toQF, toTanzil,
+  ayahStarts, createClient, createOfflineClient, wordAt, ayahAt, words, span, toVTT, toSRT, toLRC, toQF, toTanzil,
   tanzilWords, syncAudio, verifyAudio, type SurahTimings, type MediaLike,
 } from "../src/index.js";
 
@@ -41,7 +41,7 @@ describe("every published surah is well formed", () => {
   it("times are ordered, inside the audio, ayahs complete", () => {
     let files = 0;
     for (const id of ids) {
-      for (const f of readdirSync(join(V1, "recordings", id, "surahs"))) {
+      for (const f of readdirSync(join(V1, "recordings", id, "surahs")).filter((f) => f.endsWith(".json"))) {
         const t: SurahTimings = load(`recordings/${id}/surahs/${f}`);
         files++;
         expect(t.audio.sha256).toMatch(/^[0-9a-f]{64}$/);
@@ -127,6 +127,18 @@ describe("client", () => {
     expect((await c.getSurahTimings(rec, 112)).ayahs.length).toBe(4);
     expect((await c.getAyahTimings(rec, 112, 3)).ayah).toBe(3);
     expect((await c.getSurahCoverage(112)).recordings.some((r) => r.recording === rec)).toBe(true);
+  });
+  it("ayah-level files: one surah, a whole recording, all recordings for a surah", async () => {
+    const a = await c.getAyahTimings(rec, 112);
+    expect(a.ayahs).toEqual(s112.ayahs.map((x) => [x.ayah, x.start, x.end]));
+    expect(a.audio.sha256).toBe(s112.audio.sha256);
+    expect(ayahStarts(a)).toEqual(ayahStarts(s112));
+    expect(ayahStarts(s112)[0]).toBe(s112.ayahs[0].start);
+    const all = await c.getRecordingAyahs(rec);
+    expect(all.surahs.length).toBe(114);
+    expect(all.surahs.reduce((n, s) => n + s.ayahs.length, 0)).toBe(6236);
+    const cov = await c.getSurahAyahsAllRecordings(112);
+    expect(cov.recordings.some((r) => r.recording === rec)).toBe(true);
   });
   it("lookup by mp3quran moshaf and by audio URL", async () => {
     const r = await c.getRecording(rec);

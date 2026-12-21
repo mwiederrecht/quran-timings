@@ -1,4 +1,4 @@
-import type { Bundle, Index, Lookup, Recording, RecordingSummary, SurahCoverage, SurahTimings, AyahTiming, Name } from "./types.js";
+import type { Bundle, Index, Lookup, Recording, RecordingSummary, SurahCoverage, SurahTimings, AyahTiming, Name, SurahAyahs, RecordingAyahs, SurahAyahsAllRecordings } from "./types.js";
 
 /** The API root. Mirrors with the same layout: the jsDelivr URL below, or a local copy of v1/. */
 export const DEFAULT_BASE_URL = "https://quran.software/timings/v1/";
@@ -42,8 +42,14 @@ export interface Client {
   getRecording(id: string): Promise<Recording>;
   /** one surah of one recording: audio file + ayah and word timings */
   getSurahTimings(recording: string, surah: number): Promise<SurahTimings>;
-  /** one ayah (fetches the surah, then picks the ayah) */
+  /** ayah starts and ends of one surah (small file, no word timings) */
+  getAyahTimings(recording: string, surah: number): Promise<SurahAyahs>;
+  /** one ayah with its words (fetches the surah, then picks the ayah) */
   getAyahTimings(recording: string, surah: number, ayah: number): Promise<AyahTiming>;
+  /** every ayah of a whole recording, in one small file */
+  getRecordingAyahs(recording: string): Promise<RecordingAyahs>;
+  /** one surah's ayah timings in every recording that has it */
+  getSurahAyahsAllRecordings(surah: number): Promise<SurahAyahsAllRecordings>;
   /** which recordings cover a surah */
   getSurahCoverage(surah: number): Promise<SurahCoverage>;
   /** find a recording id from an id or audio URL you already use; null if not in the library */
@@ -78,12 +84,15 @@ export function createClient(opts: ClientOptions = {}): Client {
     getReciters: () => get<{ reciters: (Name & { recordings: string[] })[] }>("reciters.json").then((r) => r.reciters),
     getRecording: (id) => get<Recording>(`recordings/${enc(id)}.json`),
     getSurahTimings: async (id, n) => { checkSurah(n); return get<SurahTimings>(`recordings/${enc(id)}/surahs/${n}.json`); },
-    async getAyahTimings(id, n, a) {
+    async getAyahTimings(id: string, n: number, a?: number): Promise<any> {
+      if (a === undefined) { checkSurah(n); return get<SurahAyahs>(`recordings/${enc(id)}/surahs/${n}/ayahs.json`); }
       const t = await client.getSurahTimings(id, n);
       const x = t.ayahs.find((v) => v.ayah === a);
       if (!x) throw new TimingsError(`No ayah ${n}:${a} in ${id}`, 404);
       return x;
     },
+    getRecordingAyahs: (id) => get<RecordingAyahs>(`recordings/${enc(id)}/ayahs.json`),
+    getSurahAyahsAllRecordings: async (n) => { checkSurah(n); return get<SurahAyahsAllRecordings>(`surahs/${n}/ayahs.json`); },
     getSurahCoverage: async (n) => { checkSurah(n); return get<SurahCoverage>(`surahs/${n}.json`); },
     async lookup(q) {
       const L = await get<Lookup>("lookup.json");
@@ -115,8 +124,13 @@ export function createOfflineClient(bundle: Bundle): Pick<Client, "getRecording"
   return {
     getRecording: async (r) => { if (r !== id) throw new TimingsError(`Not in this bundle: ${r}`, 404); return bundle.recording; },
     getSurahTimings: async (r, n) => surah(r, n),
-    getAyahTimings: async (r, n, a) => {
-      const x = surah(r, n).ayahs.find((v) => v.ayah === a);
+    getAyahTimings: async (r: string, n: number, a?: number): Promise<any> => {
+      const t = surah(r, n);
+      if (a === undefined) {
+        const { url, bytes, sha256, duration_ms } = t.audio;
+        return { recording: r, surah: n, version: t.version, audio: { url, bytes, sha256, duration_ms }, preamble: t.preamble, ayahs: t.ayahs.map((v) => [v.ayah, v.start, v.end]) };
+      }
+      const x = t.ayahs.find((v) => v.ayah === a);
       if (!x) throw new TimingsError(`No ayah ${n}:${a} in ${r}`, 404);
       return x;
     },

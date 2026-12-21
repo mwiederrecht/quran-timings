@@ -294,7 +294,7 @@ write("timings/index.html", page({
 <h2 id="start">Start in 2 minutes</h2>
 <h3>Any language: fetch one file</h3>
 <pre><code>GET https://quran.software/timings/v1/recordings/badr-turki-r1/surahs/1.json</code></pre>
-<p>You get the publisher's audio URL (with size and SHA-256) and, for each ayah, <code>[word, start_ms, end_ms]</code> for every word. Play that exact audio URL and highlight word <code>w</code> of ayah <code>a</code> while <code>start &lt;= t &lt; end</code>. The full list of recordings is <a href="/timings/v1/recordings.json"><code>recordings.json</code></a>.</p>
+<p>You get the publisher's audio URL (with size and SHA-256) and, for each ayah, <code>[word, start_ms, end_ms]</code> for every word. Only need where each ayah starts? Use <code>…/surahs/1/ayahs.json</code> (<code>[[ayah, start, end], ...]</code>) or <a href="/timings/v1/recordings/badr-turki-r1/ayahs.json"><code>recordings/{id}/ayahs.json</code></a> for the whole recording. Play that exact audio URL and highlight word <code>w</code> of ayah <code>a</code> while <code>start &lt;= t &lt; end</code>. The full list of recordings is <a href="/timings/v1/recordings.json"><code>recordings.json</code></a>.</p>
 <h3>JavaScript / TypeScript</h3>
 <pre><code>npm install quran-timings</code></pre>
 <p class="small muted">The npm package is being published; until it is, use the JSON directly (above) or build it from <a href="${GH}/tree/main/client">client/</a>.</p>
