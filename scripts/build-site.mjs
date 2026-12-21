@@ -141,9 +141,9 @@ ${body}
 </div></main>
 <footer><div class="wrap">
 ${rtl
-    ? `<p>أدوات وبيانات مفتوحة لبرامج القرآن الكريم، من إعداد ميليسا فيدرخت. الشيفرة برخصة MIT، والبيانات برخصة CC BY 4.0. التلاوات ملك ناشريها ولا نعيد استضافتها.</p>
+    ? `<p>أدوات وبيانات مفتوحة لبرامج القرآن الكريم، من إعداد <a href="https://www.melissawiederrecht.com">ميليسا فيدرخت</a>. الشيفرة برخصة MIT، والبيانات برخصة CC BY 4.0. التلاوات ملك ناشريها ولا نعيد استضافتها.</p>
 <p><a href="https://github.com/mwiederrecht">GitHub</a> · <a href="/timings/#licence">الرخصة والمصادر</a> · لا نستخدم ملفات تعريف الارتباط ولا أدوات تتبّع.</p>`
-    : `<p>Open tools and data for Quran software, by Melissa Wiederrecht. Code MIT, data CC BY 4.0. Recordings belong to their publishers and are never rehosted here.</p>
+    : `<p>Open tools and data for Quran software, by <a href="https://www.melissawiederrecht.com">Melissa Wiederrecht</a>. Code MIT, data CC BY 4.0. Recordings belong to their publishers and are never rehosted here.</p>
 <p><a href="https://github.com/mwiederrecht">GitHub</a> · <a href="/timings/#licence">Licence and credits</a> · <a href="/timings/#privacy">Privacy</a>: no cookies, no analytics, no trackers.</p>`}
 </div></footer>
 </body>
@@ -183,6 +183,10 @@ write("index.html", page({
 <p>A colour-coded tajweed mushaf in the browser, with reciters that highlight word by word. Uses ghunna for the rules and the Timings Library for the highlighting.</p>
 <div class="links"><a href="https://mushaftajweed.com">mushaftajweed.com</a></div>
 </section>
+</div>
+
+<h2>Also by <a href="https://www.melissawiederrecht.com">Melissa Wiederrecht</a></h2>
+<div class="cards">
 <section class="card" aria-labelledby="c-qurtuba">
 <h3 id="c-qurtuba">Qurtuba</h3>
 <p>An index of Islamic geometric patterns, each one drawn by code from its construction, with the places where it is found.</p>
@@ -236,6 +240,10 @@ write("ar/index.html", page({
 <p>مصحف تجويد ملوَّن في المتصفح، مع قرّاء تُضاء كلماتهم كلمةً كلمة أثناء التلاوة.</p>
 <div class="links"><a href="https://mushaftajweed.com">mushaftajweed.com</a></div>
 </section>
+</div>
+
+<h2>أيضًا من <a href="https://www.melissawiederrecht.com" lang="en">Melissa Wiederrecht</a></h2>
+<div class="cards">
 <section class="card" aria-labelledby="a-qurtuba">
 <h3 id="a-qurtuba">قرطبة</h3>
 <p>فهرس للزخارف الهندسية الإسلامية، يُرسم كل نمط منها بالشيفرة من طريقة إنشائه، مع الأماكن التي يوجد فيها.</p>
