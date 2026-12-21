@@ -97,7 +97,7 @@ describe("exports", () => {
   it("LRC has one line per ayah with word tags", () => {
     const l = toLRC(s112).trim().split("\n");
     expect(l.filter((x) => /^\[\d\d:\d\d\.\d\d\]/.test(x)).length).toBe(4);
-    expect(l[2]).toMatch(/<\d\d:\d\d\.\d\d>/);
+    expect(l[3]).toMatch(/<\d\d:\d\d\.\d\d>/);
   });
   it("cue ids are unique even when the reciter repeats words", () => {
     const t: SurahTimings = load(`recordings/${rec}/surahs/36.json`);
