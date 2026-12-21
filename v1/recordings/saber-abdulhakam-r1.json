@@ -1,0 +1,2195 @@
+{
+ "id": "saber-abdulhakam-r1",
+ "reciter": {
+  "id": "saber-abdulhakam",
+  "name_en": "Saber Abdulhakam",
+  "name_ar": "صابر عبدالحكم"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/",
+  "mp3quran": {
+   "reciter_id": 39,
+   "moshaf_id": 39
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Saber Abdulhakm"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 23.66
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 23.66,
+    "unexplained_per_hour": 2.7,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0,
+    "pause_share": 0.983
+   }
+  },
+  "fit_median": 0.079,
+  "surahs_flagged": 30,
+  "boundaries_in_pause": 0.983,
+  "repeats_found": 1374
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/saber-abdulhakam-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/001.mp3",
+    "bytes": 535801,
+    "sha256": "03ffe067e0fd7b8a26341f10adce56ae7ee25e7e4dfd94039f3965404027a847",
+    "duration_ms": 44136,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "7da706593cb8a6be",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/saber-abdulhakam-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/002.mp3",
+    "bytes": 78150937,
+    "sha256": "86e99364e5f3e53394f342b404d911677c45c9ce6970de3aac861682ed6825ed",
+    "duration_ms": 6512064,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.065,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "636d5b1500826fb9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/saber-abdulhakam-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/003.mp3",
+    "bytes": 43763447,
+    "sha256": "dd9c36bf5cf1f87ac7e5449da74e3f946b2f52ae7003a761bb3bdf64cc187e9b",
+    "duration_ms": 3646440,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.106,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "e049def6664cc81c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/saber-abdulhakam-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/004.mp3",
+    "bytes": 43538519,
+    "sha256": "142912e485377ad969b43485ed49453923e6f34f391c0cf1810ac6de7ee9d321",
+    "duration_ms": 3627696,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.095,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "d7fad2cfdf147fba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/saber-abdulhakam-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/005.mp3",
+    "bytes": 34277593,
+    "sha256": "80edb8bcb0fdc27843f6b53b212127ab5bb4ed436df55a28f75c96235418ce3b",
+    "duration_ms": 2855952,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.123,
+   "flags": [
+    "8 stretch(es) of speech not in the text"
+   ],
+   "hash": "619bc0e9138039ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/saber-abdulhakam-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/006.mp3",
+    "bytes": 38182295,
+    "sha256": "8614483a67d35ddd2f6e935feb446fa475485846bf9a8144a4a279a3d14e5cc2",
+    "duration_ms": 3181344,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.118,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "3951d0f858c4c590",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/saber-abdulhakam-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/007.mp3",
+    "bytes": 62654586,
+    "sha256": "41bb091123c5e87b7a5ec4bccfd32a1a486f5158b5f7a92be47b5d838e043270",
+    "duration_ms": 3915494,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.082,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "ca1e4544e7bcd045",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/saber-abdulhakam-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/008.mp3",
+    "bytes": 17167223,
+    "sha256": "6f84f8534a45b32da12d47270710caf2633b4df6464fd032dcd692121ba8f108",
+    "duration_ms": 1430088,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.089,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "26a38950e2084759",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/saber-abdulhakam-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/009.mp3",
+    "bytes": 33750264,
+    "sha256": "8954b8663daafdf669d470e8d4bf2e171de7c4db41956abe59d6067bf2f8f4be",
+    "duration_ms": 2812008,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.097,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "4b430879b027bfa2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/saber-abdulhakam-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/010.mp3",
+    "bytes": 26003636,
+    "sha256": "fc265235edc07ecd5d821c90cdc3b7463bf4b4d246eb38a6a97e30a95b9791c7",
+    "duration_ms": 2166456,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.094,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "30814468a111cb7c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/saber-abdulhakam-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/011.mp3",
+    "bytes": 26816659,
+    "sha256": "e89a84c2806a68122995ba25812f178149a13a0a93520800c72bd28fc8dd4854",
+    "duration_ms": 2234208,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.083,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "d0f1dc9e0b23afbd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/saber-abdulhakam-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/012.mp3",
+    "bytes": 23913044,
+    "sha256": "34a36ecdc83de00157807ff80b992db7aba5999992f5e138f504b7e95e661b4f",
+    "duration_ms": 1992240,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.081,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "4954095204e1bf3e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/saber-abdulhakam-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/013.mp3",
+    "bytes": 11375542,
+    "sha256": "4618b072cfd4efc841a7119b5cb42c0e3f737a0b55e67859a37f11ee513238f5",
+    "duration_ms": 947448,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "2ba0d91a37c84901",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/saber-abdulhakam-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/014.mp3",
+    "bytes": 12175894,
+    "sha256": "c6216e18b72c71b06d4b2760725738e97fb9940d7aaf96a7afde6c4f917e2fda",
+    "duration_ms": 1014144,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.075,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a5cb40be996d1e89",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/saber-abdulhakam-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/015.mp3",
+    "bytes": 8702326,
+    "sha256": "7ae2540d8d069d0cef9444f48fc827c95b2a3d7c96e9543681d03783b324c830",
+    "duration_ms": 724680,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "eec665e669d842f5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/saber-abdulhakam-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/016.mp3",
+    "bytes": 24941494,
+    "sha256": "e195746be01187cf82a9d97b871f345bab835ac634234c8e2f9733a4e6935924",
+    "duration_ms": 2077944,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.117,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "16a830372bfb5f14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/saber-abdulhakam-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/017.mp3",
+    "bytes": 19101718,
+    "sha256": "a6cf6e274ed08bc4504aacf415ac7fc9c6bfba45a82eee2405e905d4b7db329a",
+    "duration_ms": 1591296,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.102,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c6524eba0e61d9ac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/saber-abdulhakam-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/018.mp3",
+    "bytes": 18185878,
+    "sha256": "ec0186aed1b104d62f2959d61ab1022b0af88ac3e761d458232d1390aadc8fdf",
+    "duration_ms": 1514976,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.1,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "cc0d818731e0d973",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/saber-abdulhakam-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/019.mp3",
+    "bytes": 11764917,
+    "sha256": "996ea0cd05b2d60e374a625573a877675432a22a119397e130d9a0f9e710acb3",
+    "duration_ms": 979896,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "626796f70166b015",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/saber-abdulhakam-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/020.mp3",
+    "bytes": 15875827,
+    "sha256": "73143d9ed04e123bd53bd615529bf357b7f3c62418ec3da191769cd9e434b4ff",
+    "duration_ms": 1322472,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "d7fd676ef4b63598",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/saber-abdulhakam-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/021.mp3",
+    "bytes": 16817305,
+    "sha256": "18b773ff136ae57f8d20f3a859fcf566039374b08bf58456726d079bae24bc44",
+    "duration_ms": 1400928,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.086,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "01d5924fa911cbda",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/saber-abdulhakam-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/022.mp3",
+    "bytes": 17111062,
+    "sha256": "2b45e249d5165439bd898f6a84831d7edc057405df6f2b2989c7f9d8544f9a58",
+    "duration_ms": 1425408,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.103,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "5c2064e9c17dd4cd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/saber-abdulhakam-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/023.mp3",
+    "bytes": 14007290,
+    "sha256": "f2854805b3a85f86a19d6a8237e7a57ee40491fdecce95f29dec9abb0d6011c5",
+    "duration_ms": 1166760,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.076,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b7553f82e180ddcf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/saber-abdulhakam-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/024.mp3",
+    "bytes": 17026101,
+    "sha256": "ac5a05accd5bff99baf54aa9077ef2611e3503547f5a58331d7e48fa364ab282",
+    "duration_ms": 1418328,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "e4791f64af9899d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/saber-abdulhakam-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/025.mp3",
+    "bytes": 12006840,
+    "sha256": "cd29bd6c502ef59067e8c27b548ba285c603c463ef7416232a91f8aeb45e22de",
+    "duration_ms": 1000056,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.083,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7fe278115a9f3c8f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/saber-abdulhakam-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/026.mp3",
+    "bytes": 17515131,
+    "sha256": "29920f374548a98855e41e154aa21bc4f1c3e88ea4e90a618b3b106f7f481d7e",
+    "duration_ms": 1459080,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "dc1ad97bef3aa380",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/saber-abdulhakam-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/027.mp3",
+    "bytes": 16681654,
+    "sha256": "0d9a114992be9a2631e6362151e92fc0924afdb8424d75b45dccb589c296cfb1",
+    "duration_ms": 1389624,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.092,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "edb4ab97de7a8382",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/saber-abdulhakam-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/028.mp3",
+    "bytes": 20194103,
+    "sha256": "636800d7682375216a3c7da945bd47a258a486d65e853607b82ef961931e2350",
+    "duration_ms": 1682328,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "2cc5da1aabab8454",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/saber-abdulhakam-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/029.mp3",
+    "bytes": 13175258,
+    "sha256": "cdcf448410b33fbdea101a7df4bfb8904873c662dce93b8ffaa82f9fb3a9f6e3",
+    "duration_ms": 1097424,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "fbc127b96f5be79d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/saber-abdulhakam-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/030.mp3",
+    "bytes": 10843029,
+    "sha256": "a13906d7de100c0f3bba464b76d308baf0e7d5217d6d2cee7688cfeb8b346cdf",
+    "duration_ms": 903072,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "84fce80fc679ed44",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/saber-abdulhakam-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/031.mp3",
+    "bytes": 6931413,
+    "sha256": "cfec27756ae911efaf14b37b174d20f05b96787a681fa10dff963f9d4423f819",
+    "duration_ms": 577104,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "043f9d41047ecd47",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/saber-abdulhakam-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/032.mp3",
+    "bytes": 5415383,
+    "sha256": "d2163490c4e07e4b895e7bb190b01a6112bcc29aef49474f5ea7485b6925e7ee",
+    "duration_ms": 450768,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.087,
+   "flags": [],
+   "hash": "437aca5034abcf0c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/saber-abdulhakam-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/033.mp3",
+    "bytes": 16721688,
+    "sha256": "1000c23f7f7ff6183c9949d1be768f2d07ea1b3299f2a58c4741a8a5cdac61dd",
+    "duration_ms": 1392960,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.076,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "736a004e73cc7f44",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/saber-abdulhakam-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/034.mp3",
+    "bytes": 10973204,
+    "sha256": "28090a2ce95e2566890857fadb54fcd6811cc59ab91fe68c6ffcc9f9e7e83281",
+    "duration_ms": 913920,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.09,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7dc712ab82c01d71",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/saber-abdulhakam-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/035.mp3",
+    "bytes": 10214324,
+    "sha256": "e176a347df925ffe70cca3829a18ff4168cbfc10d7c002d8a999298746c0bb2d",
+    "duration_ms": 850680,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.089,
+   "flags": [],
+   "hash": "73baf5f3f4344573",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/saber-abdulhakam-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/036.mp3",
+    "bytes": 9999188,
+    "sha256": "789387cdcc219eb557fa0d561139f97c285cc63699e8c271844290804f01c089",
+    "duration_ms": 832752,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "3096d4b78671b9db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/saber-abdulhakam-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/037.mp3",
+    "bytes": 12098712,
+    "sha256": "5d541e10bb19a91b7cea67157c769a1c319a420b7fe2a58e57f0c4c89dd5d5b3",
+    "duration_ms": 1007712,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "2f12fb85d6b4b992",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/saber-abdulhakam-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/038.mp3",
+    "bytes": 9851730,
+    "sha256": "2aec18ed376ba286d0ee9b8c6a528a7b341690c5a2243be9dd481fafa76b73b0",
+    "duration_ms": 820464,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "810facb0888498d3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/saber-abdulhakam-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/039.mp3",
+    "bytes": 14623319,
+    "sha256": "b49d4b78746743958a863282617ba2556ec441192b175a946622b1974336d7eb",
+    "duration_ms": 1218096,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.087,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e68b6ef45ba62f1b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/saber-abdulhakam-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/040.mp3",
+    "bytes": 15173973,
+    "sha256": "4cd3046f2467c61343b2a83c84ec0e6a527eacdb86ac8de29eee6f49f3155c0f",
+    "duration_ms": 1263984,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.091,
+   "flags": [],
+   "hash": "5e77824a78f81409",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/saber-abdulhakam-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/041.mp3",
+    "bytes": 10083287,
+    "sha256": "9081b1c47d7ca3030b28409c914bfd91762d56b64953d70111470a7780eb88cb",
+    "duration_ms": 839760,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.083,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "dc888a897c68b77f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/saber-abdulhakam-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/042.mp3",
+    "bytes": 10096824,
+    "sha256": "0258b6ac70b6160204ad9bb0f71d9eb0a2e8435bf2ba49b86d560f81da9d71fb",
+    "duration_ms": 840888,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "879d5e770346ca71",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/saber-abdulhakam-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/043.mp3",
+    "bytes": 10201657,
+    "sha256": "ccea6c5eab6a5477000435b41692d0ff008e1a8a50ac2ab2fbed791105a3b244",
+    "duration_ms": 849624,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.083,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e82d4a69d077cc6f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/saber-abdulhakam-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/044.mp3",
+    "bytes": 4523736,
+    "sha256": "b21e5cdede8dd6c60e6701e2d28465ac0104915a7e138230aeff42ade05ff75c",
+    "duration_ms": 376464,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "2e0f0af21c5aaf18",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/saber-abdulhakam-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/045.mp3",
+    "bytes": 5929753,
+    "sha256": "7c2500389d3129897bfb9d92cce4691f5d51f0264a4a57408c137a2ba2b32d8c",
+    "duration_ms": 493632,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.09,
+   "flags": [],
+   "hash": "e7228acc0b28dcd2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/saber-abdulhakam-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/046.mp3",
+    "bytes": 7586327,
+    "sha256": "8a7c8d799a45bf75db16e323d5492543edc38b09e028823e139e9b97a2a57f2f",
+    "duration_ms": 631680,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "5d3ffd5896d0496a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/saber-abdulhakam-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/047.mp3",
+    "bytes": 7069943,
+    "sha256": "266221d3cef229f2388d8a1420ca41011c75f8f97ac4527c4c2604fb758900d4",
+    "duration_ms": 588648,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.096,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "15388d6f22986e58",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/saber-abdulhakam-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/048.mp3",
+    "bytes": 6947830,
+    "sha256": "9b223b6a9a87e5d0208240ff67eec4c96b3000c3db8df47af6a60a6bdc9d0d02",
+    "duration_ms": 578472,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "08e75b0e6d8433d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/saber-abdulhakam-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/049.mp3",
+    "bytes": 4978489,
+    "sha256": "dc96b26e73d9258ee0b2c9d523a930108ee72702a17bd3b0e3a45fb105a2e627",
+    "duration_ms": 414360,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "edcc0bd1ac54a2ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/saber-abdulhakam-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/050.mp3",
+    "bytes": 5247762,
+    "sha256": "f2cdb36f008f093a69fe980bf3ad6a1c522bb6db87a766aaaffbf6459a84f3b9",
+    "duration_ms": 436800,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "1f70389550daa823",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/saber-abdulhakam-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/051.mp3",
+    "bytes": 4716409,
+    "sha256": "e2f00ea57330816d6773546fba85e8e3ce35c3e4d10ff341321c1dab44584d15",
+    "duration_ms": 392520,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.086,
+   "flags": [],
+   "hash": "16a2a3b7502e416e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/saber-abdulhakam-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/052.mp3",
+    "bytes": 4327317,
+    "sha256": "c690d9fa94f187031bbfdc65756ec75db0e6da396f2a0b4b70328ce59968d1a6",
+    "duration_ms": 360096,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.094,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b3e2ebf65cfae388",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/saber-abdulhakam-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/053.mp3",
+    "bytes": 4498390,
+    "sha256": "456a2ec5319bf9fb95c537c72ba295e2ce2edd65e71572587b11f95c56ff7fc1",
+    "duration_ms": 374352,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.133,
+   "flags": [],
+   "hash": "a5957505b1e63b84",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/saber-abdulhakam-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/054.mp3",
+    "bytes": 4655927,
+    "sha256": "65687a7641ff4da989e4625fd5722246fabfa2642c6ad1c495ee0e1e6b4c70a3",
+    "duration_ms": 387480,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.09,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "54f7971a4e4bfb25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/saber-abdulhakam-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/055.mp3",
+    "bytes": 6238488,
+    "sha256": "4c0cef9d69f22adae0093fd8706696679380293cd85367db3bbd03302831f2fa",
+    "duration_ms": 519360,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "2c6c95f211796a6c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/saber-abdulhakam-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/056.mp3",
+    "bytes": 5765881,
+    "sha256": "d8e5f647d2ee15cfadb17590bcd786f09a8a487f38c83bf875077e71983ef3d6",
+    "duration_ms": 479976,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "4d8180725605cb6d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/saber-abdulhakam-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/057.mp3",
+    "bytes": 7821623,
+    "sha256": "0c6d561d7f0b52267b085fa4380f59ec7046b33dfd7356d2112af4696ec7eae7",
+    "duration_ms": 651288,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "8a84c9a5cea81647",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/saber-abdulhakam-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/058.mp3",
+    "bytes": 6587835,
+    "sha256": "38248163b7c6068ddbfee3091206602540b845fa6dbadeda26bc32ab4033370d",
+    "duration_ms": 548472,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.074,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "4a0b7d8ff3df46fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/saber-abdulhakam-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/059.mp3",
+    "bytes": 6516119,
+    "sha256": "0c7b10989c6ef929b813633424eb5a199fceddbd05d3faedb7ddbe16fce522a9",
+    "duration_ms": 542496,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "b4457cb682eb0568",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/saber-abdulhakam-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/060.mp3",
+    "bytes": 5300476,
+    "sha256": "51db7e7b16a229f62c8e1d3220190dbe0fd8494b3f64dc652b18df1f747d2a1d",
+    "duration_ms": 441192,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "d3b0993f8f0114de",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/saber-abdulhakam-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/061.mp3",
+    "bytes": 3029302,
+    "sha256": "d517a3b9b3e255853c6a5214387e15dc1b3531c2e51d2ed7eb2e9252c9e32b33",
+    "duration_ms": 251928,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "0b4e6f430dc0e16b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/saber-abdulhakam-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/062.mp3",
+    "bytes": 2424217,
+    "sha256": "9a1614ecb2f92833514d2fb4d8da4ad1c23602be56dd8951832109749737483f",
+    "duration_ms": 201504,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.089,
+   "flags": [],
+   "hash": "6b390d7e2264973b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/saber-abdulhakam-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/063.mp3",
+    "bytes": 2461659,
+    "sha256": "c5b3d774e4583d16ba57eeef5474474b00b6aa062ea7e31a7ca067243b552e1f",
+    "duration_ms": 204624,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "5a71b76f5884e24a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/saber-abdulhakam-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/064.mp3",
+    "bytes": 3293114,
+    "sha256": "e0d09762e3ee412d190bb6994a6d26b5fd3dc267c4647a20410ad428a0f2a85a",
+    "duration_ms": 273912,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "77c230f377ee0590",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/saber-abdulhakam-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/065.mp3",
+    "bytes": 3990647,
+    "sha256": "541b5da1e1902f0b4f91ca064980807c75970b0adb05b98a7a1977fc5b9b388c",
+    "duration_ms": 332040,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "b636ad3b56fe8478",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/saber-abdulhakam-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/066.mp3",
+    "bytes": 3865944,
+    "sha256": "8507bbecc497e5839baf0fe3c28692462bccaafee5a76ff9b204fafc69cf3072",
+    "duration_ms": 321648,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "96f3ffb390c7f8ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/saber-abdulhakam-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/067.mp3",
+    "bytes": 4494934,
+    "sha256": "76dbc7886c9e5f93ef885eb311800b7ad6854b0855f0151b7dd19d749adb3678",
+    "duration_ms": 374064,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.082,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "de3f5240d260cae6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/saber-abdulhakam-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/068.mp3",
+    "bytes": 4437047,
+    "sha256": "60ff4e12383867bdbbd9d0da0e7601f94ddd59cee4e53e53e2122c37a4056e2e",
+    "duration_ms": 369240,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "7020504af3b00810",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/saber-abdulhakam-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/069.mp3",
+    "bytes": 4054296,
+    "sha256": "bfcc43b9a4db8510dca39018817fcaaf4aa229851f155d2e69db924a19eff876",
+    "duration_ms": 337344,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "996203bdd8c5541e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/saber-abdulhakam-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/070.mp3",
+    "bytes": 3315001,
+    "sha256": "b691b0bc51f57f5a536697d92688df3843b521ab85f271957b5610829b927d86",
+    "duration_ms": 275736,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "e7d60291c35d9946",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/saber-abdulhakam-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/071.mp3",
+    "bytes": 3181651,
+    "sha256": "f932a47e06d9fcf58ee9b7e2bca12e8eaeb82242831b677229954d9ca818a3b8",
+    "duration_ms": 264624,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "8c2e8fd78c42d772",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/saber-abdulhakam-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/072.mp3",
+    "bytes": 3473686,
+    "sha256": "040dd65bb7aa1b1552ba511ad2164cad21b1e38dcc292cac327d6a0ea3e84d04",
+    "duration_ms": 288960,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "f8f6586576b66cc7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/saber-abdulhakam-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/073.mp3",
+    "bytes": 2733531,
+    "sha256": "821d0b4a0b6aa22bf598473a5c88500c6368032a1efaa41781deea9a6167ed5d",
+    "duration_ms": 227280,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.089,
+   "flags": [],
+   "hash": "2f42e1871019900d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/saber-abdulhakam-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/074.mp3",
+    "bytes": 3395933,
+    "sha256": "bd0b2c40e6f64d0f8a0078c1035977cd9c31e3bd7ab1a4650cac678e5258cd4a",
+    "duration_ms": 282480,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "de761717229d9f22",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/saber-abdulhakam-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/075.mp3",
+    "bytes": 2289721,
+    "sha256": "5f2f32a1cd9133ab57c2e49cd20fcbd7e4fe0fe04c69bb55083d3f8e57df245e",
+    "duration_ms": 190296,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "2c9aa9ec6dd61050",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/saber-abdulhakam-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/076.mp3",
+    "bytes": 3533015,
+    "sha256": "6c5b6f2b720a9250d97798fd8f55648f754d9e41daa2c96ef819449e19436576",
+    "duration_ms": 293904,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "afd593307086e5f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/saber-abdulhakam-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/077.mp3",
+    "bytes": 2825690,
+    "sha256": "46c15d7514a2a4c31953d0ad59141e299e1d8cc1263c05f313a4e544bd82af5a",
+    "duration_ms": 234960,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "11a1c52fa657aa41",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/saber-abdulhakam-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/078.mp3",
+    "bytes": 2694935,
+    "sha256": "27d222eeac4c77ff0fc0a016d341e39a6113a748e594666a347186bb8da26224",
+    "duration_ms": 224064,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "302638535d3a1c1b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/saber-abdulhakam-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/079.mp3",
+    "bytes": 2369209,
+    "sha256": "a49128aaeab9d21a03c152b52c87b276e92e1614a4aae7263317fb2bdf1c6bf7",
+    "duration_ms": 196920,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "622e9e8efd7bf479",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/saber-abdulhakam-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/080.mp3",
+    "bytes": 1895445,
+    "sha256": "347d1e086f8f83863cc5f9d0a34584369067b59887899782779ec23bc85544c3",
+    "duration_ms": 157440,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "a4f67d87e5409768",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/saber-abdulhakam-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/081.mp3",
+    "bytes": 1515864,
+    "sha256": "4dd7f77b78e7273f28a725ea398eb3974127c7f15993cd3419a89004ea850f0a",
+    "duration_ms": 125808,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "78278ffbfcd70197",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/saber-abdulhakam-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/082.mp3",
+    "bytes": 1263001,
+    "sha256": "942de7ffbfb4d5bde298d369c8e5dee8169cc6e7f47aabc453d588252d5d82c1",
+    "duration_ms": 104736,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "860f184b97f6eee0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/saber-abdulhakam-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/083.mp3",
+    "bytes": 2757436,
+    "sha256": "de71c62d0169fa9f292670a33db2279be60d2665b979456263b72417ff283ae0",
+    "duration_ms": 229272,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "a2adee725f4029e9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/saber-abdulhakam-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/084.mp3",
+    "bytes": 1641146,
+    "sha256": "b74a847fa4c5ab489894ad867b227aedba68f11c898c9ed982eb2bb32ed05125",
+    "duration_ms": 136248,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "7bdd5894beb5d1b2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/saber-abdulhakam-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/085.mp3",
+    "bytes": 1763831,
+    "sha256": "0d62a0ccd666b1c8dcebf71edf180a0b13f8438a52d88becbf5f7a715720862d",
+    "duration_ms": 146472,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "cfc93c4229ae1975",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/saber-abdulhakam-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/086.mp3",
+    "bytes": 931223,
+    "sha256": "87ff6aae2c7d3be49dd1fc37ce00ade37a339af03dd6913c4e148a3ccc5a3c4a",
+    "duration_ms": 77088,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "feb51a22bf9d1e93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/saber-abdulhakam-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/087.mp3",
+    "bytes": 974998,
+    "sha256": "c14452dd5d30b6dd18ca671008773777e6e33d95caa085b139314144d9e71798",
+    "duration_ms": 80736,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "20ba1616ee12e7bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/saber-abdulhakam-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/088.mp3",
+    "bytes": 1266747,
+    "sha256": "473d4e868f72b978fa3471f729e2d27dcab5a139fc538e0506fdbf02db90491a",
+    "duration_ms": 105048,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "e1ba53b35fe0bee4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/saber-abdulhakam-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/089.mp3",
+    "bytes": 2171638,
+    "sha256": "7dcb49f953309e4810c0c79067a33521f13816c34d6486882c64e367fbd65693",
+    "duration_ms": 180456,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "7fd68b125cc0e6b4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/saber-abdulhakam-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/090.mp3",
+    "bytes": 1081271,
+    "sha256": "4d7f7f3bfa1a601f018c8abf3ef95e4f97a826c481a3725dbb5b051f4b1c7934",
+    "duration_ms": 89592,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "715f24355c34ec44",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/saber-abdulhakam-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/091.mp3",
+    "bytes": 803640,
+    "sha256": "43d757cadf660ac2c7f34ec65e30899141c1964193a3eb122d56257e897ee752",
+    "duration_ms": 66456,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "dce3ba51a3371d05",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/saber-abdulhakam-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/092.mp3",
+    "bytes": 1122166,
+    "sha256": "9dfb58a60ad2667059acdbfe0ad2bc94436f5d4507fc4854f8c8005d20b784b5",
+    "duration_ms": 93000,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.087,
+   "flags": [],
+   "hash": "9cdf1bbdc3dabce5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/saber-abdulhakam-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/093.mp3",
+    "bytes": 622486,
+    "sha256": "98002dbcf54a38f1d709809e0409cc6b7508f49b6207c55f2d2487869ea5dff9",
+    "duration_ms": 51360,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.091,
+   "flags": [],
+   "hash": "6debfadd2255315a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/saber-abdulhakam-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/094.mp3",
+    "bytes": 350328,
+    "sha256": "1aa082e52d663cf46435fe6cda080fbee48dfebb38ace4e2c5cd34b2e34e1beb",
+    "duration_ms": 28680,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "9991fb9c6462de9c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/saber-abdulhakam-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/095.mp3",
+    "bytes": 485109,
+    "sha256": "6822b12b8a67b76622d253848d54b13802ff437189d570e0e1fda35f81a5e5bd",
+    "duration_ms": 39912,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "5f2b09a4cbd4315d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/saber-abdulhakam-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/096.mp3",
+    "bytes": 988247,
+    "sha256": "ae92fa8a2e25e868043cbc8bf377d193cbcb5682cefa6abeee3cad7169286d32",
+    "duration_ms": 81840,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.127,
+   "flags": [],
+   "hash": "88dc09fbb9e7ab20",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/saber-abdulhakam-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/097.mp3",
+    "bytes": 418870,
+    "sha256": "7e70f5e87b3664f6da768291b5ba4b17e960a5b7548329a8db17abf30a57853e",
+    "duration_ms": 34392,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.109,
+   "flags": [],
+   "hash": "9cec3ff5eacd832f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/saber-abdulhakam-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/098.mp3",
+    "bytes": 1198202,
+    "sha256": "fcab06ae41a61c4e137b9007ec172d4cfcf26dcf0191415d12cd18e387308517",
+    "duration_ms": 99336,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "e30fd492e00ac00b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/saber-abdulhakam-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/099.mp3",
+    "bytes": 513050,
+    "sha256": "663696f0a8db058e8fe6581541f03638725cffcf87a0980768dd42c181e0d322",
+    "duration_ms": 42240,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "f2763238afdd1621",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/saber-abdulhakam-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/100.mp3",
+    "bytes": 586201,
+    "sha256": "a2c96dc360647577145fa7b9cc793bb14bd995ba27496ad3487b488c6ba521d1",
+    "duration_ms": 48336,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "f7a3b18caed6a1bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/saber-abdulhakam-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/101.mp3",
+    "bytes": 553081,
+    "sha256": "b02ef6f04a0f7dd8d794188a0d99e806caa67164ced3e77180ec5017abe88dbf",
+    "duration_ms": 45576,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "fd1b0da90b0a0ff0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/saber-abdulhakam-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/102.mp3",
+    "bytes": 496058,
+    "sha256": "be03c37bba9d7b32ee6c104aa0712fbc0a6adaeaef58d4480a336eb5f2ee277a",
+    "duration_ms": 40824,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "716586f9b5977049",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/saber-abdulhakam-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/103.mp3",
+    "bytes": 232246,
+    "sha256": "1ae217c6bea74aa9736560d538f166b57af140a97e8f076824dd38b02e86a274",
+    "duration_ms": 18840,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "3504216cd39c7e02",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/saber-abdulhakam-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/104.mp3",
+    "bytes": 506137,
+    "sha256": "7b45b4ba48cf47c8e2d7c2d89469966f12e3ee8b571bdb92bd8dcbe8b87f40d2",
+    "duration_ms": 41664,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "023a376a5ded6de5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/saber-abdulhakam-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/105.mp3",
+    "bytes": 346293,
+    "sha256": "de6ce7a28be42b5d7d4b68d3dde7fe514aae61e0f3a417a9525f33430709ea4c",
+    "duration_ms": 28344,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "9cfdc4369c6e26d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/saber-abdulhakam-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/106.mp3",
+    "bytes": 298486,
+    "sha256": "4326dda145c712687867dcbcdbef0988f1e7f27e1184dc978e41cc563fd2528e",
+    "duration_ms": 24360,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "5f170f17f07ba1ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/saber-abdulhakam-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/107.mp3",
+    "bytes": 389495,
+    "sha256": "d8441de90b70b096e69b899669474e1ab2964e824c5699e34ccd27ecf727bbc2",
+    "duration_ms": 31944,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "1aef5b32c681e40b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/saber-abdulhakam-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/108.mp3",
+    "bytes": 166297,
+    "sha256": "d1ef0a3498a7f2ee64778d16a13a08109181228440781e307a7d8ed6fe8e3cb5",
+    "duration_ms": 13344,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.022,
+   "flags": [],
+   "hash": "67f06463cfdb80fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/saber-abdulhakam-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/109.mp3",
+    "bytes": 393241,
+    "sha256": "307f3a8779c51f7eb8cf0a69a25dcaab66b1ff9612206eb9fd8d631d78e9a50e",
+    "duration_ms": 32256,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "654ae4e12ed1306e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/saber-abdulhakam-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/110.mp3",
+    "bytes": 257302,
+    "sha256": "242561c76125c73a0dfddfea95debff4b142362090e8d1386cf76221af4247f1",
+    "duration_ms": 20928,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "f3802ce7ae908462",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/saber-abdulhakam-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/111.mp3",
+    "bytes": 334775,
+    "sha256": "4bb5bbae3669a30e7d71cb510a9ec71adbf54509e23b41ab60c9aefaa3a4eaff",
+    "duration_ms": 27384,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "faf755107ed4d927",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/saber-abdulhakam-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/112.mp3",
+    "bytes": 162264,
+    "sha256": "d177c38f945fd798aad4016f5e3e4475748f7b7bb8891047fd408112ed86fbfb",
+    "duration_ms": 13008,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "9fb11b9b282a546c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/saber-abdulhakam-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/113.mp3",
+    "bytes": 257879,
+    "sha256": "52ea3f41ccd61128b5c4c48431fbf22a2b3a1f04f606e878e6b62ce697610eb6",
+    "duration_ms": 20976,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "ca7ac15a6a56f649",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/saber-abdulhakam-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/114.mp3",
+    "bytes": 382581,
+    "sha256": "0ece8a8c7c765bccdd157b69842e69771a0e56480b34063c4ceec9cc496709d8",
+    "duration_ms": 31368,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.094,
+   "flags": [],
+   "hash": "3aba5f0c80582e16",
+   "version": "1.0.0"
+  }
+ ]
+}

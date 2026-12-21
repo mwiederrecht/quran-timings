@@ -1,0 +1,145 @@
+{
+ "name": "Quran Timings Library",
+ "api": "v1",
+ "docs": "https://quran.software/timings",
+ "base_url": "https://quran.software/timings",
+ "note": "Every url in this API is relative to base_url (or to any mirror of it, e.g. https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/).",
+ "licence": "Timings CC BY 4.0 (credit: Quran Timings Library, Melissa Wiederrecht). Audio not included.",
+ "updated": "2026-12-21",
+ "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e",
+ "counts": {
+  "recordings": 23,
+  "reciters": 22,
+  "surah_files": 2557,
+  "words_timed": 1692693,
+  "audio_hours": 581.6
+ },
+ "endpoints": {
+  "recordings": "recordings.json",
+  "reciters": "reciters.json",
+  "recording": "recordings/{id}.json",
+  "surah": "recordings/{id}/surahs/{n}.json",
+  "ayah": "recordings/{id}/surahs/{n}/ayahs/{a}.json",
+  "exports": "recordings/{id}/surahs/{n}.{vtt|srt|lrc|qf.json|tanzil.txt}",
+  "bundle": "recordings/{id}/bundle.json",
+  "who_covers_surah": "surahs/{n}.json",
+  "lookup": "lookup.json"
+ },
+ "recordings": [
+  {
+   "id": "abdulaziz-turki-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulbari-muhammad-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulhadi-kanakeri-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdullah-ghailan-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulmohsen-harthi-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulrahman-oosi-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulrasheed-sufi-r3",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "adel-rayyan-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "badr-turki-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "fahad-kandari-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "hazza-balushi-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "idrees-abkar-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "islam-sobhi-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "jamal-abdullah-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "khalid-abdulkafi-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "muhammad-al-luhaidan",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "mukhtar-haj-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "saber-abdulhakam-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "saber-abdulhakam-r2",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "saleh-sahood-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sayed-ramadan-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "shirzad-taher-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "zain-ahmad-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-21"
+  }
+ ]
+}

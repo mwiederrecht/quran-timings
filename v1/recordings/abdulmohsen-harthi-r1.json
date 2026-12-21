@@ -1,0 +1,2173 @@
+{
+ "id": "abdulmohsen-harthi-r1",
+ "reciter": {
+  "id": "abdulmohsen-harthi",
+  "name_en": "Abdulmohsen Al-Harthi",
+  "name_ar": "عبدالمحسن الحارثي"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/",
+  "mp3quran": {
+   "reciter_id": 66,
+   "moshaf_id": 66
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Abdulmohsin Al-Harthy"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 24.16
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 24.16,
+    "unexplained_per_hour": 1,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.009,
+    "pause_share": 0.987
+   }
+  },
+  "fit_median": 0.056,
+  "surahs_flagged": 19,
+  "boundaries_in_pause": 0.987,
+  "repeats_found": 3199
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/001.mp3",
+    "bytes": 477675,
+    "sha256": "09e1ea79f9d656bff8916967805918a8f1d11bae6fe96463fbaa33446352fde6",
+    "duration_ms": 39236,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.11,
+   "flags": [],
+   "hash": "736060075f2525e8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/002.mp3",
+    "bytes": 81230524,
+    "sha256": "66b4bf7a0639d636c5e4d7b3dff492815d2f3c9260271861aed04a3770e26bd4",
+    "duration_ms": 6768640,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.059,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b943f4ba99dd87a8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/003.mp3",
+    "bytes": 45328246,
+    "sha256": "c74c823a216f8d40b16f7abc1f208685828836a0118875e9712e7f526c278b9d",
+    "duration_ms": 3776784,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "b6af44843271496a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/004.mp3",
+    "bytes": 49476700,
+    "sha256": "a37bd202ead8150c8687e4f90dfac958cc41926e82355a236fb4ae4ce25de625",
+    "duration_ms": 4122488,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.062,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "fcc807ce5c90f535",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/005.mp3",
+    "bytes": 45607863,
+    "sha256": "5b2989bdc16e8963ad064b5c4d3e003323dad919413003cdb4452d0ea1c07c5c",
+    "duration_ms": 3800085,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "af5d55f651e905d0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/006.mp3",
+    "bytes": 38473611,
+    "sha256": "3648ab46d45fdfff751819a376ab1d9334cb2c7f06bdb74bebcd541b00a81627",
+    "duration_ms": 3205564,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "847c0c429feda37e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/007.mp3",
+    "bytes": 43761213,
+    "sha256": "3c3022a5239d77bf05c1f8e15962e472e7fba0a185d5bd4350b324986f2cbc28",
+    "duration_ms": 3646198,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.058,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "f366d904190e2f69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/008.mp3",
+    "bytes": 15543012,
+    "sha256": "dfd1a28afa6b3e103e55f6e6ccaecf4fc30c47a6e9d3857d8afd9a53d741afcb",
+    "duration_ms": 1294681,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.067,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "692e47e38b0dd905",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/009.mp3",
+    "bytes": 32752796,
+    "sha256": "6d4ebd8658099c1d96cb6f2cb4589104bcc718f1d0f231b56b554d2eb91a1e4a",
+    "duration_ms": 2728829,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "2d5df30741a485fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/010.mp3",
+    "bytes": 24613246,
+    "sha256": "8427764e9abe9431aabdc85020ac15c2cda723e7fe625dba0ce8bcb6e1b262b6",
+    "duration_ms": 2050534,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.07,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "817ac2ebcdf2a6b5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/011.mp3",
+    "bytes": 25139246,
+    "sha256": "d5ab933cb7c8587a61910d6aadfa05a95dc14b37481faa41ae6f3518c37fcaf0",
+    "duration_ms": 2094367,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "63cfedf1c5e7e606",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/012.mp3",
+    "bytes": 22879446,
+    "sha256": "f4e4184778afdfc2fec7cb70a900a7d9f97f67b68777b87360233f742d54ae7f",
+    "duration_ms": 1906051,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.074,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "b688739cac60e0a3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/013.mp3",
+    "bytes": 11234061,
+    "sha256": "6862b63ffd0ec78e55937c990282b56b58d8b4833b475caeb6081bfe1ec913ed",
+    "duration_ms": 935602,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ea74f4d103e5a5fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/014.mp3",
+    "bytes": 12024003,
+    "sha256": "e63824410f235e7c077ac5e9d9e9c46f67d7bdeaad78f3af86a9115fe2ef7318",
+    "duration_ms": 1001430,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "be330786afdd3290",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/015.mp3",
+    "bytes": 8288075,
+    "sha256": "9d7908a50c653af349a8b08ad92742f3abb0e074e6ea0949c0296f0cc1961164",
+    "duration_ms": 690103,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "efc7aa71547fba29",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/016.mp3",
+    "bytes": 22950919,
+    "sha256": "54a646288bc5ff06ad0a5c9516e86b8d815e35520a42de6b7f91d7cb6a775b44",
+    "duration_ms": 1912007,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.069,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c2c712df031cc859",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/017.mp3",
+    "bytes": 19801179,
+    "sha256": "9691145408aed77740e0324928c3d74d58361ed183c8bb39696d58f0196b0975",
+    "duration_ms": 1649528,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.059,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ba828ee69ae6b902",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/018.mp3",
+    "bytes": 20156340,
+    "sha256": "2573e7505c993603ca4a8be805698dc7428474b7c7093dac31f25fa9b91f7c59",
+    "duration_ms": 1679125,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "60f952144bb32e78",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/019.mp3",
+    "bytes": 11708025,
+    "sha256": "035363ecbe21f4e6e6a96e5b2122f04efffd96dcda8a5d2a811a575f1f5d5da4",
+    "duration_ms": 975099,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "26c97cfd6555810d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/020.mp3",
+    "bytes": 15532665,
+    "sha256": "8c43e482be35efe43cc20eab6ab858d893dcd7b3fb53598805c03913f5d3ae63",
+    "duration_ms": 1293819,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.072,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c700a7833fa60095",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/021.mp3",
+    "bytes": 15668715,
+    "sha256": "4607e1d9f2b3487d59f78069df16ee19e5f75a09a1c4798624ae61a2cd9293ef",
+    "duration_ms": 1305156,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "97de8fd030db6640",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/022.mp3",
+    "bytes": 16165561,
+    "sha256": "8b1eca477b547f49b5e40e6c707ceae78a612f15e3642df7427bee99fa17e76c",
+    "duration_ms": 1346560,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "3c03a3699b8cb826",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/023.mp3",
+    "bytes": 14212337,
+    "sha256": "3fc01bf08f9bfa8b9bbc2f8ed00cc0ce33fd9fe5498852db1ac98593eb6c5a7f",
+    "duration_ms": 1183791,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "d9a43707ff5e2821",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/024.mp3",
+    "bytes": 17008479,
+    "sha256": "2bcfc18ae0c2c28e397983ee2778d8ecf65e7e30fe2633ea32924d5d0411b5cf",
+    "duration_ms": 1416803,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "c113641c1e7171ac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/025.mp3",
+    "bytes": 11574490,
+    "sha256": "fae163bc1ffe10b8378ebe6f1e76ea7422c8ea7844d7c40f5b2274a9fe5ac5cc",
+    "duration_ms": 963971,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "fa3fc12bd666b32c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/026.mp3",
+    "bytes": 16593452,
+    "sha256": "a0a6eaae7c3ca3d2919ee707d2aa8fe1ab4dbc1fbc54e83b634d623616e58c6d",
+    "duration_ms": 1382217,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "5ee446df7782dd03",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/027.mp3",
+    "bytes": 14701346,
+    "sha256": "19c4605b92b2c503790863cf53f6fe0ba1b98bd0f96448f312fc363089a9c377",
+    "duration_ms": 1224542,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "1e91683336448557",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/028.mp3",
+    "bytes": 17969578,
+    "sha256": "3c04cf9000cf2f973f81fc2eece374cd3e4b024ad56068fb5b3017ef1468669e",
+    "duration_ms": 1496895,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.056,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "58022f833dbc8470",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/029.mp3",
+    "bytes": 13031498,
+    "sha256": "a215baa09b47a06f8c7739269c8e92d7a7653edec9b391a597cec4d2ffd0aa98",
+    "duration_ms": 1085388,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.043,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e42ea6b1fd53d4f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/030.mp3",
+    "bytes": 10966045,
+    "sha256": "79f138a5b17f053aee50d0b78631f671b53f28e886c289e8ec16c0875b7bb6e8",
+    "duration_ms": 913267,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "e09921e7205157b0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/031.mp3",
+    "bytes": 6608505,
+    "sha256": "74e78906dd4f353c203bd344bb2f8110e4906d399702a0896b01f1f214560539",
+    "duration_ms": 550139,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "c7ac29584a623dc5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/032.mp3",
+    "bytes": 5231752,
+    "sha256": "273be62240bb36897070b5ce3dd50d41be41a9d26242a9755f28a96ba48d6263",
+    "duration_ms": 435409,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.062,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b52b1c7ccad1a944",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/033.mp3",
+    "bytes": 17383392,
+    "sha256": "dd134c8319c3c1f915e44b957f23c608fcff9f0b3560acf9d4946f150f1039f5",
+    "duration_ms": 1448046,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "b764cd4df5377352",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/034.mp3",
+    "bytes": 10852253,
+    "sha256": "51d36a45d5d23722ebced4235532877e95604dd1591fe4bb1f195e4f8ccf3a38",
+    "duration_ms": 903784,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "2f7ec49b698d2962",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/035.mp3",
+    "bytes": 9609347,
+    "sha256": "4099cce80a1f35d354eb5b00f4bd228af5974ac188b4532c24390a70ac061330",
+    "duration_ms": 800209,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "01b780e106623f2f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/036.mp3",
+    "bytes": 9707151,
+    "sha256": "3d7f753fc41b6d8db8c815459055cbf291a5299f7ba7698c79c3986742eb2acd",
+    "duration_ms": 808359,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "cc7fcb6b93f8a4e7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/037.mp3",
+    "bytes": 11369481,
+    "sha256": "bae130c2c4b96a4f83b40259374114e5c63b5ddfdb510e280fff39df394f541e",
+    "duration_ms": 946887,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "aca59d39acc3f68a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/038.mp3",
+    "bytes": 10035036,
+    "sha256": "71d78dcbab7de95fec28f200d7ee02c51b60edf19b1876afde8502a894554947",
+    "duration_ms": 835683,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "1f73991a7639b4db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/039.mp3",
+    "bytes": 21536755,
+    "sha256": "8fb9aa569e5332e1af803ef1d3d23cbaf4eab987b89e0b46254b2d9b11705cab",
+    "duration_ms": 1345620,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "abeb057a203944df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/040.mp3",
+    "bytes": 22688231,
+    "sha256": "d6cfdb3672bca374130c6373f6c06a9176f18d18a6b0a00319b8db6c60c4766e",
+    "duration_ms": 1417587,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.056,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a75c930d5358e4ef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/041.mp3",
+    "bytes": 11235002,
+    "sha256": "49f645d4c6d141ff5cd6b9230b93e7e58d803b088d701667ad4833704debc552",
+    "duration_ms": 935680,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "576377a31f1d9d4d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/042.mp3",
+    "bytes": 11512110,
+    "sha256": "ece80beb1c8a8baacaaf2621fb2740fbed9c934a8c8d0e4f53d2b3d71b64d566",
+    "duration_ms": 958772,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "7859d5968d322723",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/043.mp3",
+    "bytes": 12117107,
+    "sha256": "cd6b28929e30a7f926948126f4c1d2f0f4c1691b3cb0334540e42b1a87a990bc",
+    "duration_ms": 1009189,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "8fd8a2a2438d31d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/044.mp3",
+    "bytes": 4456854,
+    "sha256": "34a17e9d9dc010dd3d694d93266dfcc622aaaeaeb908d4b27557a2272aeeb6e9",
+    "duration_ms": 370834,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "4ba3698b440cb6a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/045.mp3",
+    "bytes": 6548010,
+    "sha256": "b45e07f31498935386b719bce85433998877a8a60eb9d260987821f4539d0ecb",
+    "duration_ms": 545097,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "eff50f82d1fd1621",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/046.mp3",
+    "bytes": 8541673,
+    "sha256": "dda6e79ebe7de32fd898a8762171860c60021eec231fc32e239614e2ffb41c4b",
+    "duration_ms": 711236,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "364f44c491db0b83",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/047.mp3",
+    "bytes": 7540138,
+    "sha256": "5dccfa696bf4fde859293b3f21a8d1c2bccbde6789531a9a2a98e66916d42dec",
+    "duration_ms": 627775,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "7f44a6c622c3b1bd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/048.mp3",
+    "bytes": 7827275,
+    "sha256": "2b033f70c9f27d271bd1d823af3feceaeb24c877d79dc3ea96a164a65c5788c0",
+    "duration_ms": 651703,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "0437641dc26eefc9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/049.mp3",
+    "bytes": 4935523,
+    "sha256": "3316e91a910685bb1c9e91b9215b407516018c1a2b75a38e95986d8946671cb6",
+    "duration_ms": 410723,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "4415d5abfe5dbe87",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/050.mp3",
+    "bytes": 5457443,
+    "sha256": "c7157a628d68a14e6c47a8e600390c950f7036097b9c52f7a2166f2733187707",
+    "duration_ms": 454217,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "d6ef7f54ded077f6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/051.mp3",
+    "bytes": 4770952,
+    "sha256": "645b24da8c967ee5d1041029796b0775ecdeb1b16afc92815912a1c93e60f42c",
+    "duration_ms": 397009,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "686d4a753721ba32",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/052.mp3",
+    "bytes": 4474719,
+    "sha256": "e28a3be91d63fd3cbc3b34ad465c72ab4fecd9daf716b64d1ba8c89e33abcf1d",
+    "duration_ms": 372323,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "ba39be5012b05e5b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/053.mp3",
+    "bytes": 4733959,
+    "sha256": "e3afbc2685a84806bef65bf4516918dd88f59fe58107f78fbe6ee2aee3baa9da",
+    "duration_ms": 393927,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "67bec2d1e7bf9184",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/054.mp3",
+    "bytes": 4943358,
+    "sha256": "75f1675e792f12f96d7afcde88eb5a6059c59d64e902a671fd55d00701eaff4e",
+    "duration_ms": 411376,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "246710b03076c03a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/055.mp3",
+    "bytes": 6507258,
+    "sha256": "371f98339abf33d5876b7b09ee428e126c4950b6008ba35fa5801b909a14354c",
+    "duration_ms": 541701,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "8e7b13bd444bf32d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/056.mp3",
+    "bytes": 6448013,
+    "sha256": "558dd35f753dcc8c75708b2439ec027b98b6e0cc0b6cb58da66ca2c94a9e36d5",
+    "duration_ms": 536764,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "b145a80ea15f0a3a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/057.mp3",
+    "bytes": 8538225,
+    "sha256": "9202189accde5274dcccfaa620e35c9735ec17601ca7b0638ddf39ed7568e659",
+    "duration_ms": 710949,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "b6862fef207ee4eb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/058.mp3",
+    "bytes": 6078435,
+    "sha256": "2df10c0edba5dcbc4df0a1fd11846455b004bb9d46831af684eed6e4bdac6647",
+    "duration_ms": 505966,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "a11fc0127444f47a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/059.mp3",
+    "bytes": 6332341,
+    "sha256": "f4f0eecd3b05713ccd1ef74e5dceb255e112ed3a4f84aaa1f8ce006747ed2fd2",
+    "duration_ms": 527125,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "91adde2cb761f272",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/060.mp3",
+    "bytes": 4880669,
+    "sha256": "4f8acf7901b0209518ea2eb9d82cb035302a548af5b6e51315dc933ec878162a",
+    "duration_ms": 406152,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "19ac1864bbac0cab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/061.mp3",
+    "bytes": 2837156,
+    "sha256": "0fff3ba307b7971757dd6a698bce7dfc43583c9776aae309c17604f483311ecf",
+    "duration_ms": 235860,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "6b8ffe51a100076d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/062.mp3",
+    "bytes": 2344385,
+    "sha256": "805ef54b2b2a4f8850a0d067bd9dd6bbf42979a83232054d3cc97e431beee96e",
+    "duration_ms": 194795,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "3696306f95e40e24",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/063.mp3",
+    "bytes": 3244985,
+    "sha256": "64a8df7aa85d9a3968c53d1c69ac307f39ef3daad5c01e4c642ee39ab427e7b7",
+    "duration_ms": 269845,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "225b3b9b52cd8fd7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/064.mp3",
+    "bytes": 3370685,
+    "sha256": "690b1fbfdc08c399d814e07f9abe09b9b1ae347d7b37b90d13194704e3138218",
+    "duration_ms": 280320,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "f06cd5ddc880f045",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/065.mp3",
+    "bytes": 4215482,
+    "sha256": "7d772f1a19a8677c80aa2251f3ae4572192ba1639d7f00b0bb5a9d8facb88ae0",
+    "duration_ms": 350720,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "c6e70e69c9fc8aa3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/066.mp3",
+    "bytes": 3842454,
+    "sha256": "97f83f23dcbba5e3bf7f765eefea362bcfca55c89da5cb73bc91cc569f7cf189",
+    "duration_ms": 319634,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.059,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "46ded4d0a8ab10fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/067.mp3",
+    "bytes": 5099778,
+    "sha256": "fd137deefa0b37dc5c717de1d0ff4f46267bb01435e88a1a496abcaf9da92570",
+    "duration_ms": 424411,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "5581ae5ffea8bca9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/068.mp3",
+    "bytes": 4437732,
+    "sha256": "a763815611a49a128cfa71e056bf509a814f8e731b94e2369613b13723e2d816",
+    "duration_ms": 369241,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "0227981d893c0638",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/069.mp3",
+    "bytes": 4540237,
+    "sha256": "9662813793ebeec55603a275369f031ee0d66b16278538a41acd76dae7c6372c",
+    "duration_ms": 377783,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "b20c986f2abd31dc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/070.mp3",
+    "bytes": 3615190,
+    "sha256": "4a7788ea0fdc2c4c7d040f6c853bf6963612b454cf94954946ee46a70b328b54",
+    "duration_ms": 300696,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "6344afc9b67e70a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/071.mp3",
+    "bytes": 3307357,
+    "sha256": "0efaac7d7d51db0f816fc9867612059071a901724e7eb19bdcd392e1c7013ca7",
+    "duration_ms": 275043,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "4e5ebfbe2060143f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/072.mp3",
+    "bytes": 4350586,
+    "sha256": "14b077334c784268ba76a4a0d7cfe230312c955e10de0e4f8b5d9eb92a2dadb7",
+    "duration_ms": 361979,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.051,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "116dd4139f615265",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/073.mp3",
+    "bytes": 3323039,
+    "sha256": "add73afb9850793f36cb292e3f662d4e4af415c983cd256756dc63c49b7f1e3f",
+    "duration_ms": 276349,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "7addcde2b287d653",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/074.mp3",
+    "bytes": 3936187,
+    "sha256": "dbf28082f00cbb7e908276a9743a5d56db70437836592ca75fbe9b879feb66e9",
+    "duration_ms": 327445,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "ffb4d9b95b4ca2e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/075.mp3",
+    "bytes": 2505509,
+    "sha256": "6691aeedf64d1e7750ce7f3c091685de1a3dee4dff2c61b9f746bc95bacd6e34",
+    "duration_ms": 208222,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "da8db50adccf24d8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/076.mp3",
+    "bytes": 4025206,
+    "sha256": "ea2f48cb1719f9525908e1bcc4a8fcd9ae91afbc6ea6d59dad7bbd1c0e689f80",
+    "duration_ms": 334864,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "766b932726cd5900",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/077.mp3",
+    "bytes": 3117088,
+    "sha256": "b1ce5acafc0fc053f3383f9f31d2ce5445ae712af53a056aaf27982fdc9c8f79",
+    "duration_ms": 259187,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "9588dc161b4eac91",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/078.mp3",
+    "bytes": 2980099,
+    "sha256": "aa1d8360cba479fc6ed51e0e5690fe4fdafc0f4dffa0f4ae8c6fca12c3bd3e06",
+    "duration_ms": 247771,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "85f981f6946e61c5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/079.mp3",
+    "bytes": 2672588,
+    "sha256": "2bb55008f52278940ff696f05be7d06acf8302d6017298a9c0472d6756bcc73f",
+    "duration_ms": 222145,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "f2c7d168d12343ba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/080.mp3",
+    "bytes": 2290151,
+    "sha256": "caf7f20095a123479bc71f129428a9fe62fdb36c0289d0e0229de4532c26a2e5",
+    "duration_ms": 190276,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "5bdcbd742d2fe3ac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/081.mp3",
+    "bytes": 1575757,
+    "sha256": "70147f242b8d5341834d14cace8b4c1ec328dfc13d73c7ab495e6e4eb7dbaf3f",
+    "duration_ms": 130743,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "5f36ae97cd58f89d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/082.mp3",
+    "bytes": 1245675,
+    "sha256": "0a444310a7addb9d19388c9b45730738bc10cac50a9010e734635b08793e350c",
+    "duration_ms": 103236,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.01,
+   "flags": [],
+   "hash": "a133be0ba7760d75",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/083.mp3",
+    "bytes": 2721805,
+    "sha256": "cdd4ca9cbef89d583064a9fe21ce0f764e52bdc58ce60e9a2607a02eead33471",
+    "duration_ms": 226247,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "dcf1afbd1bee6f26",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/084.mp3",
+    "bytes": 1749735,
+    "sha256": "4ccddc99de7e468f18299b7ca1ff657cc5e9a999a80d960fe4a0b71cccb4b643",
+    "duration_ms": 145241,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "4c3ec0f78b2d7175",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/085.mp3",
+    "bytes": 1559769,
+    "sha256": "9c0424328f788da0e798a2000418c1b3e69dc2f12a2409d6a453bea667d7016e",
+    "duration_ms": 129411,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "f9cb4d2c32da1488",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/086.mp3",
+    "bytes": 935025,
+    "sha256": "bd9e56f42aa392ce0f07be4797d7a95bc88230561f3cd5873b0393a414dc04e1",
+    "duration_ms": 77349,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "d1ffcdf1dda3b9c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/087.mp3",
+    "bytes": 996150,
+    "sha256": "f686353012872275f7b98c45b0115f1cac84d59273272d1662814295b237237d",
+    "duration_ms": 82442,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "2e89efd279312cde",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/088.mp3",
+    "bytes": 1315894,
+    "sha256": "f622cd809e82a2e9b78d916514128e0ee3cd98aaf26d749637f48aff3b1439f8",
+    "duration_ms": 109087,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "28d29029ecd8ec12",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/089.mp3",
+    "bytes": 2037496,
+    "sha256": "7901eace5eb1aa9a513e95e7051846664fd4288daaabaf00afbacced055b6719",
+    "duration_ms": 169221,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "e93ae4c476a7551d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/090.mp3",
+    "bytes": 1108373,
+    "sha256": "14e30b5b4a468c64d20ecd809ef265d0084b2c57831961d73a29aebdedca26b9",
+    "duration_ms": 91794,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "229e9e830ba4b168",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/091.mp3",
+    "bytes": 813086,
+    "sha256": "ab2288a04ff73436f7a07d458e922b583f56cf8370a9383b2c470c25e818c042",
+    "duration_ms": 67187,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.019,
+   "flags": [],
+   "hash": "1794a0059a86d124",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/092.mp3",
+    "bytes": 1071070,
+    "sha256": "83ea45fee8fe444a37a94464a36fed711dfc24e5aaefb4cd44500d40510bd4b3",
+    "duration_ms": 88686,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.093,
+   "flags": [],
+   "hash": "1ff9b31074203718",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/093.mp3",
+    "bytes": 617479,
+    "sha256": "2debbb350fcdc8d1f30f17660ef7377a82b2db927ee6cf4c9fc62a2d95508462",
+    "duration_ms": 50887,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "745eb49aff7a70fa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/094.mp3",
+    "bytes": 365452,
+    "sha256": "6101cfbc87f50fe8ff4fc600d8aa3757c87dd084f1c3cc599da776624cad08fc",
+    "duration_ms": 29884,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "d58368393816c5ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/095.mp3",
+    "bytes": 489269,
+    "sha256": "6610579299711acb0df45070bcbeddad0873853193e56ef96bb8be749190cc4b",
+    "duration_ms": 40202,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "4452805d3d0ef5e1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/096.mp3",
+    "bytes": 973582,
+    "sha256": "531c7ce73bad1be1bceff4f2e7aa27901356b649188d5361c508faf41a70be98",
+    "duration_ms": 80562,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "1b32862545c3a238",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/097.mp3",
+    "bytes": 470149,
+    "sha256": "0c0221d7c61f6257876523962c87e74181b0a3087fd064d356bb8ee991201e1d",
+    "duration_ms": 38609,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.093,
+   "flags": [],
+   "hash": "4900b4b441fe947a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/098.mp3",
+    "bytes": 1397709,
+    "sha256": "e2d420305a37a024105ac70ef350216257f68e596dfccdadaa8822f2d0b5308e",
+    "duration_ms": 115905,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "357c00074f33d198",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/099.mp3",
+    "bytes": 583315,
+    "sha256": "338a12eab677f6aa36f6d1e292e6555b7161ffb1363f06efffe7b77c73b897a2",
+    "duration_ms": 48039,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "d29250169bda29c7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/100.mp3",
+    "bytes": 553848,
+    "sha256": "c6daaf4e18bcf7a832b44a21fc6fcad3bb6c5b532d1b071b3651885e73fc31c4",
+    "duration_ms": 45584,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.013,
+   "flags": [],
+   "hash": "ca94a2a1e2f6f8c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/101.mp3",
+    "bytes": 562625,
+    "sha256": "e23d8701433b27e65505e4ede9f6f98e5b8a801dcfc9debd462e4bd27454dfa1",
+    "duration_ms": 46315,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "083d7dcce9e79229",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/102.mp3",
+    "bytes": 514665,
+    "sha256": "d494bf5bc9f22c14b12acfb39baa63293731aaf6256054fb979f6e376dcf09ea",
+    "duration_ms": 42318,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "4e84d73b64d74f0c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/103.mp3",
+    "bytes": 253228,
+    "sha256": "a00890cc046eb46394a7cb2ad24f8035875763b57f41c74124a3f57fc3556021",
+    "duration_ms": 20532,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.11,
+   "flags": [],
+   "hash": "3244fa079d637e0d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/104.mp3",
+    "bytes": 503380,
+    "sha256": "4b0ee629178f2d6e79a2c8d508e00efb8585f18e9a56c00fc0ea296c7870566f",
+    "duration_ms": 41378,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "40a6b971a38a1100",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/105.mp3",
+    "bytes": 373913,
+    "sha256": "f634d384d04c589955976f07a2e5b59165daaeb4524e4221225d481959b883ae",
+    "duration_ms": 30589,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "6b9c3a6fc8192876",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/106.mp3",
+    "bytes": 323759,
+    "sha256": "505dde4e33904c5d16494007cd29d513ad3334672f9f56017a62a5f8cef05cb6",
+    "duration_ms": 26410,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.011,
+   "flags": [],
+   "hash": "9b0e14e70419cb91",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/107.mp3",
+    "bytes": 394917,
+    "sha256": "b8de0e01e0d6dda73f4f34dacd94e9ef1d77945ea5911bf8a7591b01166f4338",
+    "duration_ms": 32340,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "5387eb583bae157b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/108.mp3",
+    "bytes": 194299,
+    "sha256": "44a47344a3f54eea16b0515d852bef146139a3d7d604c7c03b544391ee53f7c7",
+    "duration_ms": 15621,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.01,
+   "flags": [],
+   "hash": "5aa72cda9a1e37af",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/109.mp3",
+    "bytes": 429087,
+    "sha256": "c90b2870919520853acdcaf38d00b37a332e0220b55f03e1c0ddf386c9294ba9",
+    "duration_ms": 35187,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "159de333ea1bc20a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/110.mp3",
+    "bytes": 298054,
+    "sha256": "5831dd081b5557c9e307b9215f0132ca8adfe32f1d23a78aca299bb019a2f3f2",
+    "duration_ms": 24268,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.007,
+   "flags": [],
+   "hash": "c81415cd5f62cf6e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/111.mp3",
+    "bytes": 355107,
+    "sha256": "8c9320128ce18b8181364100633a360e2aed73bec9eaeb68ea33c55b2911aea4",
+    "duration_ms": 29022,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.02,
+   "flags": [],
+   "hash": "92e9db13072de7a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/112.mp3",
+    "bytes": 190536,
+    "sha256": "a92621e3d9b304491350e9d320a394e52b21507cf6f3acf3a65f6431da78b8e7",
+    "duration_ms": 15308,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "8685f9d291f2d408",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/113.mp3",
+    "bytes": 304011,
+    "sha256": "c33bf683f1065a71625d5d229397d65d2aae85c9ed78713d9808f13d938fa3aa",
+    "duration_ms": 24764,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "689a3fb90403045a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/114.mp3",
+    "bytes": 376734,
+    "sha256": "baa51e70d395cf290599cfc2dcecb74f193b9773ffd0e1cd8d8644c50b38dace",
+    "duration_ms": 30824,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.14,
+   "flags": [
+    "poor overall fit 0.14 (reciter median 0.06)"
+   ],
+   "hash": "755f70f84a0cf7c3",
+   "version": "1.0.0"
+  }
+ ]
+}

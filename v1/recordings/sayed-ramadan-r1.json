@@ -1,0 +1,2191 @@
+{
+ "id": "sayed-ramadan-r1",
+ "reciter": {
+  "id": "sayed-ramadan",
+  "name_en": "Sayed Ramadan",
+  "name_ar": "سيد رمضان"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/",
+  "mp3quran": {
+   "reciter_id": 36,
+   "moshaf_id": 36
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Sayeed Ramadan"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 25.04
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 25.04,
+    "unexplained_per_hour": 1.1,
+    "structural_surah_share": 0.009,
+    "poor_fit_surah_share": 0.088,
+    "pause_share": 0.974
+   }
+  },
+  "fit_median": 0.072,
+  "surahs_flagged": 26,
+  "boundaries_in_pause": 0.974,
+  "repeats_found": 1614
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/sayed-ramadan-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/001.mp3",
+    "bytes": 797543,
+    "sha256": "a2ee02364889b34e0043f059183ab9742f745a0d66d4a95ac00480d008e3e816",
+    "duration_ms": 49032,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "f35a19fcf1de4f72",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/sayed-ramadan-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/002.mp3",
+    "bytes": 111278856,
+    "sha256": "fb3abdb8b4eac8f2fbfca88e2fc024334b4957e56081372fd0444ddf7157fc03",
+    "duration_ms": 6954052,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "6d39e8345753f1c5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/sayed-ramadan-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/003.mp3",
+    "bytes": 61073109,
+    "sha256": "28eed909dffbe71872048ed7a30fd593916fec2cd7bb48046d1e34187e3c4bf0",
+    "duration_ms": 3816255,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.071,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "927d45289ccc8e5b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/sayed-ramadan-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/004.mp3",
+    "bytes": 62425207,
+    "sha256": "22d93e9451923e3398385a46ac23557b9c1d1450fad18fa699e0a6da005ce138",
+    "duration_ms": 3900761,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.07,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "5f55dc9ee699c425",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/sayed-ramadan-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/005.mp3",
+    "bytes": 51117739,
+    "sha256": "33875a03cf6fb5aa50e884cf49923458b1e18a3b3c1e902c8f54faba44ab18d6",
+    "duration_ms": 3194044,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "b1f04c3f4b71ce79",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/sayed-ramadan-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/006.mp3",
+    "bytes": 56761024,
+    "sha256": "35c089f9c1436c8f2d4627eb00605bb7a52894a16f3c7ad9f1d355d01e88b328",
+    "duration_ms": 3546749,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c2dc0ff2fb39827a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/sayed-ramadan-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/007.mp3",
+    "bytes": 66023418,
+    "sha256": "652f349800ac44ae0b4809cddc107b682125b26820bcd54836d25e5efef771c8",
+    "duration_ms": 4125649,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a9a983e42d1bc453",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/sayed-ramadan-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/008.mp3",
+    "bytes": 22962755,
+    "sha256": "10c0f9faa361c75776e724fb8c678e5b8628d2b33739c6a2a49373ebf8dc9e6e",
+    "duration_ms": 1434358,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "680e08f56a1d9ee5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/sayed-ramadan-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/009.mp3",
+    "bytes": 48452832,
+    "sha256": "65ebc90bd2a09a09b944c0c2b313dabe8b538aee4c066933a37dd064e8eb3866",
+    "duration_ms": 3027487,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.069,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "4393c024930b3fcb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/sayed-ramadan-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/010.mp3",
+    "bytes": 35827538,
+    "sha256": "0111124da830b96c3edf573834fe004710cdb9c4c3f242fb8d9d9cfc5a92db64",
+    "duration_ms": 2238407,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.074,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "f5fd9f97062a0610",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/sayed-ramadan-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/011.mp3",
+    "bytes": 35662027,
+    "sha256": "ca8fe89d55da778f02dfcbd48ee1e35ccf2aa297a32be14c60a6552020dce5f9",
+    "duration_ms": 2228062,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.065,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0ccb22a2ce21e043",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/sayed-ramadan-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/012.mp3",
+    "bytes": 33156361,
+    "sha256": "0e952cb7e04e318f949880f1e86ecc153c8fe14d676974c358615b012df56014",
+    "duration_ms": 2071458,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "564a3a7766c67c3c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/sayed-ramadan-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/013.mp3",
+    "bytes": 17966471,
+    "sha256": "57ffeb8c3265b553d00fca6db0f3530039797333a515a1b283c02bf2281bc66f",
+    "duration_ms": 1122090,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "01a90b7be5e51cd6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/sayed-ramadan-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/014.mp3",
+    "bytes": 16432108,
+    "sha256": "f86a0460e615f80c94d82bc6ffba87719e0727cad4829cf6c5fd42fbae1dbcea",
+    "duration_ms": 1026194,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "4f8ae6196faadd5b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/sayed-ramadan-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/015.mp3",
+    "bytes": 13708721,
+    "sha256": "2df6a8a4ae3dfa709eec55700e5a59180b36a74f6f20a8d58a22a1838cd71924",
+    "duration_ms": 855980,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "d495b71dfb88aae1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/sayed-ramadan-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/016.mp3",
+    "bytes": 35500694,
+    "sha256": "30ba1a3dbac98a677c3ff2bbe02a92bf91d101f2c11149841efeeabcec46aab4",
+    "duration_ms": 2217979,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.075,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "1232ce874094d39c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/sayed-ramadan-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/017.mp3",
+    "bytes": 30298356,
+    "sha256": "9959c18572b092943c8e42de34111bcfc787591fcdde04a9b136a2b10ca1584c",
+    "duration_ms": 1892833,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "209458e9bc2e01b1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/sayed-ramadan-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/018.mp3",
+    "bytes": 29958521,
+    "sha256": "21e985456dfd146094c4e57200babc37d867d7e1583dcd023c2149a88e298c5e",
+    "duration_ms": 1871595,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "5e7d622515fd1a8b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/sayed-ramadan-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/019.mp3",
+    "bytes": 18545762,
+    "sha256": "3eeb8faba75d5481aa226c59fc9a8a86f01cf0f62fd0529d0441e143fb2b781e",
+    "duration_ms": 1158296,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "de7586fdab450cc6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/sayed-ramadan-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/020.mp3",
+    "bytes": 24710242,
+    "sha256": "0bab43081f8e1544400f5de90b3354e0988a97500ae22db195bb4659a91847c3",
+    "duration_ms": 1543576,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "09639923a44c9288",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/sayed-ramadan-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/021.mp3",
+    "bytes": 23205171,
+    "sha256": "3cc74a366085bf616857a48f98d5da79246e63fcc118246b1ebbea83c0c84098",
+    "duration_ms": 1449509,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "ef5afcddad29019c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/sayed-ramadan-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/022.mp3",
+    "bytes": 24267623,
+    "sha256": "6bd0116db7993204329edaba1e3a7b55052fa0279191eeac9f01055073b9510c",
+    "duration_ms": 1515912,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.077,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "895bccd2816894ed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/sayed-ramadan-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/023.mp3",
+    "bytes": 22164871,
+    "sha256": "c7ac08900ec85832cb294aacfbbb9076160c6ef99fedf4444d980d4feeb6339c",
+    "duration_ms": 1384490,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "b72ccb4634627471",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/sayed-ramadan-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/024.mp3",
+    "bytes": 24741972,
+    "sha256": "078c0a0b2ddc23a7ecfed9650fef0e7750e1a981a591e9c5666befc9f578057d",
+    "duration_ms": 1545561,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "b7410ad4191d1766",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/sayed-ramadan-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/025.mp3",
+    "bytes": 15026546,
+    "sha256": "a048f352be4c8f71bd640949de170345bef1b82dc7998fcfbc549b03ef0b3a3b",
+    "duration_ms": 938344,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "cdf1fae8d164f47c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/sayed-ramadan-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/026.mp3",
+    "bytes": 27151960,
+    "sha256": "40fab18cee31ae6982b5218d6192244f59961446e5577ede6279d1f21daacb0d",
+    "duration_ms": 1696183,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "296b012f221dfb46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/sayed-ramadan-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/027.mp3",
+    "bytes": 23006223,
+    "sha256": "86dd2d92912274c3a75d83f941661fa7abebdb3e03b25a4349f8ef4fe24778c8",
+    "duration_ms": 1437074,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "2a2fe35a8838d9f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/sayed-ramadan-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/028.mp3",
+    "bytes": 27540244,
+    "sha256": "a1a7e3d880160e22e7e1b5597fe36766e9b627da748292ee735c4c51c89aed0d",
+    "duration_ms": 1720451,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.075,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "013dec129c96e45e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/sayed-ramadan-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/029.mp3",
+    "bytes": 18827467,
+    "sha256": "2ed4af5953043e8e71d8d167171dcf9b58dd2923096fe4312f293e71f6d41b27",
+    "duration_ms": 1175902,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.067,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b6720ba2cb2da575",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/sayed-ramadan-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/030.mp3",
+    "bytes": 14117903,
+    "sha256": "7b2d4958347dc16ca1dfaf4f7af8b9a8b98c3da408627433183df7be171c763f",
+    "duration_ms": 881554,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "3b07448c51768416",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/sayed-ramadan-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/031.mp3",
+    "bytes": 8661863,
+    "sha256": "e1467aaea04eacffc21f30b5ccf2ebc5a94c578aaefb029453cc2712ae8ac8cc",
+    "duration_ms": 540552,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.172,
+   "flags": [
+    "1 stretch(es) of speech not in the text",
+    "poor overall fit 0.172 (reciter median 0.07)",
+    "1 stretch(es) of speech not in the text; poor overall fit 0.172 (reciter median 0.07)"
+   ],
+   "hash": "1cc4dff2f0a41539",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/sayed-ramadan-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/032.mp3",
+    "bytes": 6146167,
+    "sha256": "97dc16571880a9e873aaa9b573536cd46af85cb6ec440b0e4b4cd861033b7a86",
+    "duration_ms": 383321,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "4615abee8c11a936",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/sayed-ramadan-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/033.mp3",
+    "bytes": 23872652,
+    "sha256": "725cd0168888df48512fed7f581031d3635fc71f58835574f3617ac526c342cb",
+    "duration_ms": 1491226,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "49cb243115ebb81a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/sayed-ramadan-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/034.mp3",
+    "bytes": 14995199,
+    "sha256": "9aa82567492b70fe2fafb0e0858ca2dc330e00d914ff6b5dcd9b9c0d9faa1237",
+    "duration_ms": 936385,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.072,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "7a8d05b1c4bf8421",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/sayed-ramadan-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/035.mp3",
+    "bytes": 13393161,
+    "sha256": "293d5dc2f19ac896e257354444ca7627dc556a563aa3b2958d3a98b8cb579eca",
+    "duration_ms": 836258,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.069,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6b05680381d0a73a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/sayed-ramadan-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/036.mp3",
+    "bytes": 13997112,
+    "sha256": "c0c2b5ef1efc97c53e6aaab299c16864fff87edc6bd64f476b2fd8d76ed52954",
+    "duration_ms": 874005,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "57f1e4ceaffbe1cd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/sayed-ramadan-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/037.mp3",
+    "bytes": 15478778,
+    "sha256": "ecda853d7966151c10f996854fd9125073f7473747ea447da0b9ccdfed24c071",
+    "duration_ms": 966609,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "bd40c8e1a69733ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/sayed-ramadan-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/038.mp3",
+    "bytes": 14202330,
+    "sha256": "706fef0c40fb7c262ec245be9733726cc3f267ebf32148450d85120a69e994be",
+    "duration_ms": 886831,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "47ca7076dca38c8d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/sayed-ramadan-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/039.mp3",
+    "bytes": 19325418,
+    "sha256": "e97da6d0f7ca9ee109402ea8858248d14184d2cef9be92ff864c5f1ce722d0e2",
+    "duration_ms": 1207014,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "34b18c1dd64bc8bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/sayed-ramadan-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/040.mp3",
+    "bytes": 18327332,
+    "sha256": "b8733f61cf8e029ccf06d7e42de8a4be73fe38d4df64d05e1bfebfe93daad4ce",
+    "duration_ms": 1144634,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "713f02476016f60e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/sayed-ramadan-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/041.mp3",
+    "bytes": 12612414,
+    "sha256": "dbe582082868f7fa70bb13cd739e31c25e3736ceb528b5766eef2e66b80da930",
+    "duration_ms": 787461,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "dff77cfa4a0f3a6a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/sayed-ramadan-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/042.mp3",
+    "bytes": 12921865,
+    "sha256": "ccf1c7519f50eed83fd598fc826c2d3992b13e171b2dd5bcec842f56a9e6b631",
+    "duration_ms": 806792,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "af51fbcd882c298d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/sayed-ramadan-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/043.mp3",
+    "bytes": 13025937,
+    "sha256": "39ef4e73d2ac9526c8158b314e26c37da7295d84c48fb53d08ddf822605f2410",
+    "duration_ms": 813296,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "e43800cb9beb0c2c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/sayed-ramadan-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/044.mp3",
+    "bytes": 5779617,
+    "sha256": "5c35c793315bbe2ae8df8a762065f5cc20a832e6133d9379501c89e07da75bfc",
+    "duration_ms": 360411,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "62d20830416b6470",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/sayed-ramadan-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/045.mp3",
+    "bytes": 7861890,
+    "sha256": "f5426f2085d4a78ae33a884f41a79ac33258499cbb8ede9d3db8b2e77a981dae",
+    "duration_ms": 490554,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "7c86a3d7a6efb968",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/sayed-ramadan-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/046.mp3",
+    "bytes": 12343248,
+    "sha256": "25889e4337351a8b5500df231d79f903691bb560ba41d12792de47a4ca2567a8",
+    "duration_ms": 770638,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.075,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "2d3cc1257e7fa4a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/sayed-ramadan-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/047.mp3",
+    "bytes": 11133256,
+    "sha256": "ebddb1714b4f4ae18f69a61555325b2c9100b01f6044a4870b06ee636d185d12",
+    "duration_ms": 695014,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "d11cc12e6a5eab76",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/sayed-ramadan-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/048.mp3",
+    "bytes": 11014556,
+    "sha256": "3f765ab5970f9710df5558b98250b9b8478ae71526801a2b9dc96135c874a11a",
+    "duration_ms": 687595,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "c90baae17ac532fd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/sayed-ramadan-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/049.mp3",
+    "bytes": 6022033,
+    "sha256": "171eab5aec4ccc73d5bcd368aaf1274ea22fd5b43e32ad4cfd2d49ce0bcce2a1",
+    "duration_ms": 375562,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "23fdce4aa36dda88",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/sayed-ramadan-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/050.mp3",
+    "bytes": 6214294,
+    "sha256": "cf4734307135a3f4166288bce523a55518aa2750e5179d141abb83948e137e1c",
+    "duration_ms": 387579,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "1d73fb844a10ba66",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/sayed-ramadan-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/051.mp3",
+    "bytes": 7128371,
+    "sha256": "0d65be4faf163f64e7c17ddec26113db5acbcb048950565ff83cb9f1bfa3b21f",
+    "duration_ms": 444709,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "2867577d432d09d6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/sayed-ramadan-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/052.mp3",
+    "bytes": 5982327,
+    "sha256": "2e27bf2bc097cfdbf336d40a17ae7069b25aa2e703c056c3f53946a38dd79038",
+    "duration_ms": 373081,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "d98b754e7bbeb89d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/sayed-ramadan-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/053.mp3",
+    "bytes": 5883689,
+    "sha256": "1e7c5f2ed1bd856c5e0122a4fb4dcf2f8fa7ec6c6187ed02a9397f465b65151a",
+    "duration_ms": 366916,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.1,
+   "flags": [],
+   "hash": "bbeeb2e76465eec3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/sayed-ramadan-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/054.mp3",
+    "bytes": 6088071,
+    "sha256": "65266bdfd7c3072e1fad0436813fd7fe4b7689ccc2d85ed9a6dcacc5164f2fae",
+    "duration_ms": 379690,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "78094155c81cbf08",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/sayed-ramadan-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/055.mp3",
+    "bytes": 8743365,
+    "sha256": "50083c9679814afdff15d31e500a2eb5559f245b8802abed49a2b450fc2efb53",
+    "duration_ms": 545646,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "b65e85a176cfd73e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/sayed-ramadan-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/056.mp3",
+    "bytes": 9147114,
+    "sha256": "0ac51ab399612a4d9b4b31dcf9625add14bad4b426b900c7dfae57775937ee74",
+    "duration_ms": 570880,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "06a7340fb1427c8c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/sayed-ramadan-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/057.mp3",
+    "bytes": 10132824,
+    "sha256": "13def145f5e6c3b2fec463f62723592efc90eff6a65d505b678889f32758cdd6",
+    "duration_ms": 632477,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "f886abd9efe403b6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/sayed-ramadan-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/058.mp3",
+    "bytes": 8754394,
+    "sha256": "b1175ad5f1d7b8591f1514a79ef020be83d53dbf693b6c21d60b86e55e198d27",
+    "duration_ms": 546325,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "af9b55978a018acd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/sayed-ramadan-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/059.mp3",
+    "bytes": 8471854,
+    "sha256": "9e150ca9e61f006e9fadc252feab63d23f20a230101fd6d46af36352c68b6754",
+    "duration_ms": 528666,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "38e58c8b94c415ae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/sayed-ramadan-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/060.mp3",
+    "bytes": 6620551,
+    "sha256": "2e3b054517b827eb38a3bd5155d66f7a39b3afeabfee2b86956cd577b2db6d19",
+    "duration_ms": 412970,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "404a5e9cf3fbaf2f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/sayed-ramadan-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/061.mp3",
+    "bytes": 3747499,
+    "sha256": "d87430eb7ef74fa65c6df93c7ce07cdd8f6d469cb0774dacd5fe4a55aefa5e95",
+    "duration_ms": 233404,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "b98d1e96cfeaf532",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/sayed-ramadan-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/062.mp3",
+    "bytes": 3056613,
+    "sha256": "e9fdbfc208a3c6f14336c77f8b4989806170e63c55856c34159f7c6768c63a8e",
+    "duration_ms": 190224,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "cb64bb80079f5d3e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/sayed-ramadan-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/063.mp3",
+    "bytes": 3206660,
+    "sha256": "28982ab1ac648132b558d377cb73dc6ff48e0fc3cc36d989fa9e4e1dd6962bdb",
+    "duration_ms": 199602,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "0d532298e6e2ee33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/sayed-ramadan-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/064.mp3",
+    "bytes": 4641932,
+    "sha256": "688c66f5eab51a245421344d332df397e9bdc103e3c30781fd9524f9530a2846",
+    "duration_ms": 289306,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "48eca32caa7a3e82",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/sayed-ramadan-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/065.mp3",
+    "bytes": 5260930,
+    "sha256": "793cd3712a1936665a80ba1fefc366ad47c692855f43e3ea2c714d65b0312414",
+    "duration_ms": 327994,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "67efcc52699f0d88",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/sayed-ramadan-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/066.mp3",
+    "bytes": 4888110,
+    "sha256": "7018bfd448d3b423dd6cb5e5888fed545be960fe6584443642e48ecea92ef4ba",
+    "duration_ms": 304692,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "2c599cedd20406a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/sayed-ramadan-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/067.mp3",
+    "bytes": 6376881,
+    "sha256": "70d1b374c94d76351537f438f51f1b155c4927ccea5d38777190596b00e3b5f2",
+    "duration_ms": 397740,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "1bde827054f6e328",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/sayed-ramadan-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/068.mp3",
+    "bytes": 6334667,
+    "sha256": "611e5418667a950a3a08b02eaab0d0b5b215f4163cf8353e0fa3f49269d664c9",
+    "duration_ms": 395102,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "766730636ece128a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/sayed-ramadan-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/069.mp3",
+    "bytes": 5107538,
+    "sha256": "3bdbdd7620048e446254a0e2fa3302fb72adfb2dbff8a27d8358363ac33406aa",
+    "duration_ms": 318407,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "6c0cda61ebc1e77b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/sayed-ramadan-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/070.mp3",
+    "bytes": 4623124,
+    "sha256": "95d7231bb7d39a40329642112ab425634837c8ec28a638194b7a4b79c30f550c",
+    "duration_ms": 288131,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "3290700f075c9855",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/sayed-ramadan-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/071.mp3",
+    "bytes": 4165458,
+    "sha256": "5b1c2092d4d92338c69d57682525e8d3f212ca24fd77fab1652e344b6dea1880",
+    "duration_ms": 259527,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "8752ddc52741f6dd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/sayed-ramadan-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/072.mp3",
+    "bytes": 4557086,
+    "sha256": "94435b2f368b091b4b1d029ac2625a91dd20227d5886b0de312d5d21b06354f8",
+    "duration_ms": 284003,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "93f2fa996a272e6e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/sayed-ramadan-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/073.mp3",
+    "bytes": 3567777,
+    "sha256": "c4202cac6fb36634ffa71461cd9ecd5d36575ea782ff395d2d51dc56cf359dec",
+    "duration_ms": 222171,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "1e469e3a64621f30",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/sayed-ramadan-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/074.mp3",
+    "bytes": 4533263,
+    "sha256": "7fed193aa6d752ab08000f94dc21e540f0e246ad13628ee365560384f2cbb66c",
+    "duration_ms": 282514,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "8fbb6b911bdb2d0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/sayed-ramadan-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/075.mp3",
+    "bytes": 3123904,
+    "sha256": "43fb254762e06f4d934cab02772e7385a004cd163996475bcf223f3a0ca9374d",
+    "duration_ms": 194429,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "a33076c5008010c1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/sayed-ramadan-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/076.mp3",
+    "bytes": 4637334,
+    "sha256": "ac299ba724e29d4f4af09e28798c7f3d19ac52f5b4ad927e6554fd51ed18dcda",
+    "duration_ms": 289019,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.087,
+   "flags": [],
+   "hash": "92318ef9bfe3fa79",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/sayed-ramadan-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/077.mp3",
+    "bytes": 4345599,
+    "sha256": "4d618c3493c9e0524fd6400d9899625e5461f97c84bbeaf7d9e8f01f143b26c1",
+    "duration_ms": 270785,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "8043737ca44db6de",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/sayed-ramadan-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/078.mp3",
+    "bytes": 4022934,
+    "sha256": "8e313186f2a6881e508f8ef9b16f0f8917da6ba53837f61241c8602ef517332b",
+    "duration_ms": 250619,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "b5861f17ebded5ce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/sayed-ramadan-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/079.mp3",
+    "bytes": 3735378,
+    "sha256": "f99eacfeb30962c12d5235c0c042588e7f6d77cc032a881c67d133c81421801d",
+    "duration_ms": 232647,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.098,
+   "flags": [],
+   "hash": "75801913a0408dcb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/sayed-ramadan-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/080.mp3",
+    "bytes": 3067898,
+    "sha256": "4c923d956d1ed33e8c260fcb564dc9df0306d098bfd2581d361c67f95b770706",
+    "duration_ms": 190929,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "c7d5cc55fdd05945",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/sayed-ramadan-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/081.mp3",
+    "bytes": 2165106,
+    "sha256": "178d7f4130077c3e02f4680918c3493f25a80131e4889c7dc5022fc071b59681",
+    "duration_ms": 134504,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "91c35999e79bf7f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/sayed-ramadan-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/082.mp3",
+    "bytes": 1831574,
+    "sha256": "ff4c72c35f397f54948e52f3d1589dd46d91ea0a8b6cd90d67614d02d8405f65",
+    "duration_ms": 113659,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "36dee4e60335b83e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/sayed-ramadan-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/083.mp3",
+    "bytes": 3611245,
+    "sha256": "e488dca157897dd8c05f438cb294ca428d0a609b8baeb065c761c6dafce6bec5",
+    "duration_ms": 224888,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "973437d268c89647",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/sayed-ramadan-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/084.mp3",
+    "bytes": 2068139,
+    "sha256": "e1b91175948ca967526b6dcefcaeb469e227ae0e2f0c9d8f969ef9439204bd21",
+    "duration_ms": 128444,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "25809c2d51b37c1d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/sayed-ramadan-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/085.mp3",
+    "bytes": 2229472,
+    "sha256": "638d886a2796e8d2fd686f2e41d7e7abf9cb11f9728c93b484d4a007a2ce7bd9",
+    "duration_ms": 138527,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "e8d4d260c2ae6dbb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/sayed-ramadan-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/086.mp3",
+    "bytes": 1286138,
+    "sha256": "102d4985a0a62c0e01e444d8a0e42d4ade6ae2475c797c6f2d53daacd488adc7",
+    "duration_ms": 79569,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "3ea94d2674a54559",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/sayed-ramadan-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/087.mp3",
+    "bytes": 1396479,
+    "sha256": "b3626e3aca2fda5e4fd8bcec6aaf2cb734c7c945925439fde245777577dbc438",
+    "duration_ms": 86465,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.124,
+   "flags": [
+    "poor overall fit 0.124 (reciter median 0.07)"
+   ],
+   "hash": "17f93554e4b100f7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/sayed-ramadan-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/088.mp3",
+    "bytes": 1811512,
+    "sha256": "79177d053b63572cec36d453abfd3caea655f24c7848c00af3a66b7a21e599b8",
+    "duration_ms": 112405,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "efd595f28ff4df94",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/sayed-ramadan-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/089.mp3",
+    "bytes": 2705945,
+    "sha256": "fd2dd5089c89d3c2e782273cbfb7bef79931f257e88c81e460e55e410f8e6262",
+    "duration_ms": 168307,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "0e1d635b2b7771c1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/sayed-ramadan-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/090.mp3",
+    "bytes": 1601697,
+    "sha256": "4a14d37e80c456a8a7dbdbe78aa71947951d6ace1ff786f20cb30a85a1d032c8",
+    "duration_ms": 99291,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "d5d08aa7d52f7a46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/sayed-ramadan-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/091.mp3",
+    "bytes": 1263986,
+    "sha256": "8e20c267d41f9806378abf6cfbfe480252af8cf00a5efc5369c53f09d1ca2969",
+    "duration_ms": 78184,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "c3d3e78ccff76a73",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/sayed-ramadan-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/092.mp3",
+    "bytes": 1501387,
+    "sha256": "166a735715a1ee2b37148dd5eaea812c2ec1029bf3d405646f27d51c70977617",
+    "duration_ms": 93022,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.127,
+   "flags": [
+    "poor overall fit 0.127 (reciter median 0.07)"
+   ],
+   "hash": "223637092436cd9a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/sayed-ramadan-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/093.mp3",
+    "bytes": 945501,
+    "sha256": "044abd652b46edbc93d3a9a9f02cd34fd08285795c8cf308193ced1959e60071",
+    "duration_ms": 58279,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "d81a8f0ce7f57406",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/sayed-ramadan-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/094.mp3",
+    "bytes": 655437,
+    "sha256": "ad3ac95309ac9f841e13518db1c7545b598ee01c2c36f322472635802b869eca",
+    "duration_ms": 40150,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.116,
+   "flags": [
+    "poor overall fit 0.116 (reciter median 0.07)",
+    "speech after the text (18 letters)",
+    "poor overall fit 0.116 (reciter median 0.07); speech after the text (18 letters)"
+   ],
+   "hash": "eac5131809a08a4e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/sayed-ramadan-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/095.mp3",
+    "bytes": 863581,
+    "sha256": "e850620a8fad38f3d0b29bdc12871d131cc10c20d18fcba001116cd8c18f471a",
+    "duration_ms": 53159,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "f7742819572c0580",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/sayed-ramadan-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/096.mp3",
+    "bytes": 1436185,
+    "sha256": "b19a23c2ea40492f049c13a33ed0ffd68fd89f6c67496476f43acf358cf96bfb",
+    "duration_ms": 88947,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.133,
+   "flags": [
+    "poor overall fit 0.133 (reciter median 0.07)"
+   ],
+   "hash": "8a29839cb29fb7ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/sayed-ramadan-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/097.mp3",
+    "bytes": 703503,
+    "sha256": "82eb734154dd29ffb4ea310b255c248d16690a8f2a4d9b75d13b5baa0c6ed00f",
+    "duration_ms": 43154,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.14,
+   "flags": [
+    "poor overall fit 0.14 (reciter median 0.07)"
+   ],
+   "hash": "059f370f0b3d4e5a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/sayed-ramadan-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/098.mp3",
+    "bytes": 1722069,
+    "sha256": "db684a53f9c5435a18aa2764c7557a358a5e604943592c9dcab93e248cf58a38",
+    "duration_ms": 106815,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a3fc631f6720f928",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/sayed-ramadan-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/099.mp3",
+    "bytes": 836832,
+    "sha256": "120461fa4b4ed8a7a101203b33d48a870f58764becf4084ce3186fb71fa9b204",
+    "duration_ms": 51487,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "6b968acace244dd6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/sayed-ramadan-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/100.mp3",
+    "bytes": 876956,
+    "sha256": "aecc9d5c01d87ce72571445f1d43f83b8e41d410605bec34b5c5d39504993c55",
+    "duration_ms": 53995,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "36cfada7b24901c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/sayed-ramadan-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/101.mp3",
+    "bytes": 808828,
+    "sha256": "b802eab76146c5f28856e3b2b49ca17335bdfc43f7922cfa29f8086d747afb0f",
+    "duration_ms": 49737,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.125,
+   "flags": [
+    "poor overall fit 0.125 (reciter median 0.07)"
+   ],
+   "hash": "6843abcf1f85efef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/sayed-ramadan-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/102.mp3",
+    "bytes": 780407,
+    "sha256": "fa6aabaf7ccbb63b0b6c6799d88f39f2e99626091e6471f96c9074dc1d7a1bcf",
+    "duration_ms": 47961,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "50b121e6faa2d576",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/sayed-ramadan-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/103.mp3",
+    "bytes": 485328,
+    "sha256": "8bb872e72f009986218925084dada65b31f5088c4c36bfefcfc15dd85cf332e7",
+    "duration_ms": 29518,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "570451c3d3d269f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/sayed-ramadan-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/104.mp3",
+    "bytes": 763271,
+    "sha256": "52aa8aa12b411a67bef88bbc5ad04f48a64221fd5fc49476b85bdc1e59086938",
+    "duration_ms": 46890,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.119,
+   "flags": [
+    "poor overall fit 0.119 (reciter median 0.07)"
+   ],
+   "hash": "31abd6db7ccbad27",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/sayed-ramadan-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/105.mp3",
+    "bytes": 660871,
+    "sha256": "13feab0cba44963a454397e4b2c8fdfc7f76e7e0562cbeaa1d9b13e62b2e8014",
+    "duration_ms": 40490,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "40a03e3253cecfe6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/sayed-ramadan-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/106.mp3",
+    "bytes": 573935,
+    "sha256": "5a61c61735fcd0d2d73ea34d66964819f586c1780f03293e063d36aa51066b34",
+    "duration_ms": 35056,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.15,
+   "flags": [
+    "poor overall fit 0.15 (reciter median 0.07)"
+   ],
+   "hash": "3afc0f07a5539655",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/sayed-ramadan-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/107.mp3",
+    "bytes": 735267,
+    "sha256": "38f9b9012e2f870f00a404b4482a9e46f002176130aa4feb3aa1f751824cc9b2",
+    "duration_ms": 45140,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "d6869811364fe047",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/sayed-ramadan-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/108.mp3",
+    "bytes": 408423,
+    "sha256": "4db0730ea148213816d626bd9edd14679ccfe358536c31eb3bac7a1b81e94105",
+    "duration_ms": 24712,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.087,
+   "flags": [],
+   "hash": "4a083edb37002505",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/sayed-ramadan-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/109.mp3",
+    "bytes": 625344,
+    "sha256": "2ea11603df9dfb9662fe4fc0ee84fb33571e35ac9d3bd0b94fca0a9d00b964d2",
+    "duration_ms": 38269,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "713c9b4016c23c4d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/sayed-ramadan-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/110.mp3",
+    "bytes": 553873,
+    "sha256": "de7a229a49fd1b83d49d742977bfb56639906aacf8204e4fd968afdf16f91fd0",
+    "duration_ms": 33802,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "ca39858872baff0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/sayed-ramadan-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/111.mp3",
+    "bytes": 578951,
+    "sha256": "0bf85c0582ddccbb2ac22b9d86c27b12350e966280f97313750910c8c256b00a",
+    "duration_ms": 35370,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.103,
+   "flags": [],
+   "hash": "96c31c2b03fdab2d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/sayed-ramadan-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/112.mp3",
+    "bytes": 404244,
+    "sha256": "7f338f19ffb478f36e43eb004c96fb32bd65dcd1ad8653fe4db7004b10b6696d",
+    "duration_ms": 24451,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "74d2ae35945bb898",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/sayed-ramadan-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/113.mp3",
+    "bytes": 545147,
+    "sha256": "f4ef36be96a57939ec6867e1bf48227a4f2b60b8c6b8c8064a9ae676d826cb00",
+    "duration_ms": 33254,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.15,
+   "flags": [
+    "poor overall fit 0.15 (reciter median 0.07)"
+   ],
+   "hash": "a5836cd53b197216",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/sayed-ramadan-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/114.mp3",
+    "bytes": 619075,
+    "sha256": "7c55c100b4ef18393240a24aaef746e2839a3e27f0aa7941d5513d3ea8ee2477",
+    "duration_ms": 37878,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "1aab7bf6b1250f11",
+   "version": "1.0.0"
+  }
+ ]
+}

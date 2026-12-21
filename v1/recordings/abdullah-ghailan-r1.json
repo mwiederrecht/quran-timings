@@ -1,0 +1,2145 @@
+{
+ "id": "abdullah-ghailan-r1",
+ "reciter": {
+  "id": "abdullah-ghailan",
+  "name_en": "Abdullah Ghailan",
+  "name_ar": "عبدالله غيلان"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/",
+  "mp3quran": {
+   "reciter_id": 63,
+   "moshaf_id": 63
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Abdullah Qaulan"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 28.33
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 28.33,
+    "unexplained_per_hour": 0,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.035,
+    "pause_share": 0.993
+   }
+  },
+  "fit_median": 0.033,
+  "surahs_flagged": 5,
+  "boundaries_in_pause": 0.993,
+  "repeats_found": 244
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/abdullah-ghailan-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/001.mp3",
+    "bytes": 669296,
+    "sha256": "6e144b8a756288c8ffddaef0ba51370a4e6547f10190eaf65e78fc4f72ee4e59",
+    "duration_ms": 53864,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "67affa33f59d3bd8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/abdullah-ghailan-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/002.mp3",
+    "bytes": 92471315,
+    "sha256": "b6d422eafa5a929f836e241ea05a8001ea8cc154d1f86b53ba62300b8c52e8d4",
+    "duration_ms": 7704007,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "eea9a8cc8c5f9bcc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/abdullah-ghailan-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/003.mp3",
+    "bytes": 51753155,
+    "sha256": "638603b9a8c7743c355f38ca9b8d2175a14447fe6604d6a79a7fbb9e08524ae7",
+    "duration_ms": 4310831,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "980a011993d65ef2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/abdullah-ghailan-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/004.mp3",
+    "bytes": 58877516,
+    "sha256": "9c57ff72bda972d0c987a8b452ce345dc7a6d1843a6e03659e5f63d23196cdb3",
+    "duration_ms": 4904516,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "929e2943b861c205",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/abdullah-ghailan-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/005.mp3",
+    "bytes": 42529945,
+    "sha256": "ffdfb28ed2a249325b3886c2d37fb3caf4f96830897d1813b852637536bf2dd0",
+    "duration_ms": 3542230,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "cea24e7eb80cb144",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/abdullah-ghailan-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/006.mp3",
+    "bytes": 47535475,
+    "sha256": "795036aa8ed90a1118d81605ae473fe8dbc54a80cb7542db42bf365664421d16",
+    "duration_ms": 3959354,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "8d6c9f14fe8c2c35",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/abdullah-ghailan-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/007.mp3",
+    "bytes": 53269493,
+    "sha256": "5e6c6b06e4d11723d336bd9bc30c99bb8f02ceee39fbf92cd08893807f02eda6",
+    "duration_ms": 4437185,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "73662e7681651fe6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/abdullah-ghailan-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/008.mp3",
+    "bytes": 19830583,
+    "sha256": "f7d24cf9373f8d16cb6133c451352de8b180adbf1b609381318e2b4e0fb551f5",
+    "duration_ms": 1650625,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "e52cff4c23eb4b06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/abdullah-ghailan-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/009.mp3",
+    "bytes": 39924933,
+    "sha256": "d476119adfbc36ddb167bf43a5fc00cba55a071a4282feeca2518aa85b21d8f3",
+    "duration_ms": 3325153,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "1034d827feeadd7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/abdullah-ghailan-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/010.mp3",
+    "bytes": 28431875,
+    "sha256": "03468afd1442b60220470c2fbd2e79a922cd5031f74c5727e838c60dc6fe5b8a",
+    "duration_ms": 2367399,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "9298957ee71dfe7a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/abdullah-ghailan-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/011.mp3",
+    "bytes": 29664071,
+    "sha256": "04e86364e38b8a59a2ecb4d58ed6af10800870062463835222f99295844d6775",
+    "duration_ms": 2470087,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "e31b94859b4736db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/abdullah-ghailan-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/012.mp3",
+    "bytes": 29022725,
+    "sha256": "24e37a9bbd49654d725e741e370f7692e6d60e949b0376bb0f1c180be741f009",
+    "duration_ms": 2416640,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "cc9060725945ae69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/abdullah-ghailan-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/013.mp3",
+    "bytes": 13637657,
+    "sha256": "25c76911569ecc8deb88e72c87339f71a1fb71e838dc155b05defe19595d22a5",
+    "duration_ms": 1134550,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "ba28722eef6fbb8d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/abdullah-ghailan-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/014.mp3",
+    "bytes": 14237292,
+    "sha256": "df5b8a2747355ebfb116609109be92b04fbfbdededa285e98ebd8f4b2010c841",
+    "duration_ms": 1184522,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "04fae696f437447c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/abdullah-ghailan-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/015.mp3",
+    "bytes": 10921425,
+    "sha256": "f87299d50b31adf5c1989070a0b03ac22499e77acdce8b6ff99e95cd157e9e78",
+    "duration_ms": 908199,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "18b1814e57ca13d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/abdullah-ghailan-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/016.mp3",
+    "bytes": 27703227,
+    "sha256": "fd08de232801b1f022d68bdacf7e3e63c513a63793a0f9307e25a282d278471e",
+    "duration_ms": 2306691,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "431a6d5ec0af9025",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/abdullah-ghailan-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/017.mp3",
+    "bytes": 24610675,
+    "sha256": "77bdacb4161756dcec82125bc8317e92bc25ffb3b05446e271c27d7ebe85f0c6",
+    "duration_ms": 2048967,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "35647300fd1c3583",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/abdullah-ghailan-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/018.mp3",
+    "bytes": 23526642,
+    "sha256": "a60f7516517c02cefff775efde613c4462f359eee9815ea9d7edc0b4be812316",
+    "duration_ms": 1958635,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "8c4875d276a35f3d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/abdullah-ghailan-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/019.mp3",
+    "bytes": 15711525,
+    "sha256": "f7be5ca4a09d43e8d7e517c68497fa1a74713047c493ca386828e5734f0ce6d4",
+    "duration_ms": 1307376,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "4b6239a6a10ac032",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/abdullah-ghailan-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/020.mp3",
+    "bytes": 20139505,
+    "sha256": "8ab5c0246004748e1f2c906b3e72816bae7ec10be301c7e7945e59f84c59f66c",
+    "duration_ms": 1676382,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "132665031100c9c6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/abdullah-ghailan-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/021.mp3",
+    "bytes": 19136555,
+    "sha256": "7e0a3e04b30ed8e0db18d93bb8d653fd921955f6506b47bd969de8903d0ec371",
+    "duration_ms": 1592790,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "e76345da377ae8ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/abdullah-ghailan-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/022.mp3",
+    "bytes": 18994859,
+    "sha256": "798cb49c51f6f3034864109e9a290a4f5c36da6db8622e7dc90198af545ca4b7",
+    "duration_ms": 1580983,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "ef61b9244be1defa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/abdullah-ghailan-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/023.mp3",
+    "bytes": 17135341,
+    "sha256": "0e41170345f527a86985e97d6b1600ac0f10f43b24738d89fcc88ee87a351ceb",
+    "duration_ms": 1426024,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "8099bc2ca3eb82b2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/abdullah-ghailan-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/024.mp3",
+    "bytes": 21393172,
+    "sha256": "bec0b8be402b402261097c863fbb5cd8e0d61b027f9f479992121593d2207191",
+    "duration_ms": 1780846,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "b18b03c85c0ac451",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/abdullah-ghailan-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/025.mp3",
+    "bytes": 15014086,
+    "sha256": "447e143ea606f20b57a59b3dbcff869087c7aa31b6ca8e449705ccd9727de8e3",
+    "duration_ms": 1249254,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "146017740cd811dd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/abdullah-ghailan-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/026.mp3",
+    "bytes": 21427582,
+    "sha256": "67b9da789dba7152443f7e6e7fa7135e0d7611ef1e8ab7fd3ecb9cb5fa81bce9",
+    "duration_ms": 1783719,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.022,
+   "flags": [],
+   "hash": "a71bf7bc257ed288",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/abdullah-ghailan-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/027.mp3",
+    "bytes": 19450320,
+    "sha256": "3eb6a608e40bda58ab4c37a8bb0dca32e3a7a95eeff0fc87e77ae99d63649419",
+    "duration_ms": 1618939,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "384bb7fdf7ce1ee5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/abdullah-ghailan-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/028.mp3",
+    "bytes": 47728853,
+    "sha256": "4af09e56dfc7ad7c1dccdd89a16b0fe929246c1c081b7847911ddeadbdbe1d61",
+    "duration_ms": 1986310,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "e25eb570355aca37",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/abdullah-ghailan-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/029.mp3",
+    "bytes": 15571155,
+    "sha256": "529524d4b54e4619e5aef469fb033239af5157e33d2a4dde7a3d8c4a51d75459",
+    "duration_ms": 1295674,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "1f160e767257add8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/abdullah-ghailan-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/030.mp3",
+    "bytes": 12877464,
+    "sha256": "7571fb54937cd2c65af73de600f51b187f17b0d7bc2ae47221a0888d7882aa3a",
+    "duration_ms": 1071203,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "7add934a5b3720e6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/abdullah-ghailan-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/031.mp3",
+    "bytes": 8151788,
+    "sha256": "2ce05574cefadda1ee8f1e28fb542834027731b9a2f74409d043d31e28d3be84",
+    "duration_ms": 677407,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "455580bf185a7f74",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/abdullah-ghailan-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/032.mp3",
+    "bytes": 5752519,
+    "sha256": "bbcc2390fca59453f9a334430233bfd3a18cc4bb35abd295a5043ac8b1631c71",
+    "duration_ms": 477466,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "75f14273c7f593a7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/abdullah-ghailan-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/033.mp3",
+    "bytes": 20316145,
+    "sha256": "f410103e0da25bf4f10b2b2f7a5032c61293895c4e3d45e0f1ed2eda7788f2f3",
+    "duration_ms": 1691089,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "9bb05b7f48774caf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/abdullah-ghailan-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/034.mp3",
+    "bytes": 14574601,
+    "sha256": "3499dfca58b5b3238aafd4442dc122ccd423781004f72768344914f398aee381",
+    "duration_ms": 1212630,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "f3bdedaf289a6c9c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/abdullah-ghailan-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/035.mp3",
+    "bytes": 11699446,
+    "sha256": "0f4a211924d2c21334b62b460a8a555cac95c2ca7512a869e8ee23ec267423cc",
+    "duration_ms": 973035,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "07f1e851a16a6693",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/abdullah-ghailan-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/036.mp3",
+    "bytes": 11777060,
+    "sha256": "f92dd3c375b07b2f0828f798deed5bce4c0b154a3547a78b6bd758be9b37734b",
+    "duration_ms": 979514,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "6c71ebecf7c1cb09",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/abdullah-ghailan-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/037.mp3",
+    "bytes": 14669010,
+    "sha256": "b6bcf71677f82784332bcba41f4d20c5a525bd0a2661a33e9792bb67c36c3f28",
+    "duration_ms": 1220493,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.023,
+   "flags": [],
+   "hash": "bf11c07e209d77f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/abdullah-ghailan-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/038.mp3",
+    "bytes": 11931719,
+    "sha256": "51c5db82d5466c7b68c40e76f8c94b2b2d933373c66f76ab0c23816c8425a0bd",
+    "duration_ms": 992392,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "356e4944d6c4f4a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/abdullah-ghailan-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/039.mp3",
+    "bytes": 18065659,
+    "sha256": "8a606eceb0e5b1f63f98b382b5fc1dee6e365de2edd341d0cdeeaba95e7b9348",
+    "duration_ms": 1503556,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "47136f42ad550252",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/abdullah-ghailan-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/040.mp3",
+    "bytes": 17885485,
+    "sha256": "34cfd932bb971209dd2e74f6a3019ea51e43fc9df99fa7603b94f95d79866fe5",
+    "duration_ms": 1488536,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "c807ff0283ba4f51",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/abdullah-ghailan-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/041.mp3",
+    "bytes": 13724510,
+    "sha256": "6d9a05095060924aab6c1a7dd06b0d09d9861458f27e95c2e74edbbfacf86d8c",
+    "duration_ms": 1141786,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "7163738d3f5b7273",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/abdullah-ghailan-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/042.mp3",
+    "bytes": 13384668,
+    "sha256": "7c2dba2efca6dbd8f28d6d9e27ffbd1767493f5542bd656b1d8c2bcfe89d68ac",
+    "duration_ms": 1113469,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "7339273913a4d338",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/abdullah-ghailan-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/043.mp3",
+    "bytes": 13900025,
+    "sha256": "e4df65708e4658494d38245d5f920829504f4e902c66f59aff2f77ea67ec25b0",
+    "duration_ms": 1156415,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "624f86f954736b59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/abdullah-ghailan-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/044.mp3",
+    "bytes": 6013627,
+    "sha256": "644fc3a2c23ca10fc6be8790f1f85f64445a7e0ed9b7c0e844499fa8c49ce19e",
+    "duration_ms": 499226,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "02d0b6a8d6d964fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/abdullah-ghailan-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/045.mp3",
+    "bytes": 7465316,
+    "sha256": "0de2e9926d9a1627e6b8ffc1cc1f91c488f1651cb9299b10b9b8c7d2b25aafb7",
+    "duration_ms": 620199,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "fc946ecd1fba5852",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/abdullah-ghailan-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/046.mp3",
+    "bytes": 10482471,
+    "sha256": "cb649b80519e0e1904abb90028e355eda6a57804f2deb3719a93f4ed6cddc4f8",
+    "duration_ms": 871628,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "d7fb75fec7e8d408",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/abdullah-ghailan-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/047.mp3",
+    "bytes": 8643150,
+    "sha256": "943ea3b5884d7cb9155d80b5b2ec7be7472d2cd20733863f31baba81978931d8",
+    "duration_ms": 718341,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "51fae79a5c14b1ff",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/abdullah-ghailan-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/048.mp3",
+    "bytes": 8785949,
+    "sha256": "0f81b62500bcaeae44dd5a86a9aeaf85d1002eba21b8eb08f88ce53db63e6b1b",
+    "duration_ms": 730253,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "8314b4f5d1a5b334",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/abdullah-ghailan-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/049.mp3",
+    "bytes": 5556716,
+    "sha256": "25f54c68f03eaeda429b3f6a1e9da5a29a1757ff890cea4f9249ede10265864c",
+    "duration_ms": 461140,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "d5a780a14cbf879a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/abdullah-ghailan-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/050.mp3",
+    "bytes": 6151855,
+    "sha256": "24f29e8d6f93b18a833e0ba03e4fb885d91733a1ae6baa2da0dcf02008708b5f",
+    "duration_ms": 510746,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "bf6ee2c9cfad0833",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/abdullah-ghailan-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/051.mp3",
+    "bytes": 5754422,
+    "sha256": "1bce0b6636a8483e50c29df422e75a4529729d4d2586ef15ba8cf404e7c529fa",
+    "duration_ms": 477623,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "85c49b9e82bd261e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/abdullah-ghailan-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/052.mp3",
+    "bytes": 5028699,
+    "sha256": "6d682d461bf42d4e7ce9a7065ba1e28a0094569e0f36433b18045108c5728a6d",
+    "duration_ms": 417149,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "197215d704eb3897",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/abdullah-ghailan-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/053.mp3",
+    "bytes": 5524409,
+    "sha256": "5b237e5adc989b795fe77016ff07621b8fcd69493c1eae243558759f6ee65962",
+    "duration_ms": 458449,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.074,
+   "flags": [
+    "poor overall fit 0.074 (reciter median 0.03)"
+   ],
+   "hash": "3af27171a0ff510a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/abdullah-ghailan-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/054.mp3",
+    "bytes": 5949047,
+    "sha256": "91d764005fbb50c5b6d6fd8acea45099c774ae551e0b29e5293a9684455ff2c3",
+    "duration_ms": 493845,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "e2d5b11d0581cdc4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/abdullah-ghailan-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/055.mp3",
+    "bytes": 7620490,
+    "sha256": "6474416d07881791bc16fb3d3f09d1e5c491f04d0d9fdabf14eb5db1d043c32e",
+    "duration_ms": 633130,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "7863356f22e3aee7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/abdullah-ghailan-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/056.mp3",
+    "bytes": 7270759,
+    "sha256": "76cdc0ef7dc1bdd38e79bdeb2b8d10327c2c39b8e8502278a565e235a30a1a0c",
+    "duration_ms": 603977,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "769a791eaa849560",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/abdullah-ghailan-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/057.mp3",
+    "bytes": 8975909,
+    "sha256": "9153879ccea6a46ff69ed8a5ab89d30bd9630d63fb206c148a955d46a8736989",
+    "duration_ms": 746083,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "56ed650d8a3fd3f5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/abdullah-ghailan-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/058.mp3",
+    "bytes": 7265339,
+    "sha256": "b573e5dc99530bafb0316e260648c26fdafbecc09e7ea29a4d1e4602a1e05ec5",
+    "duration_ms": 603533,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "3c4684a37cfa50f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/abdullah-ghailan-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/059.mp3",
+    "bytes": 7394300,
+    "sha256": "6dd7d3b093431c3b112a28b4fdd58a7f765d316e3183a96ad38bf04b5a9ae5c5",
+    "duration_ms": 614269,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "110782c8e662bc3d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/abdullah-ghailan-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/060.mp3",
+    "bytes": 6102068,
+    "sha256": "68944f85f3f62df057fd707f0edd61976d4eb615c603d637a0e3af405f32303f",
+    "duration_ms": 506593,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "bcb80d75235d5839",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/abdullah-ghailan-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/061.mp3",
+    "bytes": 3377965,
+    "sha256": "ee9f41e2eef4ca573212f4fe83767e4d7d5876eb3cba5547d8fcf8f0e88a7929",
+    "duration_ms": 279589,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "f907aea2dbafaaad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/abdullah-ghailan-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/062.mp3",
+    "bytes": 2622825,
+    "sha256": "1bd5cb609a1fb2c3bd4503641686085bc6a72b7a9fcce51ac87143743b9427da",
+    "duration_ms": 216660,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "f660161feb072b14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/abdullah-ghailan-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/063.mp3",
+    "bytes": 3047604,
+    "sha256": "ac066c6bedf484cd9dabb51712897c32eb15e6f3feb1fa0d29c299aff5530280",
+    "duration_ms": 252056,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "5d131a9f3264d8eb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/abdullah-ghailan-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/064.mp3",
+    "bytes": 3826691,
+    "sha256": "520830ef2166497323702aa536e0a7bc09a70496117b3a948aec84d00cbb691e",
+    "duration_ms": 316970,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "941b5ba7cc86eb49",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/abdullah-ghailan-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/065.mp3",
+    "bytes": 4701133,
+    "sha256": "e3e6b19f6fb2004cc57de4f440d69d21caf820ebe26b22db430dd6874294bbbe",
+    "duration_ms": 389851,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.035,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "9167eae86233b832",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/abdullah-ghailan-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/066.mp3",
+    "bytes": 4054771,
+    "sha256": "144278aa87d7e191667d031fb440447d8f527d388d43abc138e28d924f134342",
+    "duration_ms": 335987,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "688b1d0fa6270e7f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/abdullah-ghailan-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/067.mp3",
+    "bytes": 4757861,
+    "sha256": "c94e156513e30567729aa36fa9745a9c87f98a486b99248b18e11af5b28692bb",
+    "duration_ms": 394580,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "33743df30c735d63",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/abdullah-ghailan-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/068.mp3",
+    "bytes": 4848140,
+    "sha256": "a80120b12fbaacf7d5bc6e25a2bf7b7b5e0843a6e29a9e409ffeab43b977b781",
+    "duration_ms": 402103,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "6f36391cf0a187c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/abdullah-ghailan-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/069.mp3",
+    "bytes": 4262088,
+    "sha256": "b3b70e1d70c79ca576dfba65354db871afdd1d5cbfc8a1a37edec44ebe154e8b",
+    "duration_ms": 353254,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "ec21f834173b7752",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/abdullah-ghailan-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/070.mp3",
+    "bytes": 3444141,
+    "sha256": "65909bd114bfff27a937ba937ff5896ab1cb5bf84d69b06575ae5075b3ddff39",
+    "duration_ms": 285100,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "7ab2e814409fe9df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/abdullah-ghailan-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/071.mp3",
+    "bytes": 3571048,
+    "sha256": "4b83dd4df622916997841f5f7fe474319aa2cbc3d204aa30f75120a19811251f",
+    "duration_ms": 295680,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.022,
+   "flags": [],
+   "hash": "fb753e05ec996348",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/abdullah-ghailan-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/072.mp3",
+    "bytes": 4158192,
+    "sha256": "835ce751910d16ef7e11462db187ee0541af4fc0cc9f7d6101f361a9137a83eb",
+    "duration_ms": 344607,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "c80793380c015a8a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/abdullah-ghailan-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/073.mp3",
+    "bytes": 3036964,
+    "sha256": "b95fbb144b09824cadf815f06922c84fb20990c8f995a999ad229d13c4ccd23b",
+    "duration_ms": 251167,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "c56512d654394a98",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/abdullah-ghailan-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/074.mp3",
+    "bytes": 3891779,
+    "sha256": "2c6e1c795078254d41cdc043e02edf0e437056438e2cf25b01d41ca483252d3d",
+    "duration_ms": 322403,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.02,
+   "flags": [],
+   "hash": "e3e54da272e1e200",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/abdullah-ghailan-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/075.mp3",
+    "bytes": 2570613,
+    "sha256": "b21535756ee765b7aba5bca7ebbefc95d22d8b8f8b66a162b0a84909f9f1d358",
+    "duration_ms": 212297,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "13cdfe59928a76d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/abdullah-ghailan-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/076.mp3",
+    "bytes": 4062895,
+    "sha256": "98b35a9e25505de82f1555a21813f83e60a544d8a503ea989495218982664fee",
+    "duration_ms": 336666,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "08f5768fcea70f33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/abdullah-ghailan-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/077.mp3",
+    "bytes": 3173930,
+    "sha256": "39cdb1425bfa91eacf4bbb8d2d94e8e77fe8e78a50229fca5011774fe1431cce",
+    "duration_ms": 262583,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "e1a543199f01bd45",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/abdullah-ghailan-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/078.mp3",
+    "bytes": 3083322,
+    "sha256": "9745fcbcb2359b6723e55fcbc0b15622428e82b8fee37cde1b41a0d1469f5e75",
+    "duration_ms": 255034,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "36ff6ffdb7ac6626",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/abdullah-ghailan-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/079.mp3",
+    "bytes": 2880838,
+    "sha256": "df290fbe41bbaaa3e820f6e686a420eb6fc00e9a9130323b8f582e0663cbe8ab",
+    "duration_ms": 238158,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "772f4b71552343c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/abdullah-ghailan-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/080.mp3",
+    "bytes": 2325021,
+    "sha256": "9ae857525dcb15b547ddc493577abc47aa5760a5b301e7229a4de05f0036ac1a",
+    "duration_ms": 191843,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "31509deefbc97056",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/abdullah-ghailan-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/081.mp3",
+    "bytes": 1665534,
+    "sha256": "a66707d4e9f8c42b30259ab22e3d24c189f0e5d0734e224638113df9e23a65d0",
+    "duration_ms": 136882,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "5ce15d6489a4a45e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/abdullah-ghailan-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/082.mp3",
+    "bytes": 1326332,
+    "sha256": "ba4c9b5bc93b7fc26a473fe3f5959c80d2d3aa48be8e67b2f2ff1eff1fb6cac7",
+    "duration_ms": 108617,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.006,
+   "flags": [],
+   "hash": "307e7a84d9703ecb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/abdullah-ghailan-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/083.mp3",
+    "bytes": 2981907,
+    "sha256": "da587e33dd6c50ee3ab6989fa5af6d1fa9d6d6d131edbba9afc8091fe29993dd",
+    "duration_ms": 246570,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "77bc8664e0782bcc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/abdullah-ghailan-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/084.mp3",
+    "bytes": 1697813,
+    "sha256": "6cccd9eaea902b15fcaeb01fa066558ca7705cba244c6146c528d759436fe261",
+    "duration_ms": 139572,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "6779e04a0d76e657",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/abdullah-ghailan-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/085.mp3",
+    "bytes": 1665188,
+    "sha256": "0818ee0d7d50ee955e5c2a9ce815b2f21880a9574cb820b4ff6730b0fbbd379d",
+    "duration_ms": 136856,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.022,
+   "flags": [],
+   "hash": "b7207388e0acc1bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/abdullah-ghailan-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/086.mp3",
+    "bytes": 1039192,
+    "sha256": "813de7778359731652e18e8e46e7cfbd45b4a886d371dae595550917bca4d0f6",
+    "duration_ms": 84689,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.018,
+   "flags": [],
+   "hash": "cc21a658deb977d0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/abdullah-ghailan-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/087.mp3",
+    "bytes": 1072414,
+    "sha256": "0b460919caaee3ac87fb9273bdda914d2c17bb3bb4c39288ca26890b96c5a4f0",
+    "duration_ms": 87458,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.082,
+   "flags": [
+    "poor overall fit 0.082 (reciter median 0.03)"
+   ],
+   "hash": "350a27f3900c1fdc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/abdullah-ghailan-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/088.mp3",
+    "bytes": 1382137,
+    "sha256": "ff4670361406728b07ca8e589e752a3fc0a8c78fe299a934b2368ec9c6105259",
+    "duration_ms": 113267,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.018,
+   "flags": [],
+   "hash": "7c10c57d6cff8376",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/abdullah-ghailan-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/089.mp3",
+    "bytes": 2150736,
+    "sha256": "f29a125c308852b44d1df13e273734c512bc42d82693ca12c81d9c4d1d596d43",
+    "duration_ms": 177319,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "122ecd879b5149ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/abdullah-ghailan-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/090.mp3",
+    "bytes": 1184939,
+    "sha256": "a54429ec63487ef98f979cec9e0c19a3b9d36e6f1805e62e1daee1802cec1e30",
+    "duration_ms": 96836,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "18d36242eeda840b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/abdullah-ghailan-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/091.mp3",
+    "bytes": 876799,
+    "sha256": "79af3755d17d5e4ddd2d6db137ad8e32bf76628da1acf5126a5dc15853b8ad94",
+    "duration_ms": 71158,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.002,
+   "flags": [],
+   "hash": "ff293e88a7756b1d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/abdullah-ghailan-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/092.mp3",
+    "bytes": 1168325,
+    "sha256": "de72a001f02e9f400494fa09bdba5e4e7523d0788bbae9ace833d45e2555b810",
+    "duration_ms": 95451,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.094,
+   "flags": [
+    "poor overall fit 0.094 (reciter median 0.03)"
+   ],
+   "hash": "1db9fb3dde933b49",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/abdullah-ghailan-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/093.mp3",
+    "bytes": 689352,
+    "sha256": "5f2bf1d0762f47fe442cc9225d5c7503a22d0c165c1beeb6fcba205f300cf40a",
+    "duration_ms": 55536,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "9e388967c023d245",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/abdullah-ghailan-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/094.mp3",
+    "bytes": 424794,
+    "sha256": "8963fe587537972442014aaa98ac3d0c688c961cfa59e5a9352cd90e5ea294a7",
+    "duration_ms": 33489,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "871225959112deff",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/abdullah-ghailan-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/095.mp3",
+    "bytes": 550784,
+    "sha256": "ff772229426bba0d6f69cde1dc6029280587403c17588b186d7245d657344d56",
+    "duration_ms": 43990,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.007,
+   "flags": [],
+   "hash": "2a61cf970b0910ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/abdullah-ghailan-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/096.mp3",
+    "bytes": 1021621,
+    "sha256": "ebd81caa6185252a22e33ac3a730b445b4c62172a7ff41302bbe3f1a98d45cb1",
+    "duration_ms": 83226,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "ec7b43a06a85df89",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/abdullah-ghailan-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/097.mp3",
+    "bytes": 480280,
+    "sha256": "0f41c73abb1f26a11229258b0a424592f67161b3fc127e7e89d2b77caabaf8a9",
+    "duration_ms": 38113,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "c801c0d109c70925",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/abdullah-ghailan-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/098.mp3",
+    "bytes": 1292801,
+    "sha256": "cd80cea8e6190e1caf968c89e69ff838a19c147cd30cd9a195f380ed768bbf11",
+    "duration_ms": 105822,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "181b5f9786170602",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/abdullah-ghailan-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/099.mp3",
+    "bytes": 584981,
+    "sha256": "720d0cd31d8f7c6a636fbbb060ce0d051b9bf6b8d9e540a314f5bb26e90e41b5",
+    "duration_ms": 46838,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "b86ab3d3322fde55",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/abdullah-ghailan-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/100.mp3",
+    "bytes": 608177,
+    "sha256": "a5746b9d75217416fb03f9613db1fa0108e2fa905c25c331d055780979df34c9",
+    "duration_ms": 48771,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.009,
+   "flags": [],
+   "hash": "1d487c094a803e6f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/abdullah-ghailan-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/101.mp3",
+    "bytes": 584358,
+    "sha256": "001932cc19389fbbe096e255b2940053ff74dc2fcf27f04bdd8c3a896c5ab23a",
+    "duration_ms": 46785,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "17c127999b28511e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/abdullah-ghailan-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/102.mp3",
+    "bytes": 486549,
+    "sha256": "f45184d00ebc36b237277df7aaa698ef8828af8f64f9a7ecdb9fac3f6d7ca986",
+    "duration_ms": 38635,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.011,
+   "flags": [],
+   "hash": "c7ac3cf23e7f3dd4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/abdullah-ghailan-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/103.mp3",
+    "bytes": 265529,
+    "sha256": "512774a20a45b2dccf416121b82f8699dc4c5b046cf8b4396a75aac15f6a3b92",
+    "duration_ms": 20219,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0,
+   "flags": [],
+   "hash": "d40029fa317cf123",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/abdullah-ghailan-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/104.mp3",
+    "bytes": 526042,
+    "sha256": "2cd0f4cdce38a1ef37aa668d0e6d4a90c5a97d225a98c38c88686c83b58f840e",
+    "duration_ms": 41927,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "0283c2f150b31837",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/abdullah-ghailan-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/105.mp3",
+    "bytes": 393433,
+    "sha256": "c3615c44b6449b309b12d437c3c900115f96c36b50fa4a01d876e189183a212a",
+    "duration_ms": 30877,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.013,
+   "flags": [],
+   "hash": "bf127d1e1acb9835",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/abdullah-ghailan-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/106.mp3",
+    "bytes": 389348,
+    "sha256": "7c1bd002a3e54918682ad8616e1736ce4927bd35963319ecfbe3b75da81c3f48",
+    "duration_ms": 30537,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.016,
+   "flags": [],
+   "hash": "d5ec572fa062bd3f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/abdullah-ghailan-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/107.mp3",
+    "bytes": 450187,
+    "sha256": "2bdc5a3abb09bf5d6632d406e4e1da41133371cd7d64c3d7495c07c7af3554ab",
+    "duration_ms": 35605,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.011,
+   "flags": [],
+   "hash": "90c3b0069dff1e7a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/abdullah-ghailan-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/108.mp3",
+    "bytes": 229826,
+    "sha256": "195b1ef55e0ba392d34c9f8c4408f905edc5a612c2d83770f952e914a9f22653",
+    "duration_ms": 17241,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0,
+   "flags": [],
+   "hash": "fffa2889bd5fbdc2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/abdullah-ghailan-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/109.mp3",
+    "bytes": 522606,
+    "sha256": "785c43d78d220b1d13dd780edd7ee15d3f71fb46ae6f3aba79e89cd75b1e07fb",
+    "duration_ms": 41639,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0,
+   "flags": [],
+   "hash": "4ab12161a3762535",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/abdullah-ghailan-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/110.mp3",
+    "bytes": 370544,
+    "sha256": "b5640879ce89cc8d6517347330adb0c7deec5d157358c4435a58a2acfc6253fe",
+    "duration_ms": 28970,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "45d9596f89f97f30",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/abdullah-ghailan-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/111.mp3",
+    "bytes": 420713,
+    "sha256": "e10ac990b3493ae004f0c899daa8d7c8e3664f4c665100890b7406c05b7a5f64",
+    "duration_ms": 33149,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "4ec3a4b859abd3c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/abdullah-ghailan-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/112.mp3",
+    "bytes": 226366,
+    "sha256": "a4f5e28aefa3252d4c35e86d6c063b60a28e9e7af9ab7e93f8a02c106ce5094a",
+    "duration_ms": 16954,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.003,
+   "flags": [],
+   "hash": "fa2c004d89991f53",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/abdullah-ghailan-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/113.mp3",
+    "bytes": 373061,
+    "sha256": "cba3a252a582d548ad0416d0dfc6fbf4cd715d739d064f509912e11d2fa59c58",
+    "duration_ms": 29179,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "3a65b01ba621e6d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/abdullah-ghailan-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/114.mp3",
+    "bytes": 489146,
+    "sha256": "a2166f1343edde824bc86bac4b19d2f74630fb3e24e0444d575d5543ab2676cd",
+    "duration_ms": 38844,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.108,
+   "flags": [
+    "poor overall fit 0.108 (reciter median 0.03)"
+   ],
+   "hash": "14481972384343b0",
+   "version": "1.0.0"
+  }
+ ]
+}

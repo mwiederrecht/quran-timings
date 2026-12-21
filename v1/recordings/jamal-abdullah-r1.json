@@ -1,0 +1,2157 @@
+{
+ "id": "jamal-abdullah-r1",
+ "reciter": {
+  "id": "jamal-abdullah",
+  "name_en": "Jamal Shaker Abdullah",
+  "name_ar": "جمال شاكر عبدالله"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/",
+  "mp3quran": {
+   "reciter_id": 18,
+   "moshaf_id": 18
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Jamal Shaker Abdullah"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 22.47
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 22.47,
+    "unexplained_per_hour": 0.2,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.061,
+    "pause_share": 1
+   }
+  },
+  "fit_median": 0.029,
+  "surahs_flagged": 11,
+  "boundaries_in_pause": 1,
+  "repeats_found": 821
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/jamal-abdullah-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/001.mp3",
+    "bytes": 326778,
+    "sha256": "f6fdb9fddb5685817235af060de944b09cff49c0b01d49efb6659d43d4ec9a33",
+    "duration_ms": 39706,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "48024be872bf2db0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/jamal-abdullah-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/002.mp3",
+    "bytes": 47998367,
+    "sha256": "b673e80df1c15a7c1e48f5004981253044f09b64710ed06ca6f8f5a4a0c3bbde",
+    "duration_ms": 5998655,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "2e19cfa30f71a340",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/jamal-abdullah-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/003.mp3",
+    "bytes": 27656498,
+    "sha256": "ac2150ac0f056cb8815e477daa6e5e6678a14c24a8b2b84c49fe657e96be9e6e",
+    "duration_ms": 3455922,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "a11baef171d3277c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/jamal-abdullah-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/004.mp3",
+    "bytes": 29509311,
+    "sha256": "ff30a55421e49b2b35313e23f46a5ef946d30efe1c99bdca6d05dd79bd772fec",
+    "duration_ms": 3687523,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "3146a9845c15c22e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/jamal-abdullah-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/005.mp3",
+    "bytes": 22396904,
+    "sha256": "3843dffbb4d48eaa0bb11e270a82bee12809d0efd363be739fad2d58509c6617",
+    "duration_ms": 2798472,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.03,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "6908dd53153e3965",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/jamal-abdullah-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/006.mp3",
+    "bytes": 23731652,
+    "sha256": "1d1a48c2d0a569d34284d29cbfd7b975c0420c73809d385eb3c7a51b44fe886a",
+    "duration_ms": 2965316,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "31ba1976382ead43",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/jamal-abdullah-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/007.mp3",
+    "bytes": 26889543,
+    "sha256": "37a096ef433a6bc83f3924374a9619c33dfb0beca3a285890e26980f0eb8c51c",
+    "duration_ms": 3360052,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.029,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0922e69c709285e4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/jamal-abdullah-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/008.mp3",
+    "bytes": 9806506,
+    "sha256": "3f17ff01e5ed9d8f983ef6f5ffcf338c0658f78551a4cfc707f4d36ee3a996fe",
+    "duration_ms": 1224673,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.023,
+   "flags": [],
+   "hash": "40787d9e2e3172ff",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/jamal-abdullah-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/009.mp3",
+    "bytes": 20783997,
+    "sha256": "01828bd8c95f09eabdb81fbb88b8d35357cf282fa3c5c0a67c46a7174e6db4be",
+    "duration_ms": 2596859,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "b87b10606923eea5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/jamal-abdullah-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/010.mp3",
+    "bytes": 14150141,
+    "sha256": "b5d238c24b9258f190f4898d43c4095e247f1b6286b1b1d8132bc1a6aaabfb6e",
+    "duration_ms": 1767628,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "06d7d18cb33c40f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/jamal-abdullah-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/011.mp3",
+    "bytes": 14649182,
+    "sha256": "30d1f904c32b3d8e5ea5937237c8656efa037cada8a1241f3dd7d14cc1a3f843",
+    "duration_ms": 1830008,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "5baffaab5d8d2cd7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/jamal-abdullah-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/012.mp3",
+    "bytes": 14785648,
+    "sha256": "768427ce8f9d092b44acebbb40e0e311f8bbec297e870107cc891ed465fb54d9",
+    "duration_ms": 1847066,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "b98afe0c66b3b745",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/jamal-abdullah-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/013.mp3",
+    "bytes": 6885805,
+    "sha256": "ac2f313b96a4e1a0e5ec2b9566edf3b7336140cbf06239ba97656344e112d23d",
+    "duration_ms": 859585,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "7619741d52244e33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/jamal-abdullah-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/014.mp3",
+    "bytes": 6610788,
+    "sha256": "86410783828872c349caff53630007fdf65d45262836bcd97a8e3968e5b9d246",
+    "duration_ms": 825208,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "14b3ea4141b34d80",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/jamal-abdullah-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/015.mp3",
+    "bytes": 5235285,
+    "sha256": "e4b8a229b26013650395c2104df088ef2d72f109525064e1186a10219146eba5",
+    "duration_ms": 653270,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "a30c3c9357cd38c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/jamal-abdullah-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/016.mp3",
+    "bytes": 14460062,
+    "sha256": "7dafb13b62da6ea2c9d8cf3561653f094ece8ec2b316cd62d54660d4302cbcee",
+    "duration_ms": 1806367,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.029,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "730507079aabab22",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/jamal-abdullah-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/017.mp3",
+    "bytes": 12195350,
+    "sha256": "67c106689dba87da5e299e553fbfadc1f76338805ed86f3e4b35f3cb7aee90a0",
+    "duration_ms": 1523278,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "d664dc5f6a5f1ccc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/jamal-abdullah-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/018.mp3",
+    "bytes": 12317394,
+    "sha256": "738a430b5999bb7445feab048b6d3ddad758078b1cd0cbf800c7270db2c49328",
+    "duration_ms": 1538534,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "cb704e872bbaf6a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/jamal-abdullah-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/019.mp3",
+    "bytes": 7586512,
+    "sha256": "19818e9ef3e8f519375aa9dfe5dc848fb77811fa3d3e54aaa9496ce04ccabd32",
+    "duration_ms": 947174,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "a28a79cf4a73985a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/jamal-abdullah-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/020.mp3",
+    "bytes": 10664570,
+    "sha256": "c253abe25f7bc7b61a46e305962e65c93f98d5e0aa224a55801777f6bded8f3d",
+    "duration_ms": 1331931,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "62a4905702a06e0d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/jamal-abdullah-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/021.mp3",
+    "bytes": 10198347,
+    "sha256": "08b6534c21baaf09ff353b098500b2262a1434e1595602d33d05e8f2c4c06bb2",
+    "duration_ms": 1273652,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "7b059396a23b6ac2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/jamal-abdullah-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/022.mp3",
+    "bytes": 10210253,
+    "sha256": "6e8f756cd7bd830b17327d8a248008a67c0ac3cf8fcccd48a5dafdb4e78956f6",
+    "duration_ms": 1275141,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "073f172a02eeae2b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/jamal-abdullah-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/023.mp3",
+    "bytes": 10015910,
+    "sha256": "9b186f879c2764ee8de4bd030dbb601366e881f19ee3e3780f4279d74da60a0a",
+    "duration_ms": 1250847,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.021,
+   "flags": [],
+   "hash": "750ae75e5e0c6813",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/jamal-abdullah-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/024.mp3",
+    "bytes": 10922871,
+    "sha256": "9651f8a52d9c69beda6e11defdfed3d84b276cf468b85011eef6ea8801ff0a54",
+    "duration_ms": 1364219,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "b574f76643cececb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/jamal-abdullah-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/025.mp3",
+    "bytes": 7579204,
+    "sha256": "0f2b6ee60af5ee08abd36ce2277761e17a5d98f85174d4a46d3f0bb20df05394",
+    "duration_ms": 946260,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "32911efcc8aa265a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/jamal-abdullah-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/026.mp3",
+    "bytes": 10981815,
+    "sha256": "f2d3df31d5c46cae833661c07fed268552b2a946d570a731d4d2477a7d54fb73",
+    "duration_ms": 1371585,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "48ef0e613e66f119",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/jamal-abdullah-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/027.mp3",
+    "bytes": 9507663,
+    "sha256": "e087ac7176a26885a368795cc6af384f48b87302fae9b3bf84d25abf4cd13a42",
+    "duration_ms": 1187318,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "c5b9414158749f07",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/jamal-abdullah-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/028.mp3",
+    "bytes": 12460129,
+    "sha256": "7b0c973c132732366ba2966829977a65a70056fdbee24cd5a9a706e33b56eef7",
+    "duration_ms": 1556376,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "6a4c4e6b57584144",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/jamal-abdullah-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/029.mp3",
+    "bytes": 7888915,
+    "sha256": "fb727ebd08a6bcee501557b812b92f35c53edda9db62dc53a73cbbdf1272f215",
+    "duration_ms": 984973,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "fad688522f1bd85f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/jamal-abdullah-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/030.mp3",
+    "bytes": 6848607,
+    "sha256": "2ab4eafdc94bd4869afe961097e478ca0a0b3139bf59f0248844bb4af059dcca",
+    "duration_ms": 854936,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "810fe33950b820c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/jamal-abdullah-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/031.mp3",
+    "bytes": 4997464,
+    "sha256": "bb3151287ca116b2349206b9ddd1f787b28ec4266f30c6ecd47fc37131e3500d",
+    "duration_ms": 623543,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "aa1883ed21c5d972",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/jamal-abdullah-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/032.mp3",
+    "bytes": 3566378,
+    "sha256": "388700ae9c9b8ffb84f1f7e6c46295ca63d20b9d65922149598eb5e6194d36c2",
+    "duration_ms": 444656,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "7dda2bb81ac98c31",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/jamal-abdullah-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/033.mp3",
+    "bytes": 12088145,
+    "sha256": "306f0e7f541ab1a524b67753299672b5bd0e65db174b3f67aaf9742a3a0649b3",
+    "duration_ms": 1509878,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "0090986225ec31cf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/jamal-abdullah-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/034.mp3",
+    "bytes": 6754353,
+    "sha256": "477fb775971d2a4ba41db3da0ee925b47c13a37527edbbed4ca20163e379321a",
+    "duration_ms": 843154,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.029,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "57c58b223b4fabdc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/jamal-abdullah-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/035.mp3",
+    "bytes": 7334690,
+    "sha256": "e5f532e0e277aa0b097f46836e97bafea0486d20c17359fc3a4d58b7a98a1ec7",
+    "duration_ms": 915696,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "05f97bae1b502772",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/jamal-abdullah-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/036.mp3",
+    "bytes": 6941392,
+    "sha256": "e58f09cb1c658ed0998bbe98d28f6b1aa786d96cb4627ac702c739a93ded99af",
+    "duration_ms": 866534,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "fdb071c423ff88b3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/jamal-abdullah-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/037.mp3",
+    "bytes": 8141986,
+    "sha256": "46f89ebf35b4e580e53b94cd51a79223dd2eecdab765ae69eb985d02a1562807",
+    "duration_ms": 1016607,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.018,
+   "flags": [],
+   "hash": "e112cf02decc8c30",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/jamal-abdullah-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/038.mp3",
+    "bytes": 6498976,
+    "sha256": "cc3d5c56ad07f32dad1253acab77ac32998023a608cdcae1079123885b774e29",
+    "duration_ms": 811233,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "b91efbfe0a81b570",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/jamal-abdullah-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/039.mp3",
+    "bytes": 10495094,
+    "sha256": "95862db91e89df19cfa2d4305133f466ad346fe74ec79fc227510e0331117464",
+    "duration_ms": 1310746,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "d4115bf823d5da28",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/jamal-abdullah-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/040.mp3",
+    "bytes": 10280050,
+    "sha256": "be9fea77a936edc9a74c0c17c0b1d3d0784e3810d9ac3a77ce8a183e4dc1c6c8",
+    "duration_ms": 1283866,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "eeb5e7e8c1159599",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/jamal-abdullah-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/041.mp3",
+    "bytes": 6530960,
+    "sha256": "01e55d34f124c4f992f9164b8b4aec49b2077f0c44a15103967a40ff358d33c1",
+    "duration_ms": 815229,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "dd581f1457b449ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/jamal-abdullah-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/042.mp3",
+    "bytes": 6711311,
+    "sha256": "20ba63585134a210066b19498290b88b6d57f7b7cfdc3a1b600da5d3f8374981",
+    "duration_ms": 837773,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "bcaf8622e6d34cd9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/jamal-abdullah-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/043.mp3",
+    "bytes": 7714625,
+    "sha256": "933ba6a0db24fccce60a6368b8a4ceb59addbb996ce5ecae39140bfa7c1e0b3f",
+    "duration_ms": 963187,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "1527f01ed5991451",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/jamal-abdullah-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/044.mp3",
+    "bytes": 3439109,
+    "sha256": "1651397f37227b5333d9604883812793250c4a951bb03bd27649021cb340f819",
+    "duration_ms": 428748,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.02,
+   "flags": [],
+   "hash": "80373628f386f88e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/jamal-abdullah-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/045.mp3",
+    "bytes": 4217978,
+    "sha256": "7ac22a84392d1a4b31ee8b97a87454e8a4b0576ddc1fcf868564c2278dc1042b",
+    "duration_ms": 526106,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "9bc58ac0325bc011",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/jamal-abdullah-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/046.mp3",
+    "bytes": 5262245,
+    "sha256": "a96dea31cc36580dda3c96b328dfeb26c9ca17124680ab539542d27245f09b54",
+    "duration_ms": 656640,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "65ade07735d711e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/jamal-abdullah-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/047.mp3",
+    "bytes": 4808968,
+    "sha256": "33af30dc275f27ba8cd780f87e44cec3bbc735cb261ace014fd2228345a99ba0",
+    "duration_ms": 599980,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "2903c86151c08c96",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/jamal-abdullah-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/048.mp3",
+    "bytes": 4802279,
+    "sha256": "f3cc8fa379f001bcce40e5ed862eaaa7bbbd5d3cfcd37172b90d281a89ac3278",
+    "duration_ms": 599144,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "5d61cd4339ded244",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/jamal-abdullah-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/049.mp3",
+    "bytes": 3002553,
+    "sha256": "9c2eb2c6bb7028295a055f19d7ced216b2a7e8a264ec86ac85ad9e7fcf1c88c8",
+    "duration_ms": 374178,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "f46939bbf182c2c3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/jamal-abdullah-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/050.mp3",
+    "bytes": 3467518,
+    "sha256": "ee513490e74873ee2bf21286ed9286a021348c80413ce5ba27ad9ad6c5cab447",
+    "duration_ms": 432300,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "08258b7b2378ad22",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/jamal-abdullah-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/051.mp3",
+    "bytes": 3183111,
+    "sha256": "d16b97b60bf3a15c46fde74c7455484df73516684a4be89d20e997e4158478f7",
+    "duration_ms": 396748,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "b1099c2bc5a09673",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/jamal-abdullah-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/052.mp3",
+    "bytes": 2627426,
+    "sha256": "a950af555908f978a310c70c024f2bb04a4df28b65439aad1916f3bbcae4c36b",
+    "duration_ms": 327288,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "82767ac2a824981f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/jamal-abdullah-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/053.mp3",
+    "bytes": 2952392,
+    "sha256": "ebef577dc9ec2d7094d5206b77020c45dd3e602812ca5f8dfbedfa63e494316a",
+    "duration_ms": 367909,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.084,
+   "flags": [
+    "poor overall fit 0.084 (reciter median 0.03)"
+   ],
+   "hash": "91f34d7b7d8e4462",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/jamal-abdullah-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/054.mp3",
+    "bytes": 3044554,
+    "sha256": "df00dea943b08f8fe8ff93497f481453fb35cef9bc601e60b74ca52a1f739f34",
+    "duration_ms": 379429,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "7ea169ecc9573447",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/jamal-abdullah-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/055.mp3",
+    "bytes": 4374293,
+    "sha256": "7a5b7ceb9be33ffd596f8eaa0cdafea898e646220fe5ace7d037a7f33b29a42f",
+    "duration_ms": 545646,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "0b4efc2e75b57963",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/jamal-abdullah-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/056.mp3",
+    "bytes": 4385371,
+    "sha256": "ec5f1e5944dca463775c5c08c79cb03e8a2d9f19c25776da8ddf7ce396d85e65",
+    "duration_ms": 547030,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "87e9607f21e17164",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/jamal-abdullah-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/057.mp3",
+    "bytes": 5243228,
+    "sha256": "93ae9141bf664cdaff4e10497105403dfc21c81dc6e2219263638bbe914e271c",
+    "duration_ms": 654263,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "7bc41130f6d82c41",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/jamal-abdullah-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/058.mp3",
+    "bytes": 4123314,
+    "sha256": "980f086f84fe3fab9be9ebadfee88390cb83fa0acaba7d055ac8228e2f523cf4",
+    "duration_ms": 514273,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "58cf3453ffbe78a4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/jamal-abdullah-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/059.mp3",
+    "bytes": 4266039,
+    "sha256": "02d8b1d2b16e5619b4619354339e9f61e4dfcad3643a439c609de476282d2974",
+    "duration_ms": 532114,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "a1290ba0ddcb55b4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/jamal-abdullah-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/060.mp3",
+    "bytes": 3255424,
+    "sha256": "1cdd54c925d542707a44458296540039185f99fd8af2acc6b0bcc7d46d8dec0c",
+    "duration_ms": 405786,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "780bcab5c235247b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/jamal-abdullah-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/061.mp3",
+    "bytes": 1980219,
+    "sha256": "7ce429afcd57f2f2c0be37fe20aa529ab1c63f047ef43114769ea1a68c83ff9b",
+    "duration_ms": 246387,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "a513369841c24c15",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/jamal-abdullah-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/062.mp3",
+    "bytes": 1542621,
+    "sha256": "00d7de5dff1c0a23fe62969a23625d45e0f687e6856a3316eb0bfebdb6982b7f",
+    "duration_ms": 191687,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "d5fe16d83abf4a61",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/jamal-abdullah-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/063.mp3",
+    "bytes": 1571046,
+    "sha256": "c01e36bec4912b6061dc86b0499e695bad9732465b57a50f3a4ffb9478275fd1",
+    "duration_ms": 195239,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "c2834a1a9451b51e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/jamal-abdullah-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/064.mp3",
+    "bytes": 2039368,
+    "sha256": "a2dc9bd7d388433468af5e0247fd1eb63436b7253674c46505e84a6648370c76",
+    "duration_ms": 253780,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "cc55fd59ef9dbbd2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/jamal-abdullah-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/065.mp3",
+    "bytes": 2581037,
+    "sha256": "d95921701ee64d23a807a0ed8f68c910250962d2495a69af87d5d9f40c1da20c",
+    "duration_ms": 321489,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "93886844e54653a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/jamal-abdullah-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/066.mp3",
+    "bytes": 2233715,
+    "sha256": "52e5aba635208782f0d6ca902064c78ca59007e9f813d648f202f3825dc3db04",
+    "duration_ms": 278074,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "76f8df5cc8d7f2d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/jamal-abdullah-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/067.mp3",
+    "bytes": 2705796,
+    "sha256": "b412991ba03a336a6b3dd97ca5972d97ee18acd92b78855d808313abc34f8f54",
+    "duration_ms": 337084,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "12553f78961908a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/jamal-abdullah-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/068.mp3",
+    "bytes": 2827633,
+    "sha256": "5e373a29a91d84dc4dfbd7007e8d8d35f89aee71acb23beeb02550c80e600738",
+    "duration_ms": 352314,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.021,
+   "flags": [],
+   "hash": "49212a607b424cb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/jamal-abdullah-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/069.mp3",
+    "bytes": 2275720,
+    "sha256": "e42eeb3eb5c616a9d711749ba10839c56fdcc3b007b7ff58e0d96d49f3c88010",
+    "duration_ms": 283324,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.018,
+   "flags": [],
+   "hash": "bd040cb4ea381a3f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/jamal-abdullah-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/070.mp3",
+    "bytes": 1954938,
+    "sha256": "14a8dcbde43ef82e951b7f2f7ed388e9aad3b2e66f75f4239fc9376a7f9cd169",
+    "duration_ms": 243226,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "5fee751ad215033b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/jamal-abdullah-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/071.mp3",
+    "bytes": 1910204,
+    "sha256": "26a26e2d2f6e727620776944aaadd111406417149baa714dd9e510756492d75e",
+    "duration_ms": 237636,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "862d90ed7fb78e68",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/jamal-abdullah-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/072.mp3",
+    "bytes": 2359516,
+    "sha256": "cb8c5685386d357f6d005553477eb0b5b6f1fa33dc984eb6ede701c824660a9a",
+    "duration_ms": 293799,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "95d3244812d91913",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/jamal-abdullah-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/073.mp3",
+    "bytes": 1828300,
+    "sha256": "420421768036da9ca0000a98167516250e6e07eaab456f219f766e2daac88775",
+    "duration_ms": 227396,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "221fe848d4753c69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/jamal-abdullah-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/074.mp3",
+    "bytes": 2224112,
+    "sha256": "fa78b110e701826abc54138635cf737e7d2c0efeb3ca7527c577d39e2f8f366b",
+    "duration_ms": 276872,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "13114296069037e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/jamal-abdullah-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/075.mp3",
+    "bytes": 1508558,
+    "sha256": "902c559b22f92525b329df40ac90fbd1ba039d21903761af1567ac776a270575",
+    "duration_ms": 187429,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.072,
+   "flags": [
+    "poor overall fit 0.072 (reciter median 0.03)"
+   ],
+   "hash": "75d5960fc5d170ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/jamal-abdullah-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/076.mp3",
+    "bytes": 2432870,
+    "sha256": "ad956ecaa2b8573b1759cc506ffb8d85eb3b35e2461fd32f1e2355b523a3f365",
+    "duration_ms": 302968,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "19af3afc9cfe2417",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/jamal-abdullah-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/077.mp3",
+    "bytes": 1914189,
+    "sha256": "5f81adada97481d64930630269ca3df53ff6f5a0caee84bddaa42dd55973c93c",
+    "duration_ms": 238132,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "fdaefd736af481bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/jamal-abdullah-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/078.mp3",
+    "bytes": 1914810,
+    "sha256": "443c8d4af9fac971debe1ddeb65b6f40ddf38887fb30666462dd8c054c610629",
+    "duration_ms": 238211,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "6074caf261147b8d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/jamal-abdullah-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/079.mp3",
+    "bytes": 1698938,
+    "sha256": "709e20098c5940c07ac4220ccb2c1594589da3049ca55c598d436ed0d99c136d",
+    "duration_ms": 211226,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "736c2c128641c80a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/jamal-abdullah-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/080.mp3",
+    "bytes": 1392566,
+    "sha256": "b496cc5e9d026c7c68036d581fc4359a1a7d670d2e9f5f3f3edd22216a137df9",
+    "duration_ms": 172931,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "4c8234b6adcd25ca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/jamal-abdullah-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/081.mp3",
+    "bytes": 940967,
+    "sha256": "dfa7f6643e2dd116a60c4bbe1169653a7e904afb529019259a6082bf215902f1",
+    "duration_ms": 116480,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.017,
+   "flags": [],
+   "hash": "9514b90bd9efb59d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/jamal-abdullah-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/082.mp3",
+    "bytes": 771069,
+    "sha256": "7b7b15b072c1d7979faee838e337d6ac3c3d720eeaddcb9155188698771fe395",
+    "duration_ms": 95242,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.003,
+   "flags": [],
+   "hash": "8285cff5e7d046cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/jamal-abdullah-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/083.mp3",
+    "bytes": 1630399,
+    "sha256": "0ad33c3808690b5384e600988eaed240263cfe7060d4eab95bb48636f4f65160",
+    "duration_ms": 202658,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.014,
+   "flags": [],
+   "hash": "77adf0741767dfcf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/jamal-abdullah-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/084.mp3",
+    "bytes": 938463,
+    "sha256": "6a60a7981290d54a793fa5e6f084ee394b34c78e24a3d07cf71fb4f0aad5bf9d",
+    "duration_ms": 116167,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.005,
+   "flags": [],
+   "hash": "82a5e7458e08d287",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/jamal-abdullah-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/085.mp3",
+    "bytes": 1060292,
+    "sha256": "709a6ebe2f44e11067ae0a8b570bb406bfbaecd445dc5dd895851823c276d52a",
+    "duration_ms": 131396,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.013,
+   "flags": [],
+   "hash": "5ec43a4a7571408e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/jamal-abdullah-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/086.mp3",
+    "bytes": 637736,
+    "sha256": "6523a2c7481bf3b8bba217f3febcf5e7afc8d9c3b43cd2e241d59d61b91b7611",
+    "duration_ms": 78576,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "99aa6dd94f86bbca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/jamal-abdullah-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/087.mp3",
+    "bytes": 683709,
+    "sha256": "18cb9eeda18ca811f03052ed03ea1e02fdac44a0e1231bf095da8ba9f86c2606",
+    "duration_ms": 84323,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.074,
+   "flags": [
+    "poor overall fit 0.074 (reciter median 0.03)"
+   ],
+   "hash": "ef914239747289a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/jamal-abdullah-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/088.mp3",
+    "bytes": 852575,
+    "sha256": "8aad643fae386fb4703c613c9ad7c7436bc1f60c7b833aeead045312bdb068a5",
+    "duration_ms": 105430,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.008,
+   "flags": [],
+   "hash": "17da4e5e7e6a2514",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/jamal-abdullah-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/089.mp3",
+    "bytes": 1284943,
+    "sha256": "636e48b93c171ce4a5a1103e474de91fbf0949d9fc76a5f27f6f5bb59d4943e4",
+    "duration_ms": 159478,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "136874a5087eabc0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/jamal-abdullah-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/090.mp3",
+    "bytes": 679949,
+    "sha256": "8d9e9ea3cdd89badb38e8a000e697dcb14ecdd290569d0f3d696899900802b06",
+    "duration_ms": 83853,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "780e85506159e5d0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/jamal-abdullah-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/091.mp3",
+    "bytes": 559370,
+    "sha256": "179ea0c80106bfee5c92d14e71ca07f7fe65a1151c545da0c0f705f2ff5b7526",
+    "duration_ms": 68780,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.02,
+   "flags": [],
+   "hash": "6631158168309a4d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/jamal-abdullah-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/092.mp3",
+    "bytes": 740970,
+    "sha256": "0e28e863e86da468fe570a3597ce92584b9e1a514d605b7acfa11678921ef452",
+    "duration_ms": 91481,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.078,
+   "flags": [
+    "poor overall fit 0.078 (reciter median 0.03)"
+   ],
+   "hash": "c3504987f7a0cc1d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/jamal-abdullah-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/093.mp3",
+    "bytes": 428336,
+    "sha256": "ba2b28496d06eb5baebebcf33c12028238c18423ffcb011df438648ff9cd3ce7",
+    "duration_ms": 52402,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "1a122a085cb799ac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/jamal-abdullah-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/094.mp3",
+    "bytes": 248827,
+    "sha256": "15ae0fbce1a94f0e046dad89702b24102c261f603d898d17a4cbd461db5f034d",
+    "duration_ms": 29962,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "9c61753acd4d588c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/jamal-abdullah-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/095.mp3",
+    "bytes": 373581,
+    "sha256": "d9b69f9b9ded750f3e96452777edba303e3b9537cd68de93b83f3464282ed2e4",
+    "duration_ms": 45558,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "43ec7333809c4462",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/jamal-abdullah-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/096.mp3",
+    "bytes": 604508,
+    "sha256": "0b227ed7bb148a4de1275df657432ec1272990ae6fbdb6ca573dc695d60189a5",
+    "duration_ms": 74423,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.078,
+   "flags": [
+    "poor overall fit 0.078 (reciter median 0.03)"
+   ],
+   "hash": "efc329de1bb6957e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/jamal-abdullah-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/097.mp3",
+    "bytes": 281841,
+    "sha256": "4f5553fc9b76555eeb3f336ba03b23b28c010dfab0414d38079c1f7fc018c946",
+    "duration_ms": 34090,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.019,
+   "flags": [],
+   "hash": "d7a5cc61be0bb026",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/jamal-abdullah-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/098.mp3",
+    "bytes": 763129,
+    "sha256": "1ada15849de728a8cdec659ca141073d0786dc2d39ba2cd80f29de148b3ced5d",
+    "duration_ms": 94250,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "867e03c2b4102ba9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/jamal-abdullah-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/099.mp3",
+    "bytes": 352902,
+    "sha256": "d82c048005c0be2db944e78a9ea8454068c1caf4a2ab660a5f6e7caebd8bd025",
+    "duration_ms": 42971,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "20e107d32fc0c0ce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/jamal-abdullah-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/100.mp3",
+    "bytes": 411624,
+    "sha256": "9341ee24e1bd8ca1ae8d2f55743db174a87dc9d3176caff24b7b5c2ec30df551",
+    "duration_ms": 50312,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0,
+   "flags": [],
+   "hash": "e82d1d367634f388",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/jamal-abdullah-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/101.mp3",
+    "bytes": 341825,
+    "sha256": "07c8c11a6bc0fa0aa811bec999e0a04bec1a17f413b4f5d3190907a1c8ca14bc",
+    "duration_ms": 41587,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.013,
+   "flags": [],
+   "hash": "12bc858db9eb9cf0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/jamal-abdullah-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/102.mp3",
+    "bytes": 308599,
+    "sha256": "2acbc959f3f7932887bcac278fbbf5f9621ae48dc9db8119ee8dc69321caf51b",
+    "duration_ms": 37434,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.003,
+   "flags": [],
+   "hash": "cd91fe4aa798beb7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/jamal-abdullah-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/103.mp3",
+    "bytes": 155200,
+    "sha256": "02418454c91273556b06fb9be29906d8deb4a9e7d898e1f5b746deeaeec87056",
+    "duration_ms": 18260,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.005,
+   "flags": [],
+   "hash": "44d2270c393cf98f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/jamal-abdullah-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/104.mp3",
+    "bytes": 316956,
+    "sha256": "f8e3a79dbb0c997763af5a1992d311cf1a4ee2d7aece50fe13140fd5e4130e16",
+    "duration_ms": 38478,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "503784610825ba33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/jamal-abdullah-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/105.mp3",
+    "bytes": 241924,
+    "sha256": "a4482ba3b97a6f1157056df8b543d8865caaaaa3f9b4d438d176fb9e4c0cdcb0",
+    "duration_ms": 29100,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.002,
+   "flags": [],
+   "hash": "a15b59db62948875",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/jamal-abdullah-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/106.mp3",
+    "bytes": 204519,
+    "sha256": "6aa88d6eb3bd10f6c8ce8fea41d4550004420b5683170a770ac1636dacec7524",
+    "duration_ms": 24424,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "4f8d83d9bcc8d959",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/jamal-abdullah-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/107.mp3",
+    "bytes": 278500,
+    "sha256": "0bc8c4119ed7904efd55207f92ef9e152539161921adda9433984958e8886f1f",
+    "duration_ms": 33672,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.018,
+   "flags": [],
+   "hash": "820ed18dd17712fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/jamal-abdullah-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/108.mp3",
+    "bytes": 126993,
+    "sha256": "776863dd910d8c5180c2c33d8857106058bc798345d01cd69bd6ccb6de187cc1",
+    "duration_ms": 14733,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.076,
+   "flags": [
+    "poor overall fit 0.076 (reciter median 0.03)"
+   ],
+   "hash": "10912c1d266b9a51",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/jamal-abdullah-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/109.mp3",
+    "bytes": 240260,
+    "sha256": "ba95da3cae5ce9271325e3e13d7e7416962ddc36570179c9b58b77f2d1545512",
+    "duration_ms": 28891,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.003,
+   "flags": [],
+   "hash": "b40cc60e6714881f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/jamal-abdullah-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/110.mp3",
+    "bytes": 212042,
+    "sha256": "73def90307d0f657360ab807b91b189ca9cb6013cbb7272b714cc532f80a1054",
+    "duration_ms": 25365,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.009,
+   "flags": [],
+   "hash": "2d0295ed5a0d40c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/jamal-abdullah-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/111.mp3",
+    "bytes": 220194,
+    "sha256": "b61ab1897e1c68a6043b31aafad1de24f2723d5f7ad41e13ad7ba32dc37491ff",
+    "duration_ms": 26384,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "a17cca98421f15cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/jamal-abdullah-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/112.mp3",
+    "bytes": 130544,
+    "sha256": "d807ffc2974d634879ffdf4fbe7ec0bef94bb3ed2dbfa42a6136c2042ec931b8",
+    "duration_ms": 15177,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0,
+   "flags": [],
+   "hash": "2a9861e2aac07903",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/jamal-abdullah-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/113.mp3",
+    "bytes": 214761,
+    "sha256": "bd22c82e8bbe66fcc96f4c76bb375550651f6c4975007415ce9b8ef43f1e2310",
+    "duration_ms": 25704,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.021,
+   "flags": [],
+   "hash": "0112cee78e28df94",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/jamal-abdullah-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/114.mp3",
+    "bytes": 240252,
+    "sha256": "28a46f672f7d8641acb6c8ec0789791617b0abccafeee2779d261853a4a4cf59",
+    "duration_ms": 28891,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.112,
+   "flags": [
+    "poor overall fit 0.112 (reciter median 0.03)"
+   ],
+   "hash": "07def4adc7f2dc96",
+   "version": "1.0.0"
+  }
+ ]
+}

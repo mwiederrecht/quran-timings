@@ -1,0 +1,2155 @@
+{
+ "id": "saleh-sahood-r1",
+ "reciter": {
+  "id": "saleh-sahood",
+  "name_en": "Saleh Al-Sahood",
+  "name_ar": "صالح الصاهود"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/",
+  "mp3quran": {
+   "reciter_id": 40,
+   "moshaf_id": 40
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Saleh Alsahood"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 26.86
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 26.86,
+    "unexplained_per_hour": 0.4,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.009,
+    "pause_share": 0.994
+   }
+  },
+  "fit_median": 0.047,
+  "surahs_flagged": 10,
+  "boundaries_in_pause": 0.994,
+  "repeats_found": 1938
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/saleh-sahood-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/001.mp3",
+    "bytes": 759156,
+    "sha256": "896ca6a9a6edcf4c881f2812a317dfa8114723192b0f5ff3a84d24908414cf9f",
+    "duration_ms": 47020,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "32491ba24e0f7de4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/saleh-sahood-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/002.mp3",
+    "bytes": 116211533,
+    "sha256": "614613e41a3c54276cce847a1234965be27ef9cd936d83e4e7528af0a4c7fcf1",
+    "duration_ms": 7254363,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "82ba3a364b821b40",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/saleh-sahood-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/003.mp3",
+    "bytes": 70813293,
+    "sha256": "dc02ad439f1080e4beb7ed57c697296d6eb44cc5756484f078b471b16a014d6d",
+    "duration_ms": 4425404,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "0523f7f81b2217c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/saleh-sahood-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/004.mp3",
+    "bytes": 73647892,
+    "sha256": "d543610640d69b2e3e58cbb7c2fcf837f357986640e78b5b41f4a50c942cf807",
+    "duration_ms": 4602567,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.048,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "4dc4c5d0761051b4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/saleh-sahood-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/005.mp3",
+    "bytes": 55543574,
+    "sha256": "40f6b3f28340c17b605702b3909ac60f1c2007f425f4f50821a26db62257b948",
+    "duration_ms": 3471047,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "eb982137f5c2b087",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/saleh-sahood-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/006.mp3",
+    "bytes": 60026602,
+    "sha256": "eb6a9987dc040e0956584c8ee9b05cf5f9f48c64298e7f9832a2b01c045045e2",
+    "duration_ms": 3751236,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "570980862251982c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/saleh-sahood-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/007.mp3",
+    "bytes": 67670658,
+    "sha256": "56cc50930bcdd5285d4ed1bc547e4c9e45937b8f83f70579dda50fc7ccf7582b",
+    "duration_ms": 4228989,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "3bce82cf2e2ebc8e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/saleh-sahood-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/008.mp3",
+    "bytes": 28027193,
+    "sha256": "7fade527e6960007bbc14f7e7462704be0387e22d884e28c062557ea5995145e",
+    "duration_ms": 1750230,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "863fe1385034993c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/saleh-sahood-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/009.mp3",
+    "bytes": 51999238,
+    "sha256": "ed1a4b0ece1121839d149ec839f9beb841046db158cedfa94fb16242f4da887d",
+    "duration_ms": 3248483,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "a737f7c0d2570fd8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/saleh-sahood-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/010.mp3",
+    "bytes": 35613603,
+    "sha256": "51801da02c0d1795b95f61c333fb02eb5b75fde2f3a59a7c5c31f7ce21f15aa5",
+    "duration_ms": 2225424,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "4694860249e35218",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/saleh-sahood-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/011.mp3",
+    "bytes": 36868734,
+    "sha256": "4487ea4970ec41ad699645310b63c19e572d5fd3641656483eee58a8e0253e74",
+    "duration_ms": 2303869,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.042,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0f441524a8acb350",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/saleh-sahood-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/012.mp3",
+    "bytes": 34139461,
+    "sha256": "858e94161217445d07b2bb8e2078ad0d374b498a98150f7485bc5f0da243807e",
+    "duration_ms": 2133290,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "d7f910af40fa2995",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/saleh-sahood-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/013.mp3",
+    "bytes": 16151336,
+    "sha256": "7ff10c10a9bb848912700e488493e056241891bfb4d28a7d6db08a3af65118df",
+    "duration_ms": 1009032,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "b8b3f114175d3e6f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/saleh-sahood-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/014.mp3",
+    "bytes": 17683574,
+    "sha256": "8498cc022946ea1dd6431485f484cea5cb4189f4c06254a6440e55a6a62e8af9",
+    "duration_ms": 1104797,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "d8ea74622d995ffd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/saleh-sahood-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/015.mp3",
+    "bytes": 14002190,
+    "sha256": "b930739ac3eeedb8101cd98ffb9bc0c197a5980e7599ceffe2cadb0d4a6c8c1f",
+    "duration_ms": 874710,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "8b620d90edea5fbf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/saleh-sahood-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/016.mp3",
+    "bytes": 36441164,
+    "sha256": "bc5970a87cb87775eb692bc1ad8a9f7550dd952c36bdae9837b623f05ba33fee",
+    "duration_ms": 2277146,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6dc28d41f0d125d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/saleh-sahood-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/017.mp3",
+    "bytes": 29648910,
+    "sha256": "24bf000e7dbc49478e69df7231bea9478c668d00b0b4cb419065285fb5195a87",
+    "duration_ms": 1852630,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "cbf5bc54dc8272cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/saleh-sahood-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/018.mp3",
+    "bytes": 29602516,
+    "sha256": "e754482a77a8e8a81a3c118eacea78a451ccfe2f172dae6f672f6fc3f6e52227",
+    "duration_ms": 1849731,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.047,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c37567ff6e808686",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/saleh-sahood-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/019.mp3",
+    "bytes": 17982832,
+    "sha256": "d09562f3d201701bae1596d220cf4199090ef0379fa3248abfe41859a27dc5c5",
+    "duration_ms": 1123500,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "33631be8086cbf62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/saleh-sahood-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/020.mp3",
+    "bytes": 23235325,
+    "sha256": "fce5f9702dd146fbfd685d280c247c2469443707350be0fc6355bec656b1ab7f",
+    "duration_ms": 1451781,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "55a766da58d2c6ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/saleh-sahood-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/021.mp3",
+    "bytes": 23984730,
+    "sha256": "287d905fe5e6abc67a123bf02b8ed6f4f21db0e821d466148b09833e7ea22eaa",
+    "duration_ms": 1498619,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "3be3ef55a7648985",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/saleh-sahood-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/022.mp3",
+    "bytes": 24750428,
+    "sha256": "b40f3c8523901594d63fe3a862ff5e843f51f532e2e32d84b6d21b339d2c9661",
+    "duration_ms": 1546475,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "9356be33903a6d62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/saleh-sahood-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/023.mp3",
+    "bytes": 21542177,
+    "sha256": "deb9265bbfc2535aadf0031dbf46349e5c4e1a3826958053b34d4a4d594a274a",
+    "duration_ms": 1345959,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "6ec9f62d11f49ddd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/saleh-sahood-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/024.mp3",
+    "bytes": 27528184,
+    "sha256": "f660159c92ac2c938cea5a0aefdaa8ffb59f659643417b2a328caa0f2219b721",
+    "duration_ms": 1720085,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "d2b7a579478f391e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/saleh-sahood-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/025.mp3",
+    "bytes": 17223403,
+    "sha256": "91696e3a7ef5d955441d430dd8da77ce0704f74acbdbc57c416068de253b2a9a",
+    "duration_ms": 1076036,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "0f99ba7651f408e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/saleh-sahood-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/026.mp3",
+    "bytes": 26518401,
+    "sha256": "8613f9b8a0299432f31d9b08055a9ea4570acd813c0f41541a30d964f9419904",
+    "duration_ms": 1656973,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.032,
+   "flags": [],
+   "hash": "d15b7ece9ceeaa14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/saleh-sahood-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/027.mp3",
+    "bytes": 24698183,
+    "sha256": "f9f1ae34ebe16e1c9d11ad3ea6030a2f4790b6dc954f8ccd4b1665dac0593613",
+    "duration_ms": 1543210,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "8c23bfa51fa7b1bd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/saleh-sahood-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/028.mp3",
+    "bytes": 30087768,
+    "sha256": "454463fa1472902f57af173e5ef5f970502cf85b0bb4b76402e65fce9ba0ba32",
+    "duration_ms": 1880059,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.042,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c4efd97e9a7fc35a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/saleh-sahood-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/029.mp3",
+    "bytes": 21107500,
+    "sha256": "87a18dd266224b0e7cf16bfbdf037ae8444193e88fdeb3080af208c14728c678",
+    "duration_ms": 1318792,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "b473a1c50d281232",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/saleh-sahood-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/030.mp3",
+    "bytes": 17288186,
+    "sha256": "a1e8c62d50f8bfcfdf3f80d07d4c9c6b152411cebd365a440abe85e53fc2fd4b",
+    "duration_ms": 1080085,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "322336139fee9f1e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/saleh-sahood-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/031.mp3",
+    "bytes": 10379319,
+    "sha256": "43374b58ceb51797c26fdf455576a03aca5c1078e752800eb474e6fe726e3a6f",
+    "duration_ms": 648281,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "a95b537abdc83ac8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/saleh-sahood-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/032.mp3",
+    "bytes": 7843564,
+    "sha256": "abce11e15e6e3a528b20cc5f6c0dff6732efe27e1505136bf4d3582a1350ae1e",
+    "duration_ms": 489796,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "b3139119a1875300",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/saleh-sahood-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/033.mp3",
+    "bytes": 26919638,
+    "sha256": "f00dc81005eeb00eaeed0677eb06aa5d377dfd23c366d1830387e81950aa0aaa",
+    "duration_ms": 1682051,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "678eeb9eb1d19b25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/saleh-sahood-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/034.mp3",
+    "bytes": 17580336,
+    "sha256": "291c46995615f95bf7b6d539d13c7dcb5b6813bfe2e0f1e96a1cf916b3046169",
+    "duration_ms": 1098344,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "6980350e60bd1668",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/saleh-sahood-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/035.mp3",
+    "bytes": 14951791,
+    "sha256": "08b93e280fd02fbc14f57aa505ec3cd1eebb0d4659581c6415bcb82259e31590",
+    "duration_ms": 934060,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "918a7353f0827d62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/saleh-sahood-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/036.mp3",
+    "bytes": 15546549,
+    "sha256": "703449eaefa611e8b2d6dee94aa065e2090bac5f64e550df7ba95db69f06c537",
+    "duration_ms": 971233,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "5a1c07f591a45076",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/saleh-sahood-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/037.mp3",
+    "bytes": 19992801,
+    "sha256": "d864b0cfa35b657020724f11ec6869918970868617e526fb88b6743a5f7a65c1",
+    "duration_ms": 1249123,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.033,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "72542cb9818f950c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/saleh-sahood-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/038.mp3",
+    "bytes": 14476569,
+    "sha256": "3db1aed4702425a2f1ee4100d2700acf559b70f4a10d4bbc34a00b7364d773e4",
+    "duration_ms": 904359,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "f2520fade374ec24",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/saleh-sahood-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/039.mp3",
+    "bytes": 22862090,
+    "sha256": "44eaaca4e9ad7d6a61cb13d92c44a5c2bea9f6957d618558da8b6a7b5ace8df7",
+    "duration_ms": 1428454,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "fe259e9134debc21",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/saleh-sahood-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/040.mp3",
+    "bytes": 23874803,
+    "sha256": "0803294b02833f155a95659434120226f46979d20b75ac91b5c15c6002f6f8ca",
+    "duration_ms": 1491749,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "16d8c00a4e3772ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/saleh-sahood-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/041.mp3",
+    "bytes": 16112049,
+    "sha256": "75993c7d3d22712f4e87da79a6682ea49a60cac1e8da9b55d8e408ce9ed514dd",
+    "duration_ms": 1006576,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.027,
+   "flags": [],
+   "hash": "dfa29185c3783fed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/saleh-sahood-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/042.mp3",
+    "bytes": 16127514,
+    "sha256": "5f45769a36c5b68075db9c811007fc4535428a88aed9517ffb6070d3820a8439",
+    "duration_ms": 1007543,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "3070da17e6d5acc1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/saleh-sahood-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/043.mp3",
+    "bytes": 17301563,
+    "sha256": "7d9f0b245fed17cb7125ecf1d52a530eb001e5d0704e290bc77cf66c446128f9",
+    "duration_ms": 1080921,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "98b91ea1b7b86dab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/saleh-sahood-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/044.mp3",
+    "bytes": 7381300,
+    "sha256": "e3c7c31f05e64f0b4d28b01c1ce8510328dac12b2fdbd7c6b72b532891246e4d",
+    "duration_ms": 460904,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "dba0063c17897f59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/saleh-sahood-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/045.mp3",
+    "bytes": 9395447,
+    "sha256": "9d449cbc7298e54d85e82043b67f10f9e6234e4044d0c52e564d17af82d089d8",
+    "duration_ms": 586789,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "06b0693b50d52233",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/saleh-sahood-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/046.mp3",
+    "bytes": 12347490,
+    "sha256": "e96e0638fbbe419793a56ddf6c14fbbcb38fb01939c92053822312e8ce7a22aa",
+    "duration_ms": 771291,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "58b4e74b8753855f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/saleh-sahood-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/047.mp3",
+    "bytes": 10515993,
+    "sha256": "6974e4320bce58525af8c4aabcad886309c21175f29e12ea966fcee4a7e66fdf",
+    "duration_ms": 656823,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "a9d5e269d14e16ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/saleh-sahood-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/048.mp3",
+    "bytes": 10403561,
+    "sha256": "98e40924dc39125e9f8a06dfa77ea3611a95038ef40800202a2b1caa6d26ed63",
+    "duration_ms": 649796,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "9b1f2d408e7d3823",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/saleh-sahood-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/049.mp3",
+    "bytes": 7141811,
+    "sha256": "05c34702c3d3cf5f87a35f2a45dc7fb11446434e5ed34a5e20044a87a7c151c5",
+    "duration_ms": 445936,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "f4b0f63c84bdf83d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/saleh-sahood-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/050.mp3",
+    "bytes": 7016416,
+    "sha256": "0081cb311c8d77b376958db9ca7048bb9ba95353730d8b345d027f52e66af9e9",
+    "duration_ms": 438100,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "d21e4237968ff907",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/saleh-sahood-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/051.mp3",
+    "bytes": 6931159,
+    "sha256": "69dadbe9184789d215fc05c4a58ba17d3e0df84deb1d0e280cd4ee05f52a80f4",
+    "duration_ms": 432771,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.022,
+   "flags": [],
+   "hash": "d253aaf2e08f9e1e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/saleh-sahood-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/052.mp3",
+    "bytes": 6611835,
+    "sha256": "cb4d8da837d1c156bac8fd53aae3285e514f4aa8ca5b93760db2ad6868268843",
+    "duration_ms": 412813,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "f45545ba3f49859e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/saleh-sahood-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/053.mp3",
+    "bytes": 7074516,
+    "sha256": "4934eb7239be7980556d7369e29d30619a079ed7b0b94509328c627a2d8acae7",
+    "duration_ms": 441731,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "c8b79ad6cebc8640",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/saleh-sahood-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/054.mp3",
+    "bytes": 7093743,
+    "sha256": "0be5874eaa615381946602e77aeaff34c6999780f16367eeb1466103f0c56ae6",
+    "duration_ms": 442932,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "0f32ff5043f68c93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/saleh-sahood-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/055.mp3",
+    "bytes": 8948229,
+    "sha256": "da76194d3cc423bc4816d70e2675bfd07bc97f9c6a6009fae84767638430a4de",
+    "duration_ms": 558838,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.021,
+   "flags": [],
+   "hash": "a4a9a922b3339e45",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/saleh-sahood-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/056.mp3",
+    "bytes": 9239548,
+    "sha256": "6810e02dfb46ff1db8f4d9722764c2f0030dc097665edc14828b59a3f6b5dac4",
+    "duration_ms": 577045,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "5b22c4ed0abce54a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/saleh-sahood-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/057.mp3",
+    "bytes": 10935232,
+    "sha256": "5e52162e247a0dcbdeebd6aed89317652ef7a75aeb3e4bb5e6c2dac0c24575d5",
+    "duration_ms": 683024,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "512d7f9e0974e43f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/saleh-sahood-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/058.mp3",
+    "bytes": 8522776,
+    "sha256": "82774dbd2eb36ca70f070ae7459dede59e7f2cd795201dc1642461f33b7e307f",
+    "duration_ms": 532245,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.067,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "4df0379d829dc741",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/saleh-sahood-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/059.mp3",
+    "bytes": 8471363,
+    "sha256": "e43c1387b11687f0c78ddb6aef28fc220927d4119de7ac077f40790996eccf0a",
+    "duration_ms": 529032,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "549208071edd826b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/saleh-sahood-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/060.mp3",
+    "bytes": 6884795,
+    "sha256": "19477db7970ef576a899e613ecdf6815d7c6c4c1bc2258b7ead657d4adbe8d0a",
+    "duration_ms": 429871,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "50edea8195c43752",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/saleh-sahood-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/061.mp3",
+    "bytes": 4297622,
+    "sha256": "7b37ab9452dcbda49f32085c78f004c148c64c3cdcd2b99a63fcd1c185d4a7ce",
+    "duration_ms": 268173,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "738e03fc0ac6dc1d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/saleh-sahood-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/062.mp3",
+    "bytes": 3445406,
+    "sha256": "9e62fba62946cc3d1f9b9dff49be7e5fab81ed8124196467ecc8ff4ec015239a",
+    "duration_ms": 214909,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "388104e6bf6cedb6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/saleh-sahood-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/063.mp3",
+    "bytes": 3612173,
+    "sha256": "232d62811d2efb8b6ccd15ca30da231825c8896c2678dd57bc9c4d9a54c99929",
+    "duration_ms": 225332,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "1b560c5c3b103ef8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/saleh-sahood-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/064.mp3",
+    "bytes": 4766576,
+    "sha256": "51f23329814f04dbd2646c54a67b4952ed90b13670009d304cabba2949d19b6c",
+    "duration_ms": 297482,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "d1d18bf09bc00556",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/saleh-sahood-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/065.mp3",
+    "bytes": 6302991,
+    "sha256": "6df7a840891a868d396b881defda247213b5b59c1c95cff3f7809cab455190ad",
+    "duration_ms": 393509,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "3dec0a0c44929437",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/saleh-sahood-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/066.mp3",
+    "bytes": 5487135,
+    "sha256": "dee8baab850ab19632b7d358463e862a6f786609cba0d6e478d13845b2537469",
+    "duration_ms": 342518,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "c19fbd54ace43d06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/saleh-sahood-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/067.mp3",
+    "bytes": 6509044,
+    "sha256": "8a31fae95d0b5f37989038d39402cc7b351fb20eae29de96bc248eb45fc70ae2",
+    "duration_ms": 406387,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "09e8e69d2ebafb7a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/saleh-sahood-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/068.mp3",
+    "bytes": 7400929,
+    "sha256": "e89eb91fe3f5c2138e4867046b6d9a400517d89a9d481c8d98d76b244d60842a",
+    "duration_ms": 461087,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "a2e738f8b1d52d80",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/saleh-sahood-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/069.mp3",
+    "bytes": 5204177,
+    "sha256": "b8d0e357ee126ec2627d62deaef255b891774f0cbdfaf977b87b6cc15339087a",
+    "duration_ms": 324833,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "35a94c9ccf9e7d01",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/saleh-sahood-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/070.mp3",
+    "bytes": 4503260,
+    "sha256": "27113de8613f49760a65396a6902edb8f3a533e8e3ef6ac0cdf13136f1894004",
+    "duration_ms": 281025,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "bc8d2e853ff5b71c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/saleh-sahood-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/071.mp3",
+    "bytes": 4688410,
+    "sha256": "3ed8ab0e223a22862acaa8a583bffc37719c7883048fac9d3694e74343f50173",
+    "duration_ms": 292598,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "4a4ca042c3f4119e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/saleh-sahood-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/072.mp3",
+    "bytes": 5243045,
+    "sha256": "b6f30d446e22e3c5a67d53f3d2c326beac0e70d985f397f794226b9fa647786b",
+    "duration_ms": 327262,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "d7dadcd6c3457e55",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/saleh-sahood-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/073.mp3",
+    "bytes": 3586678,
+    "sha256": "e0fccaa91f2980f3f06756d19d4467708fd96ebda917c4486c0574ed31181bb0",
+    "duration_ms": 223739,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "e35e4f3cadde81f0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/saleh-sahood-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/074.mp3",
+    "bytes": 4512042,
+    "sha256": "1fb1976f56712efbbb84a2340d08629cd8176447d583b0327f02fb35706a42c8",
+    "duration_ms": 281574,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "80cbaba647e91559",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/saleh-sahood-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/075.mp3",
+    "bytes": 2969768,
+    "sha256": "0e6c197f8d05783df8ed74624f294a6b34fe3e40fd85e3f2c47d79969432afa1",
+    "duration_ms": 185182,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "67db0c86b3a282c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/saleh-sahood-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/076.mp3",
+    "bytes": 4797084,
+    "sha256": "c306853e94bf6b3e541c2ccac7d4c70e56c44d07ca6d86e2499f87b1ee78295e",
+    "duration_ms": 299389,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "3c787aab6103434f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/saleh-sahood-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/077.mp3",
+    "bytes": 3348022,
+    "sha256": "fddd036e4dd15afcbc2ce4f5cd3f3aa1131fe8cbccb600455ec8fb9f181b7454",
+    "duration_ms": 208823,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "a6118e43d459781e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/saleh-sahood-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/078.mp3",
+    "bytes": 3367663,
+    "sha256": "fa84c0b4c4464680228bdff0549c1e813c7139aaf16e7168eeb78f4095f309b0",
+    "duration_ms": 210051,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "108d707ad28b88e8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/saleh-sahood-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/079.mp3",
+    "bytes": 3214692,
+    "sha256": "08bb95cf6e59ca9ffe38fcbe2e3c6dbfaf2afa91e1da4adc31eb00fab613657f",
+    "duration_ms": 200490,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.095,
+   "flags": [],
+   "hash": "49f410db63881eea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/saleh-sahood-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/080.mp3",
+    "bytes": 2617425,
+    "sha256": "18167e74977595bb576ee2af9e9e0456e48e94ba4aad680cda95618389cbad4d",
+    "duration_ms": 163161,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "b6de984b1ede3ffb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/saleh-sahood-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/081.mp3",
+    "bytes": 2111279,
+    "sha256": "fe06618070a3fa0db8632ebd0fbde78fa7257bf1456c356a018c004598be3df0",
+    "duration_ms": 131527,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "6c7de6f6f207442b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/saleh-sahood-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/082.mp3",
+    "bytes": 1823306,
+    "sha256": "c56fc40685788c7993758a3c8824a0828c9f80bc70e804ede5793ea68281c2ee",
+    "duration_ms": 113528,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "62a438dcb6ab9799",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/saleh-sahood-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/083.mp3",
+    "bytes": 3914359,
+    "sha256": "e923c62f82a374d7b9300e91a8ae713b45ac2f1edfe11d915b98c4609b0604f3",
+    "duration_ms": 244219,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "321c346a87afaa11",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/saleh-sahood-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/084.mp3",
+    "bytes": 2304378,
+    "sha256": "aec5ab22be07bd2d7d876acb479bd2cea21df7253ce3a4d169644faa1def62cb",
+    "duration_ms": 143595,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "1706f243d1107086",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/saleh-sahood-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/085.mp3",
+    "bytes": 2391729,
+    "sha256": "56b5e7b66e222f94bede88881cf19b0c5af521a6d63e12a0e4b84cefeceed96c",
+    "duration_ms": 149055,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "cb8ec76f85ecba12",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/saleh-sahood-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/086.mp3",
+    "bytes": 1335964,
+    "sha256": "22e11ad71710de1c40a86d07eac8df019b7aa9e98e13f0b256aed2077ec673d6",
+    "duration_ms": 83069,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "b7443f7ed694a5d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/saleh-sahood-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/087.mp3",
+    "bytes": 1428750,
+    "sha256": "a421b5ad0a45cb580dc94931c6151f453887274d4c6dd00058990c5e7b1e90d8",
+    "duration_ms": 88869,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.102,
+   "flags": [],
+   "hash": "bbd23e6cfa3c1c77",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/saleh-sahood-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/088.mp3",
+    "bytes": 1755181,
+    "sha256": "d7d40e3425fa1e11943b0c6cc78f71226426354799ccfe5fdad8321e3e311172",
+    "duration_ms": 109270,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "a17aafe74ca4cb2d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/saleh-sahood-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/089.mp3",
+    "bytes": 2834764,
+    "sha256": "64d2bc23170b3c6546ad6c52ff008d11a9fa34628861f1c5c5a33b92fef2fff3",
+    "duration_ms": 176744,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "f4e08408746020ed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/saleh-sahood-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/090.mp3",
+    "bytes": 1587575,
+    "sha256": "506a90ec2737e61a4321850fa4968799c6e742b9f99c0a9973290b7832cc9b41",
+    "duration_ms": 98795,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "58852e9a77f01b21",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/saleh-sahood-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/091.mp3",
+    "bytes": 1149137,
+    "sha256": "af7a30c1f0f24e8ccca1a42100012fd4ad279380eabbad5e77031d4511718f88",
+    "duration_ms": 71393,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "ee65fc34aa5b7f09",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/saleh-sahood-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/092.mp3",
+    "bytes": 1475979,
+    "sha256": "2452eb5ac71ddd98629c9473adb14afb88f5d1d8f7a9f8f1cddaca8448395bb1",
+    "duration_ms": 91820,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.12,
+   "flags": [],
+   "hash": "6d7eb930efa9191a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/saleh-sahood-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/093.mp3",
+    "bytes": 841517,
+    "sha256": "dbdf9eed6db6c883b5310f29ceac1f1856124b2622ea24c1cf4b34c8d42f2337",
+    "duration_ms": 52167,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "bf6ea95163f124c7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/saleh-sahood-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/094.mp3",
+    "bytes": 530975,
+    "sha256": "33b1f9d5266a6c56446ba87c5bedd2b6ae9f76687bf9ce226570d6d7f78daf40",
+    "duration_ms": 32758,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "989021c0d1a2cf1d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/saleh-sahood-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/095.mp3",
+    "bytes": 717800,
+    "sha256": "f1669ce123039e8930ddacfbccf4c227e762d733df00c3566efe560e338a4c50",
+    "duration_ms": 44434,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "2e4caaaa3a5a6728",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/saleh-sahood-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/096.mp3",
+    "bytes": 1277867,
+    "sha256": "52ddc5aa6310e28674ddde1548ab2bd0fbab2a05d8ddf3dce64032c8f45e58f2",
+    "duration_ms": 79438,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.125,
+   "flags": [
+    "poor overall fit 0.125 (reciter median 0.05)"
+   ],
+   "hash": "cd6896ce68ce9943",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/saleh-sahood-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/097.mp3",
+    "bytes": 625432,
+    "sha256": "0cd3a646c88673ba6bf74fe6b13a6befc4850534a36d66a76d0393e562a79224",
+    "duration_ms": 38661,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "eb88af8c628d999f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/saleh-sahood-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/098.mp3",
+    "bytes": 1828741,
+    "sha256": "e859a5e69082a10afe1349e79194833f8015179906e2194b2eddec9f8a941320",
+    "duration_ms": 113868,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "569f2db40dd91ee1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/saleh-sahood-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/099.mp3",
+    "bytes": 767124,
+    "sha256": "5e785adab70b319f559fdfe54eba47296a21bd0434e1ad52531d8df5d876dd22",
+    "duration_ms": 47517,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "d8a1bd8d3a6fc8e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/saleh-sahood-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/100.mp3",
+    "bytes": 909647,
+    "sha256": "465bf3a17993dc09c83931754c14d2de32306d601ea40dbd7daafc54ce3c1447",
+    "duration_ms": 56424,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "baf966c3ab1d5e26",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/saleh-sahood-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/101.mp3",
+    "bytes": 742046,
+    "sha256": "3b8e04c7badee04af222e40283b996fd07f1eff5f79b3faa4cd7339ecad21f9e",
+    "duration_ms": 45949,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "01afa4ca6dc5316c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/saleh-sahood-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/102.mp3",
+    "bytes": 639229,
+    "sha256": "1e9b258f0df336d5dd911a1054ccd474e9599f8755b48efc0a0b14ddba0300f8",
+    "duration_ms": 39523,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "74fa66591845b1dd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/saleh-sahood-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/103.mp3",
+    "bytes": 324502,
+    "sha256": "4a3181a9721f96045b9e2795237d7e11ca527cea6b796902288aa4d450988d7c",
+    "duration_ms": 19853,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "c7c568c028afcff8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/saleh-sahood-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/104.mp3",
+    "bytes": 658036,
+    "sha256": "95ad4015f6483e245aa31b0a72b8e1ffdcc06af4f1063e71c73d77587ced7863",
+    "duration_ms": 40699,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.104,
+   "flags": [],
+   "hash": "07e494581b8633d3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/saleh-sahood-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/105.mp3",
+    "bytes": 502969,
+    "sha256": "c087998fb9957c4e92eaca8419493b122740dce42f1b2aaa821c33a940b27b30",
+    "duration_ms": 31007,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "ae56e866789b17c1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/saleh-sahood-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/106.mp3",
+    "bytes": 483326,
+    "sha256": "5d19d8e6c662926cf115161029585e5835003e8e7c37dab4ff6e07ca6fe33bb7",
+    "duration_ms": 29780,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "5daf61c08f214a9d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/saleh-sahood-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/107.mp3",
+    "bytes": 543513,
+    "sha256": "43f8c76bb8abaef2be8404ba1934827ff08e817a758086867f51079ca9ba7552",
+    "duration_ms": 33541,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "8ff326e967600471",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/saleh-sahood-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/108.mp3",
+    "bytes": 278947,
+    "sha256": "d3cc1f5ce90b0383246a842952191a4ecaa3f97a8afed6b72e94e42e1ee266de",
+    "duration_ms": 17006,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "614f84a507019148",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/saleh-sahood-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/109.mp3",
+    "bytes": 617912,
+    "sha256": "0c30cf72cfef4f908d13d5d129e03c2be289fac855940b1f91c2e89b13c91650",
+    "duration_ms": 38191,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "08186f22cda92098",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/saleh-sahood-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/110.mp3",
+    "bytes": 395973,
+    "sha256": "bac4ac4190ac5032a8a7224e0be451e25c9d22bbfa2616b15a594fa84ec10f0b",
+    "duration_ms": 24320,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "3a3f966b739cdc93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/saleh-sahood-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/111.mp3",
+    "bytes": 477894,
+    "sha256": "3422462facb16e90784d13115cee973ec96b047e52bd5b2aa59ac1794f7b8c0f",
+    "duration_ms": 29440,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "c2876f2a5ed8a10a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/saleh-sahood-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/112.mp3",
+    "bytes": 252615,
+    "sha256": "1b417ef8b3c8a8c4d68b43bf9a18ebc4dc5956628402b1421f47eceac8bae048",
+    "duration_ms": 15360,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "d8d1ab426a1f5939",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/saleh-sahood-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/113.mp3",
+    "bytes": 419797,
+    "sha256": "8b858fcd3e8e80e6543b0c16a418bc0b9c93edc6977a51577891fae0f1dd1757",
+    "duration_ms": 25809,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "90926742c80d44cf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/saleh-sahood-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/114.mp3",
+    "bytes": 578620,
+    "sha256": "86a7d28879ea042d0adcaee826afded174f4ae2326aa32f6aa5001106ee162c1",
+    "duration_ms": 35736,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.1,
+   "flags": [],
+   "hash": "ae57760aab4f058c",
+   "version": "1.0.0"
+  }
+ ]
+}

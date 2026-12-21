@@ -1,0 +1,292 @@
+{
+ "surah": 41,
+ "count": 22,
+ "recordings": [
+  {
+   "recording": "abdulaziz-turki-r1",
+   "reciter": {
+    "id": "abdulaziz-turki",
+    "name_en": "Abdulaziz Alturki",
+    "name_ar": "عبدالعزيز التركي"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulaziz-turki-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulaziz-turki/r1/041.mp3",
+   "duration_ms": 896112,
+   "flags": 0
+  },
+  {
+   "recording": "abdulbari-muhammad-r1",
+   "reciter": {
+    "id": "abdulbari-muhammad",
+    "name_en": "Abdulbari Muhammad",
+    "name_ar": "عبدالبارئ محمد"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulbari-muhammad-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/041.mp3",
+   "duration_ms": 1405989,
+   "flags": 1
+  },
+  {
+   "recording": "abdulhadi-kanakeri-r1",
+   "reciter": {
+    "id": "abdulhadi-kanakeri",
+    "name_en": "Abdulhadi Kanakeri",
+    "name_ar": "عبدالهادي أحمد كناكري"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulhadi-kanakeri-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/041.mp3",
+   "duration_ms": 960653,
+   "flags": 0
+  },
+  {
+   "recording": "abdullah-ghailan-r1",
+   "reciter": {
+    "id": "abdullah-ghailan",
+    "name_en": "Abdullah Ghailan",
+    "name_ar": "عبدالله غيلان"
+   },
+   "style": "murattal",
+   "url": "recordings/abdullah-ghailan-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/041.mp3",
+   "duration_ms": 1141786,
+   "flags": 0
+  },
+  {
+   "recording": "abdulmohsen-harthi-r1",
+   "reciter": {
+    "id": "abdulmohsen-harthi",
+    "name_en": "Abdulmohsen Al-Harthi",
+    "name_ar": "عبدالمحسن الحارثي"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulmohsen-harthi-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/041.mp3",
+   "duration_ms": 935680,
+   "flags": 0
+  },
+  {
+   "recording": "abdulrahman-oosi-r1",
+   "reciter": {
+    "id": "abdulrahman-oosi",
+    "name_en": "Abdulrahman Al-Oosi",
+    "name_ar": "عبدالرحمن العوسي"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulrahman-oosi-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/041.mp3",
+   "duration_ms": 1104797,
+   "flags": 0
+  },
+  {
+   "recording": "abdulrasheed-sufi-r3",
+   "reciter": {
+    "id": "abdulrasheed-sufi",
+    "name_en": "Abdulrasheed Sufi",
+    "name_ar": "عبدالرشيد صوفي"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulrasheed-sufi-r3/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r3/041.mp3",
+   "duration_ms": 867187,
+   "flags": 0
+  },
+  {
+   "recording": "adel-rayyan-r1",
+   "reciter": {
+    "id": "adel-rayyan",
+    "name_en": "Adel Rayyan",
+    "name_ar": "عادل ريان"
+   },
+   "style": "murattal",
+   "url": "recordings/adel-rayyan-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/041.mp3",
+   "duration_ms": 996624,
+   "flags": 1
+  },
+  {
+   "recording": "badr-turki-r1",
+   "reciter": {
+    "id": "badr-turki",
+    "name_en": "Badr Al-Turki",
+    "name_ar": "بدر التركي"
+   },
+   "style": "murattal",
+   "url": "recordings/badr-turki-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/badr-turki/r1/041.mp3",
+   "duration_ms": 888555,
+   "flags": 0
+  },
+  {
+   "recording": "hazza-balushi-r1",
+   "reciter": {
+    "id": "hazza-balushi",
+    "name_en": "Hazza Al-Balushi",
+    "name_ar": "هزاع البلوشي"
+   },
+   "style": "murattal",
+   "url": "recordings/hazza-balushi-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/041.mp3",
+   "duration_ms": 1116253,
+   "flags": 1
+  },
+  {
+   "recording": "idrees-abkar-r1",
+   "reciter": {
+    "id": "idrees-abkar",
+    "name_en": "Idrees Abkar",
+    "name_ar": "إدريس أبكر"
+   },
+   "style": "murattal",
+   "url": "recordings/idrees-abkar-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/041.mp3",
+   "duration_ms": 1284415,
+   "flags": 1
+  },
+  {
+   "recording": "islam-sobhi-r1",
+   "reciter": {
+    "id": "islam-sobhi",
+    "name_en": "Islam Sobhi",
+    "name_ar": "إسلام صبحي"
+   },
+   "style": "murattal",
+   "url": "recordings/islam-sobhi-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/islam-sobhi/r1/041.mp3",
+   "duration_ms": 1067782,
+   "flags": 1
+  },
+  {
+   "recording": "jamal-abdullah-r1",
+   "reciter": {
+    "id": "jamal-abdullah",
+    "name_en": "Jamal Shaker Abdullah",
+    "name_ar": "جمال شاكر عبدالله"
+   },
+   "style": "murattal",
+   "url": "recordings/jamal-abdullah-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/041.mp3",
+   "duration_ms": 815229,
+   "flags": 0
+  },
+  {
+   "recording": "khalid-abdulkafi-r1",
+   "reciter": {
+    "id": "khalid-abdulkafi",
+    "name_en": "Khalid Abdulkafi",
+    "name_ar": "خالد عبدالكافي"
+   },
+   "style": "murattal",
+   "url": "recordings/khalid-abdulkafi-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/041.mp3",
+   "duration_ms": 857548,
+   "flags": 0
+  },
+  {
+   "recording": "muhammad-al-luhaidan",
+   "reciter": {
+    "id": "muhammad-luhaidan",
+    "name_en": "Muhammad Al-Luhaidan",
+    "name_ar": "محمد اللحيدان"
+   },
+   "style": "murattal",
+   "url": "recordings/muhammad-al-luhaidan/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/041.mp3",
+   "duration_ms": 959530,
+   "flags": 0
+  },
+  {
+   "recording": "mukhtar-haj-r1",
+   "reciter": {
+    "id": "mukhtar-haj",
+    "name_en": "Mukhtar Al-Haj",
+    "name_ar": "مختار الحاج"
+   },
+   "style": "murattal",
+   "url": "recordings/mukhtar-haj-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/041.mp3",
+   "duration_ms": 1045159,
+   "flags": 0
+  },
+  {
+   "recording": "saber-abdulhakam-r1",
+   "reciter": {
+    "id": "saber-abdulhakam",
+    "name_en": "Saber Abdulhakam",
+    "name_ar": "صابر عبدالحكم"
+   },
+   "style": "murattal",
+   "url": "recordings/saber-abdulhakam-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/041.mp3",
+   "duration_ms": 839760,
+   "flags": 1
+  },
+  {
+   "recording": "saber-abdulhakam-r2",
+   "reciter": {
+    "id": "saber-abdulhakam",
+    "name_en": "Saber Abdulhakam",
+    "name_ar": "صابر عبدالحكم"
+   },
+   "style": "murattal",
+   "url": "recordings/saber-abdulhakam-r2/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/041.mp3",
+   "duration_ms": 1303641,
+   "flags": 0
+  },
+  {
+   "recording": "saleh-sahood-r1",
+   "reciter": {
+    "id": "saleh-sahood",
+    "name_en": "Saleh Al-Sahood",
+    "name_ar": "صالح الصاهود"
+   },
+   "style": "murattal",
+   "url": "recordings/saleh-sahood-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/041.mp3",
+   "duration_ms": 1006576,
+   "flags": 0
+  },
+  {
+   "recording": "sayed-ramadan-r1",
+   "reciter": {
+    "id": "sayed-ramadan",
+    "name_en": "Sayed Ramadan",
+    "name_ar": "سيد رمضان"
+   },
+   "style": "murattal",
+   "url": "recordings/sayed-ramadan-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/041.mp3",
+   "duration_ms": 787461,
+   "flags": 0
+  },
+  {
+   "recording": "shirzad-taher-r1",
+   "reciter": {
+    "id": "shirzad-taher",
+    "name_en": "Shirzad Abdulrahman Taher",
+    "name_ar": "شيرزاد عبدالرحمن طاهر"
+   },
+   "style": "murattal",
+   "url": "recordings/shirzad-taher-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/shirzad-taher/r1/041.mp3",
+   "duration_ms": 1049339,
+   "flags": 0
+  },
+  {
+   "recording": "zain-ahmad-r1",
+   "reciter": {
+    "id": "zain-ahmad",
+    "name_en": "Alzain Muhammad Ahmad",
+    "name_ar": "الزين محمد أحمد"
+   },
+   "style": "murattal",
+   "url": "recordings/zain-ahmad-r1/surahs/41.json",
+   "audio": "https://cdn.mp3quran.net/audio/zain-ahmad/r1/041.mp3",
+   "duration_ms": 912144,
+   "flags": 0
+  }
+ ]
+}

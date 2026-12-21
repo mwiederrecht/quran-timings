@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these timings, please cite them as below."
+title: "Quran Timings Library: word-level timings for whole-surah Quran recitations"
+type: dataset
+authors:
+  - family-names: Wiederrecht
+    given-names: Melissa
+license: CC-BY-4.0
+url: "https://quran.software/timings"
+repository-code: "https://github.com/mwiederrecht/quran-timings"
+version: "v1"
+date-released: "2026-12-21"
+keywords: [quran, recitation, forced alignment, word timestamps, tajweed]

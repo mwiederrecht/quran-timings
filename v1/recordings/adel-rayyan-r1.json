@@ -1,0 +1,2221 @@
+{
+ "id": "adel-rayyan-r1",
+ "reciter": {
+  "id": "adel-rayyan",
+  "name_en": "Adel Rayyan",
+  "name_ar": "عادل ريان"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/",
+  "mp3quran": {
+   "reciter_id": 48,
+   "moshaf_id": 48
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Adel Ryyan"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 25.1
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 25.1,
+    "unexplained_per_hour": 3.5,
+    "structural_surah_share": 0.009,
+    "poor_fit_surah_share": 0,
+    "pause_share": 0.942
+   }
+  },
+  "fit_median": 0.077,
+  "surahs_flagged": 43,
+  "boundaries_in_pause": 0.942,
+  "repeats_found": 1632
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/adel-rayyan-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/001.mp3",
+    "bytes": 723790,
+    "sha256": "cd4cb5aeb3d2dab698a0457a7598412350503f14aa7cd0ae2d679cb43eed8ea8",
+    "duration_ms": 44852,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "7b17e4a5735f37cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/adel-rayyan-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/002.mp3",
+    "bytes": 108734892,
+    "sha256": "40d50d608aa68357bfadfa9624b90b8470650fbe3e3a54bd5dc9b61bb3d93bd4",
+    "duration_ms": 6795546,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.085,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "72fdb966704dc75c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/adel-rayyan-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/003.mp3",
+    "bytes": 71976216,
+    "sha256": "13ab79003ca17b4d6365053f9d565095913a9b504855427e621ab6d2a8a6c321",
+    "duration_ms": 4498129,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "32f383c93e1ee73a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/adel-rayyan-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/004.mp3",
+    "bytes": 66564063,
+    "sha256": "505114a0f576f21395a67a4e51574a27926376202eb9f89131c125835e1383d5",
+    "duration_ms": 4159869,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.084,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "7e346111face594b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/adel-rayyan-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/005.mp3",
+    "bytes": 46734827,
+    "sha256": "abc2faab9badd184657ccb0b5546a99aa1408a5a27dd54db3c440101eb03f31c",
+    "duration_ms": 2920542,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.097,
+   "flags": [
+    "10 stretch(es) of speech not in the text"
+   ],
+   "hash": "115f59d4dae845c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/adel-rayyan-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/006.mp3",
+    "bytes": 46418430,
+    "sha256": "bb0a93622470d22fc46396b9d3d4dc78f2df3975b6edd39c5440b99604840aa7",
+    "duration_ms": 2900767,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "9dd8fb1c4669c33c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/adel-rayyan-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/007.mp3",
+    "bytes": 52149486,
+    "sha256": "80db55be421dcd2f25d26e88207fd1ddd594f99d067c61d84bda1d1ff68068e5",
+    "duration_ms": 3258958,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.073,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "e6ec4e4ce209eb89",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/adel-rayyan-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/008.mp3",
+    "bytes": 20437147,
+    "sha256": "158c49d41d7e11a0b352b1fd1b4a79e50a7394c9ece65a9427f439d8159ccf78",
+    "duration_ms": 1702583,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "de3c20930071262e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/adel-rayyan-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/009.mp3",
+    "bytes": 42051594,
+    "sha256": "99bf1e6f987098ccea8c5043892ed2b2ba1d3e88db2dadbbf8e0f136376d0624",
+    "duration_ms": 2627840,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.08,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "9a9e5ad0febdaef3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/adel-rayyan-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/010.mp3",
+    "bytes": 35094241,
+    "sha256": "5dc65b04a1d7c5f74e035b42b91ec29d237158e40cec8b775898a55bdfaee3fc",
+    "duration_ms": 2193006,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "d14f908fdb6dc2e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/adel-rayyan-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/011.mp3",
+    "bytes": 36501509,
+    "sha256": "9ec557969a364757847627a70d87060704df5e043b945872ab9f190cc29b5e83",
+    "duration_ms": 2280960,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.068,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "27671759e2b4ebfa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/adel-rayyan-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/012.mp3",
+    "bytes": 40439521,
+    "sha256": "216755ec54460ea50acd697c18969970e93ad5d58485a8624c0b8946eebc8985",
+    "duration_ms": 2527086,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "fee360866412c4c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/adel-rayyan-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/013.mp3",
+    "bytes": 17370684,
+    "sha256": "8791f2ba8bdcd7e1687927e93398828ab4d06a3d9f3fc28e03e364e1d8fb7ab0",
+    "duration_ms": 1085283,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.077,
+   "flags": [],
+   "hash": "a430254aba4f7348",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/adel-rayyan-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/014.mp3",
+    "bytes": 17353129,
+    "sha256": "7a038c2ff0c3d102bc89e12fb0bf2ee9f4cad1f38aa6a7884cdfdd5dc03f475d",
+    "duration_ms": 1084186,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.075,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "2300dddd5fdf3023",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/adel-rayyan-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/015.mp3",
+    "bytes": 11489998,
+    "sha256": "91014243e1d6ad83f8ca2b3625648c94bc20df3c6fd99ef28d9aea97924076d1",
+    "duration_ms": 717740,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "8c96ab8aba3dd98b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/adel-rayyan-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/016.mp3",
+    "bytes": 33627206,
+    "sha256": "134dcdb489cd8e318ec3e8f110f967eebfae5709e938d4253770ea07c4be5555",
+    "duration_ms": 2101316,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.068,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "9d15b3e0baaceee5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/adel-rayyan-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/017.mp3",
+    "bytes": 29383249,
+    "sha256": "33829813d0ff1da4e41c23bc1970166dda8e66bc0f320d6d07bc5bf4e9076e63",
+    "duration_ms": 1836069,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.078,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "a65a86d9bffd0585",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/adel-rayyan-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/018.mp3",
+    "bytes": 24723422,
+    "sha256": "54bfc4af5c88e9443e8ff222470bf3d4e030e00f4162dc4cabd9cdeb2fb7eb2c",
+    "duration_ms": 1544829,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.069,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "64a36db7e40fb714",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/adel-rayyan-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/019.mp3",
+    "bytes": 18706480,
+    "sha256": "25fde4b8cf09e79d476a52d57120df12413be9f42a29f26ef1c7e7265c88049a",
+    "duration_ms": 1168771,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.072,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b1a5c874b384f221",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/adel-rayyan-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/020.mp3",
+    "bytes": 20950501,
+    "sha256": "8f3d0fb2d26daa8143de93b6a4648751fd35bbcfe4d7fbcb5ad511e8919c4344",
+    "duration_ms": 1309022,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.085,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c8736d0951e41e65",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/adel-rayyan-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/021.mp3",
+    "bytes": 20522935,
+    "sha256": "473bbda5b94843c5c9163f9fa075c1698f43de7be94735dbd752cac40473b739",
+    "duration_ms": 1282299,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.066,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "042d864638019507",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/adel-rayyan-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/022.mp3",
+    "bytes": 21778481,
+    "sha256": "da52e233ce5ac577a5becd9eae1705c464c3fbf6c6ca506e8e4fbc0adcb6c53b",
+    "duration_ms": 1360771,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "6a80a8bd27d434d6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/adel-rayyan-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/023.mp3",
+    "bytes": 21231377,
+    "sha256": "d5638423fbc2bcdb512ddda60f32911b08559f8b16b68162fff6576544ce7587",
+    "duration_ms": 1326576,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.062,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "3832728a57441184",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/adel-rayyan-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/024.mp3",
+    "bytes": 22188080,
+    "sha256": "55cff3ca595da8166f313fcd8afb229faeaa42098bee58143eca0844f3bca734",
+    "duration_ms": 1386371,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.07,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "bdc9886aa7c88452",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/adel-rayyan-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/025.mp3",
+    "bytes": 17206010,
+    "sha256": "92c8232ab62123e1e4aa52f3e323db4c35a8d250836c02c5a4461a1aaf4bcca2",
+    "duration_ms": 1074991,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.081,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "ee843e1674f77198",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/adel-rayyan-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/026.mp3",
+    "bytes": 23546872,
+    "sha256": "912d350b344243b8a282ab7246017a034f5178e6586e8529ac48e2142bff1364",
+    "duration_ms": 1471295,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "e991865770bbec2b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/adel-rayyan-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/027.mp3",
+    "bytes": 22796630,
+    "sha256": "5ff27c503bedd760402fadf2891c6250444147a8fca5c107b6956a71c5535c91",
+    "duration_ms": 1424405,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "71c201adab788f22",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/adel-rayyan-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/028.mp3",
+    "bytes": 27628657,
+    "sha256": "e8f1656e98ec294bd1f964a95df38b4c6356cf689d45c562a2863460d17e528f",
+    "duration_ms": 1726407,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "6ddb2ab07719477b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/adel-rayyan-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/029.mp3",
+    "bytes": 21195850,
+    "sha256": "c1c0a5812add4117e28252b38fa453aced99c248190eb98d802f34b92ce1ca44",
+    "duration_ms": 1324356,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0c5db7664b0689f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/adel-rayyan-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/030.mp3",
+    "bytes": 15478582,
+    "sha256": "c77de93df9a0a80a69d45442f6fe0562fa7fff6101c94ad79f59a49577fc0cc1",
+    "duration_ms": 967027,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "5c6714490ce23e06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/adel-rayyan-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/031.mp3",
+    "bytes": 10086490,
+    "sha256": "02ff760f8460103fd61d26b5d64ec310055e30b86c782850beb46559c17deebe",
+    "duration_ms": 630021,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "eafa95047f0ad5a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/adel-rayyan-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/032.mp3",
+    "bytes": 7193799,
+    "sha256": "16ddd678775b68fcc0b61fafc57775cb1eddd39973bfdf01a568fee5b0a65f60",
+    "duration_ms": 449228,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "48ba347a75b34107",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/adel-rayyan-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/033.mp3",
+    "bytes": 24561256,
+    "sha256": "e746a133356893695aad400ccad227936bb52a4d423a5a8995ad7fc7f791ff1a",
+    "duration_ms": 1534694,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.069,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "1046a401e126f0f6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/adel-rayyan-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/034.mp3",
+    "bytes": 15405020,
+    "sha256": "0cc4b973746fcda0a991da8a280f0381ac21bd1a63705e5d66458f5ecaaf53d1",
+    "duration_ms": 962429,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.062,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "533e7c3c9c314ac6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/adel-rayyan-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/035.mp3",
+    "bytes": 16028197,
+    "sha256": "ba611e1ae427af32055f5f94e725995e7e6b63b44eccf8a2095628b17f75707c",
+    "duration_ms": 1001378,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "b933d74c100d7812",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/adel-rayyan-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/036.mp3",
+    "bytes": 14044981,
+    "sha256": "3226a329a0ce3a7684d5fac11377231cd8b8752dfdb72e78ab3791ece988d7d0",
+    "duration_ms": 877427,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "1df5bf73a7d7d2c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/adel-rayyan-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/037.mp3",
+    "bytes": 17302558,
+    "sha256": "31bab3365bf91034a9a1914fbe7a0c9edb85c4362ffb7583847fac449ca6ab88",
+    "duration_ms": 1081025,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "4495ea9b4d2e2163",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/adel-rayyan-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/038.mp3",
+    "bytes": 10935362,
+    "sha256": "c7fd87e064cd098477b5c90975416e0a090096ce69cbd431413af846676b4c1c",
+    "duration_ms": 683076,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "e8ef362b476ea4ed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/adel-rayyan-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/039.mp3",
+    "bytes": 24119472,
+    "sha256": "201596379bfe59278e6b6c558682a7a0a81a0f1e93c8a2258fd352d858004402",
+    "duration_ms": 1507082,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.081,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "abd94608b529b848",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/adel-rayyan-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/040.mp3",
+    "bytes": 24008293,
+    "sha256": "3ecb0c1aad318174f752b0ee5736478b9867d5ba9cf707ece35040a41269bdeb",
+    "duration_ms": 1500134,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.078,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "e213ea453778dc4d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/adel-rayyan-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/041.mp3",
+    "bytes": 15952131,
+    "sha256": "29486edf36b6018e20c26f9b2db1c1b430680b84bc33a9588f2418feaa16d5e4",
+    "duration_ms": 996624,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b8420f86c9635ff9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/adel-rayyan-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/042.mp3",
+    "bytes": 17691678,
+    "sha256": "fb7a404e116606d8b5872e926bc2c5080b8e4c153118551d05736bcc29e0f9dd",
+    "duration_ms": 1105345,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.077,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "2ffa4d2979e28640",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/adel-rayyan-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/043.mp3",
+    "bytes": 15777844,
+    "sha256": "f7e497899165eef1a559f4c14cb2b60c50e3a01e6d8f8674fb42747ae225fd8c",
+    "duration_ms": 985731,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "a7caac75f09d9cd0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/adel-rayyan-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/044.mp3",
+    "bytes": 8558434,
+    "sha256": "b7700ae65a818d73ad2de8040dedc8eb0862cfbe63f38a64e1fb318572f49709",
+    "duration_ms": 534518,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.073,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "5b40a98e0bd67a38",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/adel-rayyan-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/045.mp3",
+    "bytes": 9834047,
+    "sha256": "9d87d7a842b9fec5404eaeac056c8a447aac015ec5708537cb5f753cd90ac928",
+    "duration_ms": 614243,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "69e5c8ac2b43eb52",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/adel-rayyan-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/046.mp3",
+    "bytes": 13201960,
+    "sha256": "eb7d3738de8c54ed7238dd1a3bfe4b26cf6e7cf0bf25e5361869bd232b859095",
+    "duration_ms": 824738,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.065,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "845ada8d379a4004",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/adel-rayyan-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/047.mp3",
+    "bytes": 12083083,
+    "sha256": "00a1cae77c66a909dcb9d314fded29e057ce38a50861c5737f53229b712b62fc",
+    "duration_ms": 754808,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.089,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c2d78bc19395ad5f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/adel-rayyan-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/048.mp3",
+    "bytes": 9848254,
+    "sha256": "fa38164377d735b47724b497e94966464b78eb0255b41c9f21c89728733ee93c",
+    "duration_ms": 615131,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.082,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "aab5fc73f41ecc4b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/adel-rayyan-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/049.mp3",
+    "bytes": 6037724,
+    "sha256": "38300ac6faa966de5c9a780c48245923b272d88f7d5810b58400c78b0bbec051",
+    "duration_ms": 376973,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "9992790f8aa36fcf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/adel-rayyan-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/050.mp3",
+    "bytes": 7510187,
+    "sha256": "74b5f79b530b75ee6cebeff8ff7754ecb04f64a473322374616e9657d3e27531",
+    "duration_ms": 469002,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "ba441af941ae8663",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/adel-rayyan-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/051.mp3",
+    "bytes": 6347431,
+    "sha256": "2b7a05180943aeabfb2211c272a519154cb6bd6bfaf2baea371e68f573bc9e0b",
+    "duration_ms": 396330,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "ab060c65d452f8cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/adel-rayyan-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/052.mp3",
+    "bytes": 7037060,
+    "sha256": "43615fe20c71da080ae6b72a28cd6cc008bf68bf502fe4c7160abc21be357a4b",
+    "duration_ms": 439432,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "8e6b6b1e3ff64613",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/adel-rayyan-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/053.mp3",
+    "bytes": 6006792,
+    "sha256": "71f5da96380e74fafb8bf90ed59984f5845b41d890bcccc71a49bb7e150d6c0f",
+    "duration_ms": 375040,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.136,
+   "flags": [],
+   "hash": "381e6c41d258dd80",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/adel-rayyan-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/054.mp3",
+    "bytes": 6363730,
+    "sha256": "020cca695bc514e1be68b5adaf20adc4b463172fcc4f308dddd7fd2b399fbec7",
+    "duration_ms": 397349,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6b34482e13d2554a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/adel-rayyan-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/055.mp3",
+    "bytes": 8731469,
+    "sha256": "3d9c55fea45981115e44f23d71c494d8a008871cebc9a390d1ae7584ae9304ca",
+    "duration_ms": 545332,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "ea67bd8d1290da74",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/adel-rayyan-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/056.mp3",
+    "bytes": 8558853,
+    "sha256": "2eebf1b0e2f40b39f356a301fb5406d3bb33be234bd908c517a050a3e4cbb837",
+    "duration_ms": 534544,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "0e7d67178248d208",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/adel-rayyan-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/057.mp3",
+    "bytes": 12088517,
+    "sha256": "d0beacd17a3689a7f09f4e7230da92c31f131db6e9dad188d85c14340a4b5050",
+    "duration_ms": 755148,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.096,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "51049187133b9589",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/adel-rayyan-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/058.mp3",
+    "bytes": 10122859,
+    "sha256": "13ed471a60ec487b80d3e5a9702567459f6b52c9319e035c1500866cdc785182",
+    "duration_ms": 632294,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "b9ac6e7328d57dcc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/adel-rayyan-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/059.mp3",
+    "bytes": 8713914,
+    "sha256": "0408e317f32fb88dd53cbcf365bd926d96d0f93b4430b574df23bed188099d40",
+    "duration_ms": 544235,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "bf7a53f1762351fa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/adel-rayyan-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/060.mp3",
+    "bytes": 6484107,
+    "sha256": "fd2dfb669660d1552531b3f43e3ed76eb05ee24da0d78cb75e17941c402eb9f7",
+    "duration_ms": 404872,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.077,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "8d9fd1254e42f908",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/adel-rayyan-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/061.mp3",
+    "bytes": 4472881,
+    "sha256": "4a5b0d9c3f849c6ff752eb00f012ee1fb5f2def6af65dddcceb3a6fd2508bcd8",
+    "duration_ms": 279171,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "9c41fdd135905dd4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/adel-rayyan-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/062.mp3",
+    "bytes": 3092783,
+    "sha256": "7d6e8b1d7e53c0daf0b164963959101236e12f404568b315af0fc4cfa0b4246d",
+    "duration_ms": 192914,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "187fd57f28f631f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/adel-rayyan-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/063.mp3",
+    "bytes": 4189092,
+    "sha256": "2df3b45b05a5f382f6e1daeb8e41f18ceb7d6eb02cb0523e02d65dee2358bb4c",
+    "duration_ms": 261433,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "ff15084629082c07",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/adel-rayyan-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/064.mp3",
+    "bytes": 5164608,
+    "sha256": "3668feb953d60c20ea4d66bd5f53e85fd0ccdcda1302bdeb56fbb855447f82c8",
+    "duration_ms": 322403,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "41f0ab628897cdb8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/adel-rayyan-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/065.mp3",
+    "bytes": 5255720,
+    "sha256": "9b04f345ffa7fa3a151ec3f26c895bb220d7e3feaa8c67fb5c8adfa135200dca",
+    "duration_ms": 328098,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "cb18a09b17540eb3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/adel-rayyan-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/066.mp3",
+    "bytes": 5353105,
+    "sha256": "4f2109710756f333258a95b3cdce3ef644e044cf06b2d4bdd291cd46a722be05",
+    "duration_ms": 334184,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "6cc6dd2049e8d34c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/adel-rayyan-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/067.mp3",
+    "bytes": 6461531,
+    "sha256": "06e847a839a340d5747b235da1a214b9f8280e710de63a9f7d6f2fb366cc4c2b",
+    "duration_ms": 403461,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.091,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "906514fd17594d3e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/adel-rayyan-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/068.mp3",
+    "bytes": 6989833,
+    "sha256": "1f74660962680746bedaf8c3fb01ceb30d9fc0ff71a9413f1ee5b208d6027710",
+    "duration_ms": 436480,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "a3a230ee74c5283e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/adel-rayyan-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/069.mp3",
+    "bytes": 7404031,
+    "sha256": "2cc256c624155d23927c73f4272233a75aefdcf5368fe1ce1d985fbb318321ec",
+    "duration_ms": 462367,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "487765641bc2643b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/adel-rayyan-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/070.mp3",
+    "bytes": 4693149,
+    "sha256": "b335a22f45087e4dacb1828607e16ae77ad658581318a01ddccc242f46e2e2e1",
+    "duration_ms": 292937,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.098,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "19ef12bcc6f41e5e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/adel-rayyan-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/071.mp3",
+    "bytes": 4155229,
+    "sha256": "f816bd6c5bc4aebd098337f2c352bdc8b684d3e3097512545825e947f33997b9",
+    "duration_ms": 259318,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.108,
+   "flags": [],
+   "hash": "122b13d8dc956e96",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/adel-rayyan-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/072.mp3",
+    "bytes": 4041129,
+    "sha256": "cc0afb028aa58ac9fa755a9fbb5960d24e00282daa235cebb6c85f60e4e901d8",
+    "duration_ms": 252186,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.104,
+   "flags": [],
+   "hash": "3f37f86c51c5482f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/adel-rayyan-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/073.mp3",
+    "bytes": 3271672,
+    "sha256": "f575f2e930988c88d74a1ff09490169f3a90f23c6f29be2797596e7325e18c91",
+    "duration_ms": 204095,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.115,
+   "flags": [],
+   "hash": "5b89406560b09143",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/adel-rayyan-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/074.mp3",
+    "bytes": 4082514,
+    "sha256": "712dfadeff38054ade0954732ab39276874a389a3f530ace771856c87f4ef3b1",
+    "duration_ms": 254772,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.108,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "64acefc216b81304",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/adel-rayyan-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/075.mp3",
+    "bytes": 2845769,
+    "sha256": "d35b3ed3c5dccb50ac25567662b3093edb037f19604e80e0e9ac0bf331f30dc0",
+    "duration_ms": 177476,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.138,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b78936ccd6b3d430",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/adel-rayyan-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/076.mp3",
+    "bytes": 4280203,
+    "sha256": "47d072d4e5c7035c3781ee1decf829148d390b0bd673860166939a9e40412a7c",
+    "duration_ms": 267128,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.104,
+   "flags": [],
+   "hash": "79b841cbd20c2ef7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/adel-rayyan-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/077.mp3",
+    "bytes": 3298420,
+    "sha256": "0648c35256e0b394003309c0493473986ee13f5930586abb10c536e2ad04ee6b",
+    "duration_ms": 205767,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "7308485007d27dd8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/adel-rayyan-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/078.mp3",
+    "bytes": 3344393,
+    "sha256": "5b1fd69090e2bc17b1dccc06d42bed90ea413b21b60acc35115cf3ae9062ce08",
+    "duration_ms": 208640,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "88a8cfd615d96adc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/adel-rayyan-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/079.mp3",
+    "bytes": 3187660,
+    "sha256": "2da1602766b01cf233fb0d0beeaaf986b34358f9669aea9b7644b9425bafb65f",
+    "duration_ms": 198844,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "ba9ba70533e01a97",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/adel-rayyan-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/080.mp3",
+    "bytes": 2631770,
+    "sha256": "2338957fe020291723809cad6a94fed37b293ffb5ec77e0e4ddf87525f11fa06",
+    "duration_ms": 164101,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.114,
+   "flags": [],
+   "hash": "f5fcea4d6d3ef3a6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/adel-rayyan-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/081.mp3",
+    "bytes": 1843502,
+    "sha256": "f64c25064577bc8d3c8e9cc8acd01b71d43308d438d1827d253d46e2bb76320b",
+    "duration_ms": 114834,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "a14c5ca977442620",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/adel-rayyan-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/082.mp3",
+    "bytes": 1675066,
+    "sha256": "37cab771747ccee2d4f1e520dc410166fb337045799d47485ec589342d53ffdd",
+    "duration_ms": 104307,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.047,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "443c8cac803685e4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/adel-rayyan-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/083.mp3",
+    "bytes": 3285465,
+    "sha256": "1abe613bf7358664c311af4fc28081400b89bf1fc9596816fdef440265f1a5e6",
+    "duration_ms": 204957,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.1,
+   "flags": [],
+   "hash": "383732ea6e7c3490",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/adel-rayyan-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/084.mp3",
+    "bytes": 1883628,
+    "sha256": "f90f77443badfeec375cfcc68b646c6770ff9cc299935564544d64a3c0bb179d",
+    "duration_ms": 117342,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.061,
+   "flags": [],
+   "hash": "d51e4742707fde2c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/adel-rayyan-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/085.mp3",
+    "bytes": 2603769,
+    "sha256": "b067f162e6998fd1a062b0545a89ca4f8091a6f3bbfd5ef295138e788ea2fa6f",
+    "duration_ms": 162351,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "80cda98332c2643c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/adel-rayyan-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/086.mp3",
+    "bytes": 1152197,
+    "sha256": "32ae43d306b65b1195cfc36382fcc8551a27417fae416b2be81ba884b660f5a5",
+    "duration_ms": 71628,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "5b888249c1e43478",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/adel-rayyan-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/087.mp3",
+    "bytes": 1271732,
+    "sha256": "992fcbdd22e9da7fc921b7b0c23e5d09620f29766d76adccb41421398d4679ab",
+    "duration_ms": 79099,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.132,
+   "flags": [],
+   "hash": "ea53a8c9aaa6fd0d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/adel-rayyan-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/088.mp3",
+    "bytes": 1666290,
+    "sha256": "65052ad60108c907bd7b2abfacaa586f1ab2276082f484273f8fba2b134988d5",
+    "duration_ms": 103758,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "10d4972f41163865",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/adel-rayyan-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/089.mp3",
+    "bytes": 2544418,
+    "sha256": "eb8f2d4e3630e1c3cb5b7c0446b3e547cb6ecc0734cafcbcffcfc6a4340b42c4",
+    "duration_ms": 158642,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.1,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "746d6ffd7d82bcd9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/adel-rayyan-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/090.mp3",
+    "bytes": 1220742,
+    "sha256": "ff106e67bf50b34e9cfc2155bd9161f5709215e5c6b75b4e608841434528c727",
+    "duration_ms": 75912,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.108,
+   "flags": [],
+   "hash": "5c0f9498ad731ae6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/adel-rayyan-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/091.mp3",
+    "bytes": 1033915,
+    "sha256": "918a731c9a5fcbe16ad5bb93b945248ace23c0b1421b0b560fb341a84b7fae6b",
+    "duration_ms": 64235,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "fc1c0e6a41e0df65",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/adel-rayyan-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/092.mp3",
+    "bytes": 1335262,
+    "sha256": "bb012d3698064926659b5f4029f9d8c6a673c6241daa610b50b54a18e47be69b",
+    "duration_ms": 83069,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.102,
+   "flags": [],
+   "hash": "d029cfcff0478a4b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/adel-rayyan-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/093.mp3",
+    "bytes": 828277,
+    "sha256": "ba0b9734581b44c6819139050df3034d591050870aec2aaa9e3d04b450b618aa",
+    "duration_ms": 51383,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "843671c50ca30da4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/adel-rayyan-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/094.mp3",
+    "bytes": 466327,
+    "sha256": "ab42a5c10ececa690227ec15eca760382f629a20b2c9cc3ae16e6452cfdef180",
+    "duration_ms": 28761,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "bf52e3c2d5cf9605",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/adel-rayyan-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/095.mp3",
+    "bytes": 605086,
+    "sha256": "f0145b64fef27c7eca553a35c5cee66a508c2bc32a2ee0e8f26a9d79597a87f5",
+    "duration_ms": 37434,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.087,
+   "flags": [],
+   "hash": "aff5116ed895003d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/adel-rayyan-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/096.mp3",
+    "bytes": 1221996,
+    "sha256": "1f8e96f7eb720664d4dde5a2764682956b278ffb02ee0a3b07c4fc9271c879bd",
+    "duration_ms": 75990,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.137,
+   "flags": [],
+   "hash": "78af0e24ac0568bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/adel-rayyan-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/097.mp3",
+    "bytes": 811559,
+    "sha256": "876046aadc50f8f2e1c925a545a602cc2b9715f188fd3fdaa81b1f975a894f84",
+    "duration_ms": 50338,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "d2720d996462adee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/adel-rayyan-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/098.mp3",
+    "bytes": 1745284,
+    "sha256": "630ded59b4efe127ab4e24f64cdcd60bfa393d7120e8bd796980913075ed6ff1",
+    "duration_ms": 108696,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.102,
+   "flags": [],
+   "hash": "eddda9b29f359510",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/adel-rayyan-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/099.mp3",
+    "bytes": 769349,
+    "sha256": "d92ebcf98479c9d62220b9b4ab738abb8bb7a1e46dd159e0cfa00dfc23660950",
+    "duration_ms": 47700,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "c18adb2403c2649d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/adel-rayyan-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/100.mp3",
+    "bytes": 928590,
+    "sha256": "25dce5f5483cb575585ab8006514f879af96d307b5b8339624bfed478e943eb7",
+    "duration_ms": 57652,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "e5b35ba8945afaa7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/adel-rayyan-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/101.mp3",
+    "bytes": 831624,
+    "sha256": "4a52b9a790d15246123f50ad69e9d015cf2d457bbebe57880c443cee5ee39f97",
+    "duration_ms": 51592,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "259bfc97bec7d343",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/adel-rayyan-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/102.mp3",
+    "bytes": 622227,
+    "sha256": "9b96e5b364911ccc475ff7716bf6c8c8ecde309781a209bbcc9e7af7039d1ec7",
+    "duration_ms": 38504,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "333bffa6ae6bf40d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/adel-rayyan-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/103.mp3",
+    "bytes": 289946,
+    "sha256": "c3a0de4bebdef3c191bb8b3982dbc6984353f86b4eb7fb4b3c876acb37deea71",
+    "duration_ms": 17737,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "5127b5d515e5abf3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/adel-rayyan-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/104.mp3",
+    "bytes": 701221,
+    "sha256": "321a9f4b446268f82926065ca00fd45a91bb87278d62e0decaf2a6fa6a561982",
+    "duration_ms": 43442,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.085,
+   "flags": [
+    "speech after the text (29 letters)"
+   ],
+   "hash": "b29c93381ba670c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/adel-rayyan-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/105.mp3",
+    "bytes": 462144,
+    "sha256": "5bc9073b1a1dd0dbd8dc15a786516f668818b385c3b453cf5ecd268e27f6838e",
+    "duration_ms": 28500,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "0047e8be81dbd06a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/adel-rayyan-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/106.mp3",
+    "bytes": 489730,
+    "sha256": "eedfe7be0df0bbc8fd564752984c3c58b7cc2d93fc39b03e0210f33cbf7f8df8",
+    "duration_ms": 30224,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.099,
+   "flags": [],
+   "hash": "792cd477a47b248d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/adel-rayyan-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/107.mp3",
+    "bytes": 507704,
+    "sha256": "c2129d2d6cb31ccc468a513caec419742b2c72581c39b5366a3436f62aa6d932",
+    "duration_ms": 31347,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.095,
+   "flags": [],
+   "hash": "9f04909578eb3734",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/adel-rayyan-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/108.mp3",
+    "bytes": 253168,
+    "sha256": "423812b85809a51be07a0d854a01f85aa176f4b878d9ce04b9ab6428b14a632d",
+    "duration_ms": 15438,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "e0d14e631b5fde3b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/adel-rayyan-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/109.mp3",
+    "bytes": 457550,
+    "sha256": "7dad9b7fe3d8d72f413316355959347e561190389d8e77178f2dda8f66198806",
+    "duration_ms": 28212,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.023,
+   "flags": [],
+   "hash": "0627d725f3178295",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/adel-rayyan-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/110.mp3",
+    "bytes": 505195,
+    "sha256": "f3945cd7e87ac875d5b142946ac3e55779b1556437359014a7c57ff2810bc91c",
+    "duration_ms": 31190,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "33f647dfbb37ddcd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/adel-rayyan-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/111.mp3",
+    "bytes": 574995,
+    "sha256": "b528208e15637ec0ffc404ce3c8fe54992201af382da3aceb515c4737192806e",
+    "duration_ms": 35553,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "cdd02d6b0a72f689",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/adel-rayyan-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/112.mp3",
+    "bytes": 276573,
+    "sha256": "1820024ddeca01b3bdad27368d9d380f53cb44618818d18341facd871be1b09d",
+    "duration_ms": 16901,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "8997c7e83661376d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/adel-rayyan-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/113.mp3",
+    "bytes": 371449,
+    "sha256": "5f8aca2aba52dfc54d2b254335b6a3289fcd78801efaa08bdf775d635574d423",
+    "duration_ms": 22831,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.098,
+   "flags": [],
+   "hash": "2ad82f1ec3dd295f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/adel-rayyan-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/114.mp3",
+    "bytes": 687842,
+    "sha256": "b1ef4ecf37055620c49f2fc5cab07bca75e11363252fe81974af49b6502ac1a1",
+    "duration_ms": 42606,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.104,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6b206b66d3571fa7",
+   "version": "1.0.0"
+  }
+ ]
+}

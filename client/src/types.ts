@@ -1,0 +1,159 @@
+/** A word segment: [word position (1-based, Quran Foundation numbering), start ms, end ms]. */
+export type WordSegment = [position: number, start: number, end: number];
+
+/** A word heard again when the reciter goes back: [ayah, word position, start ms, end ms]. */
+export type RepeatSegment = [ayah: number, position: number, start: number, end: number];
+
+export interface AudioFile {
+  /** The publisher's own file. The timings fit only this exact file. */
+  url: string;
+  bytes: number;
+  sha256: string;
+  duration_ms: number;
+  format: "mp3";
+}
+
+export interface AyahTiming {
+  ayah: number;
+  start: number;
+  end: number;
+  /** In time order. A word the reciter repeats has more than one segment. */
+  words: WordSegment[];
+}
+
+export interface Preamble {
+  /** "istiadha" | "basmala" */
+  type: string;
+  start: number;
+  end: number;
+}
+
+export interface RepeatPass {
+  start: number;
+  end: number;
+  words: RepeatSegment[];
+}
+
+/** One surah of one recording: GET {base}/recordings/{id}/surahs/{n}.json */
+export interface SurahTimings {
+  recording: string;
+  surah: number;
+  version: string;
+  audio: AudioFile;
+  preamble: Preamble[];
+  ayahs: AyahTiming[];
+  repeats: RepeatPass[];
+  /** Why the automatic checks say a person should listen to this surah (empty if none). */
+  flags: string[];
+  machine_aligned: true;
+}
+
+export interface Name {
+  id: string;
+  name_en: string;
+  name_ar: string;
+}
+
+export interface RecordingSummary {
+  id: string;
+  reciter: Name;
+  riwayah: string;
+  style: string;
+  source: string;
+  surahs: number;
+  complete: boolean;
+  words_timed: number;
+  surahs_flagged: number;
+  version: string;
+  updated: string;
+  url: string;
+}
+
+export interface SurahEntry {
+  surah: number;
+  url: string;
+  audio: AudioFile;
+  ayahs: number;
+  words: number;
+  fit_median: number | null;
+  flags: string[];
+  hash: string;
+  version: string;
+}
+
+/** GET {base}/recordings/{id}.json */
+export interface Recording {
+  id: string;
+  reciter: Name;
+  riwayah: { id: string; name_en: string; name_ar: string };
+  style: string;
+  source: {
+    name: string;
+    site: string;
+    audio_base: string;
+    mp3quran: { reciter_id: number; moshaf_id: number | null } | null;
+    qf_recitation_id: number | null;
+    qul_recitation_id: number | null;
+    name_as_published: string;
+  };
+  licence: { timings: string; credit: string; audio: string };
+  coverage: { surahs: number[]; count: number; complete: boolean };
+  stats: { words_timed: number; audio_hours: number };
+  quality: {
+    machine_aligned: true;
+    human_checked: boolean;
+    gate: { passed: boolean; thresholds: Record<string, number>; measured: Record<string, number> };
+    fit_median: number | null;
+    surahs_flagged: number;
+    boundaries_in_pause: number;
+    repeats_found: number | null;
+  };
+  method: { aligner: string; model: string; word_numbering: string; source_commit: string };
+  version: string;
+  updated: string;
+  changelog: { version: string; date: string; changes: string; source_commit: string }[];
+  surahs: SurahEntry[];
+}
+
+export interface Index {
+  name: string;
+  api: "v1";
+  docs: string;
+  base_url: string;
+  licence: string;
+  updated: string;
+  counts: { recordings: number; reciters: number; surah_files: number; words_timed: number; audio_hours: number };
+  endpoints: Record<string, string>;
+  recordings: { id: string; version: string; updated: string }[];
+}
+
+export interface Lookup {
+  mp3quran_moshaf: Record<string, string>;
+  mp3quran_reciter: Record<string, string[]>;
+  qf_recitation: Record<string, string>;
+  qul_recitation: Record<string, string>;
+  audio_base: Record<string, string>;
+}
+
+/** GET {base}/surahs/{n}.json: who covers a surah. */
+export interface SurahCoverage {
+  surah: number;
+  count: number;
+  recordings: { recording: string; reciter: Name; style: string; url: string; audio: string; duration_ms: number; flags: number }[];
+}
+
+/** GET {base}/recordings/{id}/bundle.json: every surah of one recording, for offline use. */
+export interface Bundle {
+  recording: Recording;
+  surahs: Record<string, SurahTimings>;
+}
+
+/** A word on the timeline, as returned by wordAt() and words(). */
+export interface TimedWord {
+  ayah: number;
+  word: number;
+  start: number;
+  end: number;
+  /** true when this is the reciter going back over a word he already read */
+  repeat: boolean;
+}

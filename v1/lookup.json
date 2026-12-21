@@ -1,0 +1,124 @@
+{
+ "mp3quran_moshaf": {
+  "12": "idrees-abkar-r1",
+  "13": "zain-ahmad-r1",
+  "18": "jamal-abdullah-r1",
+  "22": "khalid-abdulkafi-r1",
+  "36": "sayed-ramadan-r1",
+  "38": "shirzad-taher-r1",
+  "39": "saber-abdulhakam-r1",
+  "40": "saleh-sahood-r1",
+  "48": "adel-rayyan-r1",
+  "50": "abdulbari-muhammad-r1",
+  "63": "abdullah-ghailan-r1",
+  "66": "abdulmohsen-harthi-r1",
+  "70": "abdulhadi-kanakeri-r1",
+  "83": "fahad-kandari-r1",
+  "225": "abdulrahman-oosi-r1",
+  "231": "hazza-balushi-r1",
+  "253": "islam-sobhi-r1",
+  "254": "badr-turki-r1",
+  "258": "abdulrasheed-sufi-r3",
+  "282": "abdulaziz-turki-r1",
+  "283": "mukhtar-haj-r1",
+  "322": "saber-abdulhakam-r2"
+ },
+ "mp3quran_reciter": {
+  "12": [
+   "idrees-abkar-r1"
+  ],
+  "13": [
+   "zain-ahmad-r1"
+  ],
+  "18": [
+   "jamal-abdullah-r1"
+  ],
+  "22": [
+   "khalid-abdulkafi-r1"
+  ],
+  "36": [
+   "sayed-ramadan-r1"
+  ],
+  "38": [
+   "shirzad-taher-r1"
+  ],
+  "39": [
+   "saber-abdulhakam-r1",
+   "saber-abdulhakam-r2"
+  ],
+  "40": [
+   "saleh-sahood-r1"
+  ],
+  "47": [
+   "mukhtar-haj-r1"
+  ],
+  "48": [
+   "adel-rayyan-r1"
+  ],
+  "50": [
+   "abdulbari-muhammad-r1"
+  ],
+  "63": [
+   "abdullah-ghailan-r1"
+  ],
+  "64": [
+   "abdulrasheed-sufi-r3"
+  ],
+  "66": [
+   "abdulmohsen-harthi-r1"
+  ],
+  "70": [
+   "abdulhadi-kanakeri-r1"
+  ],
+  "79": [
+   "abdulaziz-turki-r1"
+  ],
+  "83": [
+   "fahad-kandari-r1"
+  ],
+  "107": [
+   "muhammad-al-luhaidan"
+  ],
+  "225": [
+   "abdulrahman-oosi-r1"
+  ],
+  "231": [
+   "hazza-balushi-r1"
+  ],
+  "253": [
+   "islam-sobhi-r1"
+  ],
+  "254": [
+   "badr-turki-r1"
+  ]
+ },
+ "qf_recitation": {},
+ "qul_recitation": {
+  "177": "badr-turki-r1"
+ },
+ "audio_base": {
+  "https://cdn.mp3quran.net/audio/abdulaziz-turki/r1/": "abdulaziz-turki-r1",
+  "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/": "abdulbari-muhammad-r1",
+  "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/": "abdulhadi-kanakeri-r1",
+  "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/": "abdullah-ghailan-r1",
+  "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/": "abdulmohsen-harthi-r1",
+  "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/": "abdulrahman-oosi-r1",
+  "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r3/": "abdulrasheed-sufi-r3",
+  "https://cdn.mp3quran.net/audio/adel-rayyan/r1/": "adel-rayyan-r1",
+  "https://cdn.mp3quran.net/audio/badr-turki/r1/": "badr-turki-r1",
+  "https://cdn.mp3quran.net/audio/fahad-kandari/r1/": "fahad-kandari-r1",
+  "https://cdn.mp3quran.net/audio/hazza-balushi/r1/": "hazza-balushi-r1",
+  "https://cdn.mp3quran.net/audio/idrees-abkar/r1/": "idrees-abkar-r1",
+  "https://cdn.mp3quran.net/audio/islam-sobhi/r1/": "islam-sobhi-r1",
+  "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/": "jamal-abdullah-r1",
+  "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/": "khalid-abdulkafi-r1",
+  "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/": "muhammad-al-luhaidan",
+  "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/": "mukhtar-haj-r1",
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/": "saber-abdulhakam-r1",
+  "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/": "saber-abdulhakam-r2",
+  "https://cdn.mp3quran.net/audio/saleh-sahood/r1/": "saleh-sahood-r1",
+  "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/": "sayed-ramadan-r1",
+  "https://cdn.mp3quran.net/audio/shirzad-taher/r1/": "shirzad-taher-r1",
+  "https://cdn.mp3quran.net/audio/zain-ahmad/r1/": "zain-ahmad-r1"
+ }
+}

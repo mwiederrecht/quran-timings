@@ -1,0 +1,88 @@
+{
+  "_about": "Settings for sync/sync.mjs. Edited by hand. A recording reaches the public library only if its source recording.json says the quality gate passed, the gate recomputed here also passes, and it is not excluded below.",
+  "gate": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+  },
+  "exclude": {
+    "badr-al-turki": "Same recording as badr-turki-r1, but timed on a Way2Quran mirror whose files have damaged frames; badr-turki-r1 (mp3quran.net) and qul177-badr-al-turki (quranicaudio.com) replace it.",
+    "muhammad-abd-al-kareem": "Timed on a self-hosted copy of an IslamHouse recording (audio.mushaftajweed.com). The library only links to the publisher's own files; to be added once the timings point at IslamHouse's own file URLs."
+  },
+  "exclude_hosts": {
+    "_why": "Quran Foundation's developer terms (dated 2026-11-20, api-docs.quran.foundation/legal/developer-terms) count recordings on these hosts as QF Content even when fetched directly, and restrict derived materials, public redistribution and use to develop ML models; quranicaudio.com/about says personal, non-commercial use only. Timings made on these files stay out of the public library until Melissa decides (or QF agrees).",
+    "hosts": [
+      "quranicaudio.com",
+      "qurancdn.com",
+      "quran.com",
+      "quran.foundation"
+    ]
+  },
+  "legacy": {
+    "muhammad-al-luhaidan": {
+      "slug": "muhammad-al-luhaidan",
+      "name_en": "Muhammad al-Luhaidan",
+      "name_ar": "محمد اللحيدان",
+      "riwayah": "Rewayat Hafs A'n Assem",
+      "style": "Murattal",
+      "server": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/",
+      "mp3quran_reciter_id": "107",
+      "moshaf_id": "",
+      "qf_match": "",
+      "qul_match": "",
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "note": "timed before the automatic gate existed; the gate is recomputed by sync.mjs"
+      }
+    }
+  },
+  "names_en": {
+    "abdulbari-muhammad": "Abdulbari Muhammad",
+    "abdulhadi-kanakeri": "Abdulhadi Kanakeri",
+    "abdullah-ghailan": "Abdullah Ghailan",
+    "abdulmohsen-harthi": "Abdulmohsen Al-Harthi",
+    "abdulrahman-oosi": "Abdulrahman Al-Oosi",
+    "abdulrasheed-sufi": "Abdulrasheed Sufi",
+    "adel-rayyan": "Adel Rayyan",
+    "badr-turki": "Badr Al-Turki",
+    "fahad-kandari": "Fahad Al-Kandari",
+    "hazza-balushi": "Hazza Al-Balushi",
+    "idrees-abkar": "Idrees Abkar",
+    "islam-sobhi": "Islam Sobhi",
+    "jamal-abdullah": "Jamal Shaker Abdullah",
+    "khalid-abdulkafi": "Khalid Abdulkafi",
+    "maher-muaiqly": "Maher Al-Muaiqly",
+    "muhammad-luhaidan": "Muhammad Al-Luhaidan",
+    "mukhtar-haj": "Mukhtar Al-Haj",
+    "saad-alghamdi": "Saad Al-Ghamdi",
+    "saber-abdulhakam": "Saber Abdulhakam",
+    "saleh-sahood": "Saleh Al-Sahood",
+    "sayed-ramadan": "Sayed Ramadan",
+    "shirzad-taher": "Shirzad Abdulrahman Taher",
+    "zain-ahmad": "Alzain Muhammad Ahmad",
+    "husary": "Mahmoud Khalil Al-Husary",
+    "alafasy": "Mishary Rashid Alafasy",
+    "abdulbasit": "Abdul Basit Abdus-Samad",
+    "minshawi": "Mohamed Siddiq Al-Minshawi",
+    "sudais": "Abdur-Rahman As-Sudais",
+    "shuraym": "Saud Ash-Shuraym",
+    "shatri": "Abu Bakr Al-Shatri"
+  },
+  "reciter_ids": {
+    "muhammad-al-luhaidan": "muhammad-luhaidan",
+    "qul177-badr-al-turki": "badr-turki",
+    "qf13-saad-alghamdi": "saad-alghamdi",
+    "qa65-maher-muaiqly": "maher-muaiqly",
+    "qf6-husary-murattal": "husary",
+    "qf12-husary-muallim": "husary",
+    "qf7-alafasy": "alafasy",
+    "qf2-abdulbasit-murattal": "abdulbasit",
+    "qf1-abdulbasit-mujawwad": "abdulbasit",
+    "qf9-minshawi-murattal": "minshawi",
+    "qf3-sudais": "sudais",
+    "qf10-shuraym": "shuraym",
+    "qf4-shatri": "shatri"
+  }
+}

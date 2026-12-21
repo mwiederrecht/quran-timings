@@ -1,0 +1,1789 @@
+{
+ "id": "hazza-balushi-r1",
+ "reciter": {
+  "id": "hazza-balushi",
+  "name_en": "Hazza Al-Balushi",
+  "name_ar": "هزاع البلوشي"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/",
+  "mp3quran": {
+   "reciter_id": 231,
+   "moshaf_id": 231
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Hazza Al-Balushi"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   6,
+   8,
+   12,
+   13,
+   14,
+   15,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   25,
+   29,
+   30,
+   31,
+   32,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   61,
+   63,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 91,
+  "complete": false
+ },
+ "stats": {
+  "words_timed": 39540,
+  "audio_hours": 8.75
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 8.75,
+    "unexplained_per_hour": 9.4,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.011,
+    "pause_share": 0.984
+   }
+  },
+  "fit_median": 0.05,
+  "surahs_flagged": 34,
+  "boundaries_in_pause": 0.984,
+  "repeats_found": 578
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 91 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/hazza-balushi-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/001.mp3",
+    "bytes": 914689,
+    "sha256": "ff5ef3d21fc30eef1d2da1d5ba95f0b47d1553fe9af062d17c60809098ecdaa1",
+    "duration_ms": 37042,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "ea41e16492b4ccfc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/hazza-balushi-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/006.mp3",
+    "bytes": 65961784,
+    "sha256": "74acff8cd53b395e20cd9aa0f684871f59fc6bfbf7a5e035eca2f4ff89ee32eb",
+    "duration_ms": 4120683,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.068,
+   "flags": [
+    "11 stretch(es) of speech not in the text"
+   ],
+   "hash": "ab285a3310bf6ed0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/hazza-balushi-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/008.mp3",
+    "bytes": 26531547,
+    "sha256": "a55f3fd2ecab9491b444acb9c684aec9ae11791e387b3910ddaf4c47710c7edc",
+    "duration_ms": 1656535,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.057,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "68ca907162c10fe4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/hazza-balushi-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/012.mp3",
+    "bytes": 32140943,
+    "sha256": "eb4122ec653fa9b73c11e6ef9b14bfa585736818c64394ac4421f0b0390db13f",
+    "duration_ms": 2007133,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.051,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "40bf34e62035f310",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/hazza-balushi-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/013.mp3",
+    "bytes": 32109062,
+    "sha256": "ce39fba4556b5b012baf7f0c01b7c2c2c523332207715e23bbad74b5c0cd1a0c",
+    "duration_ms": 1002606,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.057,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "cc8b85ecf4940f25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/hazza-balushi-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/014.mp3",
+    "bytes": 31869160,
+    "sha256": "90c0848707be4c1b467bb9abd21f97dfcb51ae8e9b3d48f95b87a00537834645",
+    "duration_ms": 995109,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.059,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "5df98467034b8895",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/hazza-balushi-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/015.mp3",
+    "bytes": 12543306,
+    "sha256": "343f22a7ec9190c96847eed3a9588dfe8fd0b507d4e6af78308d6438d60b424e",
+    "duration_ms": 783386,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.039,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "2ccda1f32b0ff4b9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/hazza-balushi-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/017.mp3",
+    "bytes": 30130174,
+    "sha256": "8437a4b5378a0dea3f59f0c1f30c74e31673ed0c54999fa6f484e69ea1f57ede",
+    "duration_ms": 1881466,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.055,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "d468655a137833b5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/hazza-balushi-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/018.mp3",
+    "bytes": 46819763,
+    "sha256": "ea966427c720016e9ee5973fdf13acb77c7831878844de0436411f85516c26b5",
+    "duration_ms": 1949754,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.054,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "dbb32ebc4fbdb8b7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/hazza-balushi-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/019.mp3",
+    "bytes": 35140937,
+    "sha256": "f31862ccdc76a99fef32c206c254b049311212f7dd91c82996ff1347e5cb22d6",
+    "duration_ms": 1097352,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.066,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "22762bb42fb9505e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/hazza-balushi-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/020.mp3",
+    "bytes": 26986277,
+    "sha256": "22911f663094ddffe7c8b649e4411d34adfb67ad7d90894e9291a8597f12fb6a",
+    "duration_ms": 1684561,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.077,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "60893c728168f4d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/hazza-balushi-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/021.mp3",
+    "bytes": 23815672,
+    "sha256": "dd45cd7b397a32278faeaa56957ca4a5a6971da20f3f61ee8fc61be39504cc84",
+    "duration_ms": 1486797,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.045,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "58776c04873695dc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/hazza-balushi-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/022.mp3",
+    "bytes": 25270580,
+    "sha256": "0d29c3b24f31ad89fc6fb4115d0f196598afe9fee3b281ddf3ca6a672fc7ce70",
+    "duration_ms": 1577726,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "106e3c4d582c2a17",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/hazza-balushi-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/025.mp3",
+    "bytes": 25766254,
+    "sha256": "61c424994c27018df0af3bf27543154f4b854aed2f90b9e4d83fe527649e45b4",
+    "duration_ms": 1073894,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "992fe9ded4f944d6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/hazza-balushi-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/029.mp3",
+    "bytes": 30585892,
+    "sha256": "32eae82998311f7d8107d94c9fd97d995319c9ce0ea73526a2099a674140005c",
+    "duration_ms": 1275246,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "9e941681c264c5c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/hazza-balushi-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/030.mp3",
+    "bytes": 26535832,
+    "sha256": "bcdaeebd31bbdae7be53ed874f4f1b075b4c775342e88cf54ac9cd60caecfe1a",
+    "duration_ms": 1106077,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "3bdadc1dfb62ab33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/hazza-balushi-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/031.mp3",
+    "bytes": 13357011,
+    "sha256": "2ad9bceba692e55f8094e3205b16f5455a80c49faa5619d53a905f0a8519de46",
+    "duration_ms": 666567,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.049,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "fa06862be5960b5f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/hazza-balushi-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/032.mp3",
+    "bytes": 8212785,
+    "sha256": "30b32c023986151a140485ea1fc73aec71252d6d6e8b7875d6dbba2ad7a6470a",
+    "duration_ms": 511242,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.061,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "faee771c8a54ee7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/hazza-balushi-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/034.mp3",
+    "bytes": 18447697,
+    "sha256": "78e82e5387bb9981ac75f10f1bd7bb75c28605894f4e7a70c1ac2696e722dcb8",
+    "duration_ms": 1150874,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.043,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "7dd8d9c08c9d61f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/hazza-balushi-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/035.mp3",
+    "bytes": 16357649,
+    "sha256": "fd611997b0c70715a3961bb33909d362d4996c45c4fe433c3b292365905f92f5",
+    "duration_ms": 1020053,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "2e0aafaca2fc9734",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/hazza-balushi-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/036.mp3",
+    "bytes": 18286311,
+    "sha256": "8443545c39fd34ebb5e943adc188ec27cb5c561c85c6cb08e7a741909c4b3bd8",
+    "duration_ms": 913032,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "ea25b63e1ef74583",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/hazza-balushi-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/037.mp3",
+    "bytes": 23040090,
+    "sha256": "828ec7f553949649ef917a27013ad2a9d4969755d0c28ab04f023a9094601bbd",
+    "duration_ms": 1150720,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.043,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0800276883fce338",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/hazza-balushi-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/038.mp3",
+    "bytes": 17992162,
+    "sha256": "6542bec15097ef27acc7f7eb829729be5eefbbe4d6957dd9d1f7a524e50919ba",
+    "duration_ms": 898325,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.056,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "c9c82ef6ddd39270",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/hazza-balushi-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/039.mp3",
+    "bytes": 34979114,
+    "sha256": "b70c6b316f136913d6f711c06a7736ccce9bc1ccb33350c2b0e27241664bf3c1",
+    "duration_ms": 1458338,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.04,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0e1481354d1331d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/hazza-balushi-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/040.mp3",
+    "bytes": 38295405,
+    "sha256": "2613bfe2c59027d23d44fa03b1c3a5acbff0798296cb4dd56583918fcb21e509",
+    "duration_ms": 1594491,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.048,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "287cd985b624bcf2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/hazza-balushi-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/041.mp3",
+    "bytes": 17892403,
+    "sha256": "64725e1f2d72e92008a82b97a0f34e6d387a3b4a163da0b8524249375cf89f2d",
+    "duration_ms": 1116253,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.057,
+   "flags": [
+    "10 stretch(es) of speech not in the text"
+   ],
+   "hash": "e1dfd07d4f50215a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/hazza-balushi-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/042.mp3",
+    "bytes": 19972786,
+    "sha256": "3bff8dd3b7fb9f3c36897aa040527725d426040a6abed1be857c03514f23c085",
+    "duration_ms": 997355,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "9f2c719caf4e4015",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/hazza-balushi-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/043.mp3",
+    "bytes": 17426728,
+    "sha256": "a79b92121f1cd802970985b69f1e70ef034e07d915459c6c5dd9599573e1de4f",
+    "duration_ms": 1087483,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.052,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6e52654592d85a59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/hazza-balushi-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/044.mp3",
+    "bytes": 7928743,
+    "sha256": "bd6ae326e1b69694183776ebc269bd9a1bf986536ae6dffcdacfe038ba8daf8f",
+    "duration_ms": 494811,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "1b56f39875966f42",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/hazza-balushi-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/045.mp3",
+    "bytes": 9627602,
+    "sha256": "1b691fe59f96362563a49ffbdcdd9863f374e6bac904b494f37e741efe724429",
+    "duration_ms": 600050,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.052,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ab82b0e67574098e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/hazza-balushi-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/046.mp3",
+    "bytes": 12766879,
+    "sha256": "5e55cd8109a69d168bec569c148fb8ce17196bab2d6d8465474f5ba2fbd7e751",
+    "duration_ms": 796259,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.06,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "099a1090407e0bcb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/hazza-balushi-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/047.mp3",
+    "bytes": 16696827,
+    "sha256": "2b43c9839789adaecd6fad29df8a9b29d8b49cf9da370a16764d7404f0eb52e9",
+    "duration_ms": 694622,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.057,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6c2ab5660c67c3c6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/hazza-balushi-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/049.mp3",
+    "bytes": 12556942,
+    "sha256": "40b18c52c02e423bf37013ff0ba7a2e8b828d11a98aa22e788022d47172772ed",
+    "duration_ms": 522136,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "29211b56d89c8500",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/hazza-balushi-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/050.mp3",
+    "bytes": 17053321,
+    "sha256": "0b87e4a925cc74dc40210721ae6a6cccc3ee8bb60de6fd105b0f0f9323499feb",
+    "duration_ms": 532114,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.047,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "5b1ca4d33f6b30ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/hazza-balushi-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/051.mp3",
+    "bytes": 13844263,
+    "sha256": "2d7318fa246ddb21b4008b9a7aae9adfd02257b90c7364ff5fbb8670f60b1bbf",
+    "duration_ms": 431830,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "982824a4e44e429f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/hazza-balushi-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/052.mp3",
+    "bytes": 12296958,
+    "sha256": "5d5e8d6af7b7ddc1d3cbf4e20264c98908cf6fbfe47e22b39f51ca55c83ca818",
+    "duration_ms": 383478,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "e4a6c93f979d5d2d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/hazza-balushi-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/053.mp3",
+    "bytes": 13855113,
+    "sha256": "cc71e9e30973b5fe3ab185d0448b4d90fb1cdd71d67adb4c0e699e10b86972be",
+    "duration_ms": 432170,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "0d57d0824129a458",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/hazza-balushi-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/054.mp3",
+    "bytes": 13056813,
+    "sha256": "f36d35440fd042d371014ae1a551f1989847341e27bc3ce0c80b0cebf854e252",
+    "duration_ms": 407223,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "439142b47ebd0b61",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/hazza-balushi-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/055.mp3",
+    "bytes": 16947182,
+    "sha256": "9f0096ee2462d31207ad7de172d443b18c043a79540483abfa341c762704cfed",
+    "duration_ms": 528797,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.037,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "5ae121ccefceb35f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/hazza-balushi-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/056.mp3",
+    "bytes": 17166196,
+    "sha256": "028e3ceb01b06de93ef61e19da21c56b5b8a3b1dbc718d43cbdcbc6e70051967",
+    "duration_ms": 535641,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.042,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "cb91fde2e560a8a3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/hazza-balushi-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/057.mp3",
+    "bytes": 22882200,
+    "sha256": "ca5dd2d291d56def2d1e5dc7ceee751f0c8d2bf0824a29399f8daaf0592ca8d3",
+    "duration_ms": 714266,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.082,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "141d82d89578ca7a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/hazza-balushi-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/061.mp3",
+    "bytes": 5038760,
+    "sha256": "5fcdb70aec5f5d0a78cbf9c93619e18bb2b1581f30a4681bec38b539e0aae0c1",
+    "duration_ms": 313051,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "06df1e89ea8df932",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/hazza-balushi-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/063.mp3",
+    "bytes": 3950504,
+    "sha256": "62b64b0cbf9e3faf3c48e16c234dd6263d5dbafea9bab3505599eb1fb05d9776",
+    "duration_ms": 245226,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "28672cdedb08cb81",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/hazza-balushi-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/067.mp3",
+    "bytes": 7787702,
+    "sha256": "e8a1c71c389adcbb0bb23f7b59513b11364809c303ec13103aa966abd188e1f2",
+    "duration_ms": 388101,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "7c9ae1c2892d65ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/hazza-balushi-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/068.mp3",
+    "bytes": 7923019,
+    "sha256": "5aac0fab1c6aebb70f21a1c916c25b14932930443e213752c004c7ff6e033331",
+    "duration_ms": 394867,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "383f7caf4dd1bcaa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/hazza-balushi-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/069.mp3",
+    "bytes": 6699972,
+    "sha256": "a3a8152074c8a732796fa09fea4c001d66a720bad14da7bca9b0afba1b8fccf5",
+    "duration_ms": 333714,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "b2d453fa7301d80a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/hazza-balushi-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/070.mp3",
+    "bytes": 5837933,
+    "sha256": "a0628be5ffae492d61a978b3a34937e98689729c0fb248466b85f32b5dbb3851",
+    "duration_ms": 290612,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.05,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ff31287c04eb3ea4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/hazza-balushi-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/071.mp3",
+    "bytes": 5176495,
+    "sha256": "269824b38d11bc41d8f1bf12ef79dffeba8464cf2cd049ba47b60724e3efbf54",
+    "duration_ms": 257541,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.05,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7389ca47c14da6a4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/hazza-balushi-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/072.mp3",
+    "bytes": 6377611,
+    "sha256": "ba96b12646ea2227ab821a074266fdf00450ce66ca040bdbce6d2b004852bd12",
+    "duration_ms": 317597,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.053,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "c5d74f76c355d7f5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/hazza-balushi-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/073.mp3",
+    "bytes": 4670261,
+    "sha256": "0da54927fe0555cf2b661e4d11105037f78a88a9b12654ce310f187032b0a581",
+    "duration_ms": 232229,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "623ee3d604e93728",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/hazza-balushi-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/074.mp3",
+    "bytes": 6168127,
+    "sha256": "746152bbe464258512054e043051d0a008d3d6b4be8c7f6b95e769115de35e03",
+    "duration_ms": 307122,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.039,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "fa36c16de0dc3cf4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/hazza-balushi-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/075.mp3",
+    "bytes": 3974357,
+    "sha256": "7da1c54273f439e4fb16d93ce4b008c238ae761fae38c8fb449989c41abc65bb",
+    "duration_ms": 197434,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "d69817d4f7c39bda",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/hazza-balushi-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/076.mp3",
+    "bytes": 6004590,
+    "sha256": "e5fbb64585084c88a1780e4cdef0c349b42f68be804d9ccbda61742b0552d1bd",
+    "duration_ms": 298945,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "4f3064dc4963ea48",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/hazza-balushi-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/077.mp3",
+    "bytes": 5138378,
+    "sha256": "1bb6e249110b7fb8020f76b12f0da268ed5000960fcd01012aed9e7cce493b36",
+    "duration_ms": 255634,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "875d6acd4db24747",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/hazza-balushi-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/078.mp3",
+    "bytes": 5643678,
+    "sha256": "abc265a1b3b98a2e8d46f1c20d0803037a0e54d1b257bbb7c8404aa11ab7e2b7",
+    "duration_ms": 234083,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "433a4f3b43ef8967",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/hazza-balushi-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/079.mp3",
+    "bytes": 5241194,
+    "sha256": "d7c591597ab41a8d5320ae26049d4522d3decf81765dc6fdb9e65cd75147f061",
+    "duration_ms": 217313,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "cc62937f7d6622f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/hazza-balushi-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/080.mp3",
+    "bytes": 4418632,
+    "sha256": "ae2ad1b0da63f4ff3d668d55b76194e46805e343487efc2435ae681492f093d0",
+    "duration_ms": 183040,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "a4be6fd6e9da0619",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/hazza-balushi-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/081.mp3",
+    "bytes": 3135302,
+    "sha256": "fe7c8a027c80374505b2125b3fe81b81b24f7b7040e5097ed0b630cfff37d376",
+    "duration_ms": 129567,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "279df3bf3fdefe7c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/hazza-balushi-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/082.mp3",
+    "bytes": 2345402,
+    "sha256": "e1122b15f17890a84f700adfb5727e199e35acc47bb6f399ca77a1f2c9f6c88a",
+    "duration_ms": 96653,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.028,
+   "flags": [],
+   "hash": "0721ee1f79cb92f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/hazza-balushi-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/083.mp3",
+    "bytes": 5086346,
+    "sha256": "73e18f2c39a61e8d29ae52f20a9c71f6181d45f347f69646bac79bfadc42821b",
+    "duration_ms": 210860,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "5e23477765e500d0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/hazza-balushi-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/084.mp3",
+    "bytes": 2927165,
+    "sha256": "ce9dccf6daa3c35af1939090a387c222a69d3ad9796236ce2f8256534546c672",
+    "duration_ms": 120895,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "a4e754cc7bf8c853",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/hazza-balushi-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/085.mp3",
+    "bytes": 3227460,
+    "sha256": "15a227cc58ab843a80529cef03a71e68e93c5a5bc370e442b67e1db318d716a5",
+    "duration_ms": 133407,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "55f339f030172f48",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/hazza-balushi-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/086.mp3",
+    "bytes": 1949130,
+    "sha256": "8a542f4cf217ea66b709ca6c4b26729d7c23e22ef448e086e959394716d7da23",
+    "duration_ms": 80144,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "582d3ee86bad3426",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/hazza-balushi-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/087.mp3",
+    "bytes": 1988625,
+    "sha256": "b3824f918d07360ddb722e11a42c1e2892f18d37de85b68d2eb253e15f4a6797",
+    "duration_ms": 81789,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.094,
+   "flags": [],
+   "hash": "4d9cb2cde5b6fdd9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/hazza-balushi-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/088.mp3",
+    "bytes": 2575452,
+    "sha256": "0e764df88649ed57e2288e6a7a449dc625c6aded9be02785a630a908022195ee",
+    "duration_ms": 106240,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "a02a6b43594af9fd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/hazza-balushi-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/089.mp3",
+    "bytes": 4081344,
+    "sha256": "12e51ff1533aec9fd1b3669dab0992cecaca888c74f899052ae0b68c25c8ae42",
+    "duration_ms": 168986,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "f86f9e030aade47c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/hazza-balushi-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/090.mp3",
+    "bytes": 2188619,
+    "sha256": "0d5d5011c787ae76a86c572a21c8fc10d3a2755945ad3258abe8308ab23a9266",
+    "duration_ms": 90122,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "87165f9ff0de089d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/hazza-balushi-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/091.mp3",
+    "bytes": 1692085,
+    "sha256": "e876e742dc9e95f1afaf23152a121b5ed8d8b06b106aff67128ed07a9e60a50c",
+    "duration_ms": 69434,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "45f0e7089154e8aa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/hazza-balushi-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/092.mp3",
+    "bytes": 2133446,
+    "sha256": "356dce4017223685e420dc869776a1a0679619c7c50406f8da49e94c24b80367",
+    "duration_ms": 87824,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "c450a1e2464c9681",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/hazza-balushi-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/093.mp3",
+    "bytes": 1260749,
+    "sha256": "fa6029d3baa76ea4e3691fd13ffc4a85b4eaa2c4b0cb20a88dc8c20e245fa899",
+    "duration_ms": 51461,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "e059028cf508a863",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/hazza-balushi-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/094.mp3",
+    "bytes": 833804,
+    "sha256": "d5bdf5314282835798ba062af3798580148cb9fcfe9be82e6e946802d4edeace",
+    "duration_ms": 33672,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "5fb883aedbc8cfb9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/hazza-balushi-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/095.mp3",
+    "bytes": 1126580,
+    "sha256": "76f40187bf45655feb584c46f6df51e356ca26484e55d86ee0b100a57b52646d",
+    "duration_ms": 45871,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "8892ad171943ff05",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/hazza-balushi-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/096.mp3",
+    "bytes": 1979219,
+    "sha256": "d4acb6f954cb23bd2350856b5c535daa9cf0d1eb17eb9222d1a8c8e7df6fd3d9",
+    "duration_ms": 81398,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "26bae249cbb6e929",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/hazza-balushi-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/097.mp3",
+    "bytes": 851356,
+    "sha256": "be3204084b1b172efe8e96b34857efde5912e5819de04b930a296bae8688de79",
+    "duration_ms": 34403,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.124,
+   "flags": [
+    "poor overall fit 0.124 (reciter median 0.05)"
+   ],
+   "hash": "6444a026b7c6b7da",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/hazza-balushi-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/098.mp3",
+    "bytes": 2581717,
+    "sha256": "b41c07c9700bd9645047b7d6356f88fd9909d9b8b4e22ebcd397a130b190ed0d",
+    "duration_ms": 106501,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.045,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "4dd5c1b31c67c9a4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/hazza-balushi-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/099.mp3",
+    "bytes": 1132864,
+    "sha256": "4ffbe86c4fc8b619b7e53fede0b63f5210750f256e88824e03411f09a9fd7a16",
+    "duration_ms": 46132,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "b84dce5e7be4c04a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/hazza-balushi-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/100.mp3",
+    "bytes": 1272669,
+    "sha256": "4dcddfad134215912a097d94207eec3ed657f9ccf55fba0558b90cd819b86ada",
+    "duration_ms": 51958,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "4bf4caf8701fbc7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/hazza-balushi-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/101.mp3",
+    "bytes": 1120323,
+    "sha256": "f6144cf10039a89de09c79ea409ed54c7b85f1e17296b019af3cbc8f466d3849",
+    "duration_ms": 45610,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.016,
+   "flags": [],
+   "hash": "9b56fe1acec4d19e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/hazza-balushi-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/102.mp3",
+    "bytes": 1000580,
+    "sha256": "c4dd2a0ed591b3790b08f5d7c241e411a40eab9d4b3f45083b42a9c5dee3e622",
+    "duration_ms": 40620,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.01,
+   "flags": [],
+   "hash": "386f0b10e8a436ae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/hazza-balushi-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/103.mp3",
+    "bytes": 510927,
+    "sha256": "88b523b0a0e60b4f6418adfb5750001dc7bb709ff6ae698883d66d3f569560d0",
+    "duration_ms": 20219,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "38da73d4efc00ef3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/hazza-balushi-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/104.mp3",
+    "bytes": 1010607,
+    "sha256": "e54c8bcadce35763c4a7996449191007b24675502920033dbf4aa5f2dca33308",
+    "duration_ms": 41038,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "4c56f669f15d87d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/hazza-balushi-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/105.mp3",
+    "bytes": 789914,
+    "sha256": "225799e06b1ef0cd4b8b1c0e75562d597c7702215e1370f187f675b1183bb3c3",
+    "duration_ms": 31843,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "d984d8fa9650630e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/hazza-balushi-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/106.mp3",
+    "bytes": 665158,
+    "sha256": "586fa3b61f634d77665dcf79f67a7a1d9cc3c798552ba48d6e05e84b2ea9f5db",
+    "duration_ms": 26645,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "dd0e8077439eebc4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/hazza-balushi-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/107.mp3",
+    "bytes": 807479,
+    "sha256": "b4d3cae8368a24b0f14995967968aef2c7384b9f6afb7b7a03763e3a16cb6624",
+    "duration_ms": 32575,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "2b19193a8c80ab05",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/hazza-balushi-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/108.mp3",
+    "bytes": 429435,
+    "sha256": "d0de7b0963f57fd461c44eca713370abdb638f505ae4a5935855b843f7b03068",
+    "duration_ms": 16823,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "18d46fd1e8333d9d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/hazza-balushi-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/109.mp3",
+    "bytes": 887106,
+    "sha256": "d361ee91ff277a5fb0e7263828cdfe387547fa0f3717ba00e12fc4d06fc1c433",
+    "duration_ms": 35892,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "e1d2afff60312fdf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/hazza-balushi-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/110.mp3",
+    "bytes": 643213,
+    "sha256": "329b8ec75da0d339b83f9a5b3bdf19ead2a1c087f27480b1d3b28f7d47be0896",
+    "duration_ms": 25731,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.012,
+   "flags": [],
+   "hash": "c5a28131367ddb45",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/hazza-balushi-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/111.mp3",
+    "bytes": 736629,
+    "sha256": "a91cb0be7d65002f1375df763f249afdf638c396ecb42ece482e192a98eb4716",
+    "duration_ms": 29623,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "9b6db7e8fa99cdd2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/hazza-balushi-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/112.mp3",
+    "bytes": 420032,
+    "sha256": "ec9d90882e115bd0c760651d591f5a0b9f563a96746b95cfd54965ae574390a7",
+    "duration_ms": 16431,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.002,
+   "flags": [],
+   "hash": "1eb6663f686cceb3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/hazza-balushi-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/113.mp3",
+    "bytes": 657634,
+    "sha256": "aee3cf8bb1e67d303320bf2f3ab7c8810eda66161bc08c2dd7561210ed729bc1",
+    "duration_ms": 26331,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "5115b6d9966350cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/hazza-balushi-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/114.mp3",
+    "bytes": 835054,
+    "sha256": "ce484f8ce7e96c76b80a8594c29dab8d5c85f013ac2ed3b6c1043ee337135323",
+    "duration_ms": 33724,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "0c55b4648b38fad8",
+   "version": "1.0.0"
+  }
+ ]
+}

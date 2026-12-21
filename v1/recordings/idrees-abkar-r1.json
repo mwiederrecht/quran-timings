@@ -1,0 +1,2267 @@
+{
+ "id": "idrees-abkar-r1",
+ "reciter": {
+  "id": "idrees-abkar",
+  "name_en": "Idrees Abkar",
+  "name_ar": "إدريس أبكر"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/",
+  "mp3quran": {
+   "reciter_id": 12,
+   "moshaf_id": 12
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Idrees Abkr"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 30.27
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 30.27,
+    "unexplained_per_hour": 18.8,
+    "structural_surah_share": 0.053,
+    "poor_fit_surah_share": 0,
+    "pause_share": 0.946
+   }
+  },
+  "fit_median": 0.071,
+  "surahs_flagged": 60,
+  "boundaries_in_pause": 0.946,
+  "repeats_found": 2473
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/idrees-abkar-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/001.mp3",
+    "bytes": 659676,
+    "sha256": "9d3621717fee2bbf5f6de0894ab43344f2ccd5473b94fe948f064002c4797fd3",
+    "duration_ms": 40803,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "a3e30f281d91564e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/idrees-abkar-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/002.mp3",
+    "bytes": 112533557,
+    "sha256": "f30ac9db3923ba21afb1900a56488d69e663a2fcc8f8d092b1a63e3f8bc1d60e",
+    "duration_ms": 7032921,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.069,
+   "flags": [
+    "12 stretch(es) of speech not in the text"
+   ],
+   "hash": "23f1a6fd0915fdce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/idrees-abkar-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/003.mp3",
+    "bytes": 75236967,
+    "sha256": "760aa5769cd8b91d547313a7ab293b127fdd7c1ca72617c32a8afc34adb5b083",
+    "duration_ms": 4701884,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.094,
+   "flags": [
+    "23 stretch(es) of speech not in the text"
+   ],
+   "hash": "ddd461d4eda1e0e9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/idrees-abkar-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/004.mp3",
+    "bytes": 80912435,
+    "sha256": "620c64bb7c53c7f873b301c39f557f4eec4988c45dbf992521b2caa5ecd61093",
+    "duration_ms": 5056601,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.089,
+   "flags": [
+    "17 stretch(es) of speech not in the text"
+   ],
+   "hash": "c46a9606ea6c359d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/idrees-abkar-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/005.mp3",
+    "bytes": 55256345,
+    "sha256": "e160f8aa3f67265709f08f9eb707cd0357ff184d1548f109fa049b44699f9af0",
+    "duration_ms": 3452040,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.062,
+   "flags": [
+    "16 stretch(es) of speech not in the text"
+   ],
+   "hash": "760895509f03456f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/idrees-abkar-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/006.mp3",
+    "bytes": 64926750,
+    "sha256": "ea1feb82caa4185a9e30911cc77914628706c513597e9b77260c68cb8ac3171f",
+    "duration_ms": 4057496,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.075,
+   "flags": [
+    "31 stretch(es) of speech not in the text"
+   ],
+   "hash": "6467e6b2c5a3b49e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/idrees-abkar-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/007.mp3",
+    "bytes": 74324138,
+    "sha256": "b8878f0c9e9a06141ed446e2fa549e3714d748cdb30d4e4789e638039c0b3dd5",
+    "duration_ms": 4644807,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.066,
+   "flags": [
+    "33 stretch(es) of speech not in the text"
+   ],
+   "hash": "658866abb633dfef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/idrees-abkar-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/008.mp3",
+    "bytes": 29411251,
+    "sha256": "2893f06024b4e5d07d0f11f42aaf12f9260541a549ce5cbe195d5e942e65b633",
+    "duration_ms": 1836722,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.118,
+   "flags": [
+    "18 stretch(es) of speech not in the text"
+   ],
+   "hash": "95490f12719e2a22",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/idrees-abkar-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/009.mp3",
+    "bytes": 45091603,
+    "sha256": "fe0003042ebc4db3481a2cf5c35c01e405d7d5540ebc630d4bba5e19869188ae",
+    "duration_ms": 3755677,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.078,
+   "flags": [
+    "37 stretch(es) of speech not in the text"
+   ],
+   "hash": "710f3f67c38347aa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/idrees-abkar-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/010.mp3",
+    "bytes": 41582890,
+    "sha256": "0e935811852b834637564c8f6e0070a3571a89c2872651890e27e39259402da8",
+    "duration_ms": 2598504,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.076,
+   "flags": [
+    "13 stretch(es) of speech not in the text"
+   ],
+   "hash": "9989e4f5ed372a79",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/idrees-abkar-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/011.mp3",
+    "bytes": 36787226,
+    "sha256": "65c045316e602dc9bccc738c96b7299e848214fcc34a0f1d06cfd785fa183f53",
+    "duration_ms": 2298776,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.065,
+   "flags": [
+    "8 stretch(es) of speech not in the text"
+   ],
+   "hash": "5f40136eef0d7247",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/idrees-abkar-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/012.mp3",
+    "bytes": 31077904,
+    "sha256": "27a4e1cd5b7cada8eb51cb846d7d4274133a1a7cbe8c6ba4ed77d5473fdf0fa5",
+    "duration_ms": 1941943,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.069,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "11eabe26b05e812b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/idrees-abkar-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/013.mp3",
+    "bytes": 19706909,
+    "sha256": "166c0c65dec5d50942c1d02e9c87299dfb13f5a4d3916da8e66e188ed926d4cc",
+    "duration_ms": 1231256,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.072,
+   "flags": [
+    "7 stretch(es) of speech not in the text"
+   ],
+   "hash": "ff4fd4b8178c39a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/idrees-abkar-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/014.mp3",
+    "bytes": 19652156,
+    "sha256": "5e822399788255f4eca4566f69d1b7ac6ab510a6dd4f3344720f147b6b32f27f",
+    "duration_ms": 1227834,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.098,
+   "flags": [
+    "7 stretch(es) of speech not in the text"
+   ],
+   "hash": "33a1fa2a025b49fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/idrees-abkar-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/015.mp3",
+    "bytes": 17134370,
+    "sha256": "974ed8cc86915e1390272386d7fb3f7f85147f482453978a762353e096094da6",
+    "duration_ms": 1070472,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.089,
+   "flags": [
+    "10 stretch(es) of speech not in the text",
+    "1 gap(s) over 25 s between words",
+    "10 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
+   ],
+   "hash": "687370c8b684997a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/idrees-abkar-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/016.mp3",
+    "bytes": 40002171,
+    "sha256": "3b95a492483309786375d03d81500d3a817b661fc34c7781ae130a36b6bc1337",
+    "duration_ms": 2499709,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.076,
+   "flags": [
+    "9 stretch(es) of speech not in the text"
+   ],
+   "hash": "fe81bc7764272ebe",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/idrees-abkar-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/017.mp3",
+    "bytes": 34853332,
+    "sha256": "79d2e48307f086de8b1dc9f05eda344877f1407581848821a0c2a020aea36178",
+    "duration_ms": 2177907,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.084,
+   "flags": [
+    "10 stretch(es) of speech not in the text"
+   ],
+   "hash": "749c32c471fa29ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/idrees-abkar-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/018.mp3",
+    "bytes": 35398768,
+    "sha256": "e282b7f3c88a71d454bb7ffef7860f26aaeeddc3ba08d04a69fc86f453e960d0",
+    "duration_ms": 2211997,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.093,
+   "flags": [
+    "21 stretch(es) of speech not in the text",
+    "1 gap(s) over 25 s between words",
+    "21 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
+   ],
+   "hash": "96df337b2d73b5c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/idrees-abkar-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/019.mp3",
+    "bytes": 21525448,
+    "sha256": "5115ed5b5b79b0d050c4c3b2fc92fcaa305de30656c8fae30a6ca768acde8dc5",
+    "duration_ms": 1344914,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.059,
+   "flags": [],
+   "hash": "7e7eef8f86f9903b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/idrees-abkar-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/020.mp3",
+    "bytes": 29049131,
+    "sha256": "3df6807a6417c476889dc6926ad467aaff3208ac45baac508a7547e6685d6115",
+    "duration_ms": 1815144,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.067,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "3b4a7e0dd15ea57b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/idrees-abkar-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/021.mp3",
+    "bytes": 27942379,
+    "sha256": "4a920902639f70ebdd0d1093fd3a5c34bd39c8ba23f53f22cec972a2b4c3f71b",
+    "duration_ms": 1745972,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.066,
+   "flags": [
+    "14 stretch(es) of speech not in the text",
+    "1 gap(s) over 25 s between words",
+    "14 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
+   ],
+   "hash": "3683393bc8b26563",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/idrees-abkar-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/022.mp3",
+    "bytes": 27197991,
+    "sha256": "c3cc42d9f59bc79b26aff262b7e763c11fc66d4ce30bac303cde2d914a213006",
+    "duration_ms": 1699448,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.064,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "e6516e432d33a4d3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/idrees-abkar-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/023.mp3",
+    "bytes": 25773172,
+    "sha256": "5806a690da7dfcb7da4f1a4deca23e5a155ba643dd80a3216d055eb77b477551",
+    "duration_ms": 1610397,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.047,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "5b34e26f0fbf3065",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/idrees-abkar-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/024.mp3",
+    "bytes": 29213389,
+    "sha256": "4e140684f6e52382e8e40b9c9ec933327aebddfd8c6312197fd238f7930e43a6",
+    "duration_ms": 1825411,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.087,
+   "flags": [
+    "21 stretch(es) of speech not in the text"
+   ],
+   "hash": "ff5795e7e9922e0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/idrees-abkar-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/025.mp3",
+    "bytes": 24489200,
+    "sha256": "a5dd28d3080ebc104da60003e1755957ae6f93c9f41350afd22553c33fc90c27",
+    "duration_ms": 1530149,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.102,
+   "flags": [
+    "24 stretch(es) of speech not in the text",
+    "1 gap(s) over 25 s between words",
+    "24 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
+   ],
+   "hash": "933ac8a427c4fcf2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/idrees-abkar-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/026.mp3",
+    "bytes": 29255773,
+    "sha256": "2705ab005f49baec432a4e991cf86dcba915f4f78f70badbf82b1aefbc9c1f5e",
+    "duration_ms": 1827004,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.13,
+   "flags": [
+    "26 stretch(es) of speech not in the text"
+   ],
+   "hash": "c79d301181a894c3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/idrees-abkar-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/027.mp3",
+    "bytes": 45335172,
+    "sha256": "290e82f7f277033d1861f8ae95be271a5c6f4499e449fe1f94b16ab9b2005491",
+    "duration_ms": 1888679,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.067,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "5fa57416f316e223",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/idrees-abkar-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/028.mp3",
+    "bytes": 32392440,
+    "sha256": "a603b72a60b3f9caad1f36d370e7ecf73debee2726fd03690be6c18c3538ddc2",
+    "duration_ms": 2024098,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.076,
+   "flags": [
+    "13 stretch(es) of speech not in the text"
+   ],
+   "hash": "858ec4d86db4214a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/idrees-abkar-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/029.mp3",
+    "bytes": 22152810,
+    "sha256": "151ce483ba8628d6a53ff9bee262fee8170a81657ff2ee2eeeeaaf0a2e2ceb62",
+    "duration_ms": 1384124,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.062,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "9e3843fce17f78f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/idrees-abkar-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/030.mp3",
+    "bytes": 20144931,
+    "sha256": "44451a101c6042f9c311c7a7c698f197f8eadb99c3ea82339b8457d2af7cb661",
+    "duration_ms": 1258632,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "8dec494c1d8fd4ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/idrees-abkar-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/031.mp3",
+    "bytes": 11939972,
+    "sha256": "7db248016fad226a8756086d2e64e8bae28d77eeb28bd8a946c0869526df6c18",
+    "duration_ms": 745822,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.071,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e50545717480bed6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/idrees-abkar-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/032.mp3",
+    "bytes": 10859186,
+    "sha256": "68fd730f2ce465e4608a7143441a3774c0235bccf3f47a0e72f9b2ed5ee947f8",
+    "duration_ms": 452180,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "034525d557b6d6f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/idrees-abkar-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/033.mp3",
+    "bytes": 50969509,
+    "sha256": "93637a1c9c8eb63e6d8cd6960ed1c9085e31e82264fa81bba2b0ceee2dad6f64",
+    "duration_ms": 2121201,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.13,
+   "flags": [
+    "22 stretch(es) of speech not in the text"
+   ],
+   "hash": "0bf180dbf48d6739",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/idrees-abkar-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/034.mp3",
+    "bytes": 21328987,
+    "sha256": "784baa91365778e4ce162d4f218559a19fc909e50dac33ad6dd0d85f73cc0cd6",
+    "duration_ms": 1331592,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.074,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "3d4e4c3aa2da32a8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/idrees-abkar-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/035.mp3",
+    "bytes": 20848402,
+    "sha256": "0ecf48e088667662f0cd199e889e38063e4e875234e23952fb0fffcb76715753",
+    "duration_ms": 1302596,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.091,
+   "flags": [
+    "7 stretch(es) of speech not in the text"
+   ],
+   "hash": "601465cb89cd2db2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/idrees-abkar-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/036.mp3",
+    "bytes": 17004971,
+    "sha256": "c8bbcbeb5a9567bab1787f9a50896d2672cb25137d673a9aea839628a3fe3257",
+    "duration_ms": 1060130,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.101,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "3accb7ddc05f0f32",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/idrees-abkar-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/037.mp3",
+    "bytes": 23114519,
+    "sha256": "ab9bc9e12165feff509fb6e3b1da182199589615d9226211bbeea03102970dbd",
+    "duration_ms": 1443187,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.078,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "68c015189a20bbe9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/idrees-abkar-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/038.mp3",
+    "bytes": 18169999,
+    "sha256": "2c38dd92a9bc1fc159d39c008323179c92157908a1d1acd94f2de40b3f389524",
+    "duration_ms": 1134158,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.081,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "4171ac277e0df8df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/idrees-abkar-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/039.mp3",
+    "bytes": 27501013,
+    "sha256": "f829a0de965da0958e907a851bdd0eecae3134b2ba895c828b02982fd9b7b91a",
+    "duration_ms": 1718387,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.103,
+   "flags": [
+    "10 stretch(es) of speech not in the text"
+   ],
+   "hash": "aac49bd390f75f63",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/idrees-abkar-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/040.mp3",
+    "bytes": 27545314,
+    "sha256": "f0bfcc7b31d1ccd465214939bcc79b584912e5f8e28d74511ad6746f90562a40",
+    "duration_ms": 1721156,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.112,
+   "flags": [
+    "15 stretch(es) of speech not in the text"
+   ],
+   "hash": "1ce810a7e6a37f77",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/idrees-abkar-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/041.mp3",
+    "bytes": 20574340,
+    "sha256": "7277ae3335ab9d4a8d9d08d031758e7c72027ff7d0454222aeb514027340cc50",
+    "duration_ms": 1284415,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.111,
+   "flags": [
+    "19 stretch(es) of speech not in the text"
+   ],
+   "hash": "9472618f96e72bea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/idrees-abkar-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/042.mp3",
+    "bytes": 22457665,
+    "sha256": "928f8542cdf444169a19404130135538200db8d5bca6d237b6af4618b4a211e2",
+    "duration_ms": 1402122,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.11,
+   "flags": [
+    "14 stretch(es) of speech not in the text",
+    "1 gap(s) over 25 s between words",
+    "14 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
+   ],
+   "hash": "69b286bd68477a82",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/idrees-abkar-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/043.mp3",
+    "bytes": 22660376,
+    "sha256": "15530d501816f84292bf45bc10d29ef44b78719016f0a66b3decd0d180f5a388",
+    "duration_ms": 1414792,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.073,
+   "flags": [
+    "11 stretch(es) of speech not in the text",
+    "3 gap(s) over 25 s between words",
+    "11 stretch(es) of speech not in the text; 3 gap(s) over 25 s between words"
+   ],
+   "hash": "6e8d1334a5625872",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/idrees-abkar-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/044.mp3",
+    "bytes": 10623986,
+    "sha256": "c77e4ee50d2282280caa3c316814e6cbbd5b50ce2fd6c24cf33e79285f7b0e21",
+    "duration_ms": 662518,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.124,
+   "flags": [
+    "15 stretch(es) of speech not in the text"
+   ],
+   "hash": "3439b3fc5ee17c11",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/idrees-abkar-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/045.mp3",
+    "bytes": 13058395,
+    "sha256": "1a61216dc8d87821d9faea2199d0416883f3b4e474049d92a0c3010e46c4d9ff",
+    "duration_ms": 814681,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.066,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "c8cd189269ccf096",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/idrees-abkar-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/046.mp3",
+    "bytes": 17145205,
+    "sha256": "930d42d95b2ef7307f6f7fe882a154a0d01f682d0e571521525c4179583f867b",
+    "duration_ms": 1070106,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.077,
+   "flags": [
+    "8 stretch(es) of speech not in the text"
+   ],
+   "hash": "a25b9868483e401f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/idrees-abkar-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/047.mp3",
+    "bytes": 12526374,
+    "sha256": "74f1c2fda6b2f6f515a6995ce116e5bec940be2fb0564ea6c51e2f1ba008ae0d",
+    "duration_ms": 782472,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.084,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "2e82eac57ea60c4d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/idrees-abkar-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/048.mp3",
+    "bytes": 12816903,
+    "sha256": "2191e23dcdfae7753fdda084630414a99f2d6f711ffe03ef3b057b70c2faf351",
+    "duration_ms": 800627,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.076,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "dd6617472d979875",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/idrees-abkar-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/049.mp3",
+    "bytes": 7816768,
+    "sha256": "fc7ac1450f3d1101e945b5bc857ba86d9644f219df8961a3f52a6e8868459572",
+    "duration_ms": 487079,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "9fdd577c1f9d6618",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/idrees-abkar-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/050.mp3",
+    "bytes": 9281102,
+    "sha256": "1b570db950f0b9912f502fa0e2a2f4a00ddee18f81abeebc90b94bfff923ef02",
+    "duration_ms": 579631,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.057,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "0fb1a02630369872",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/idrees-abkar-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/051.mp3",
+    "bytes": 8291382,
+    "sha256": "f6c90ec0a593ae003f4354757b956add0e520e84418d293b1adb2b5f4825ad80",
+    "duration_ms": 517773,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.034,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7e484877ce15a413",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/idrees-abkar-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/052.mp3",
+    "bytes": 6851926,
+    "sha256": "751460c307ef0de886c633ac36f917dbd6d630bc48ea7a774e704d7ec2aff634",
+    "duration_ms": 427807,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.043,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "2904b16d4d5c40a6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/idrees-abkar-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/053.mp3",
+    "bytes": 7857537,
+    "sha256": "9ddce5cb037fe3c769ad5e73f730af9aabd90c9c7f4cf15b6997e4e7707b744b",
+    "duration_ms": 490658,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.114,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6130223f88046fbb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/idrees-abkar-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/054.mp3",
+    "bytes": 7533620,
+    "sha256": "a01e5645ea208fcd7823b7d38e233de0101c3b31709d240c86e2c0f861f77541",
+    "duration_ms": 470413,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.054,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "21de007233445b6f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/idrees-abkar-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/055.mp3",
+    "bytes": 9724563,
+    "sha256": "f5726b65e026416462b567c1f7aff644290db95c629f6cd2c965857f80c0e9b2",
+    "duration_ms": 607347,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "3eca9d0bf3108d3a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/idrees-abkar-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/056.mp3",
+    "bytes": 10327679,
+    "sha256": "562f527c94b5673ad5044f88e9d1c3c60604635ec2c940c68d3a432811a17b79",
+    "duration_ms": 645042,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "bcc09610c6532367",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/idrees-abkar-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/057.mp3",
+    "bytes": 12707536,
+    "sha256": "5fafab8c5c09e78ba854d2173e1c84b3061c180f63cc4e6d174a19d6f25fb116",
+    "duration_ms": 793783,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.057,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "9fdd6256d9aa6cda",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/idrees-abkar-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/058.mp3",
+    "bytes": 17769312,
+    "sha256": "b713ec54d0a87c1c3e5809f48134e4be3eb02ee3fb49ef34d10328eb56a7e129",
+    "duration_ms": 740101,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.067,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "f3151ec59d10d9f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/idrees-abkar-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/059.mp3",
+    "bytes": 18378059,
+    "sha256": "380dea1ceea27da4ace0fe525294934fd2950ee9575dca0a9e033f00718f3e45",
+    "duration_ms": 765466,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.062,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "f1d16f513cda934d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/idrees-abkar-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/060.mp3",
+    "bytes": 9552235,
+    "sha256": "2129e2b5870617bb4a3d5518977f13a5b2a7bc3b391c707813f6478c8b35b851",
+    "duration_ms": 596584,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "c0360b4490b36f93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/idrees-abkar-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/061.mp3",
+    "bytes": 7661792,
+    "sha256": "a928eab914d933e6d7e37c38d42e78862a03d7a3351fd5649f69431c00a9dcd2",
+    "duration_ms": 318955,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "22860b39cd5b2946",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/idrees-abkar-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/062.mp3",
+    "bytes": 5997903,
+    "sha256": "393ac4af807a7684764c900033780b497708af376af7d4e132f95b3cd4eb4998",
+    "duration_ms": 249626,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "7514745937bd4603",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/idrees-abkar-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/063.mp3",
+    "bytes": 4467345,
+    "sha256": "ff2663984a47ef929e6e4b886693e680f47b80d14d333891d9daef3e2d92f3e9",
+    "duration_ms": 278779,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "b734797f33ad9aed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/idrees-abkar-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/064.mp3",
+    "bytes": 8124483,
+    "sha256": "b30fccbad90dc8d0deeb85b3e3f25f75b5c20c5cd363e62baa547a00572bf1e8",
+    "duration_ms": 338234,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "dcf0511d0082152c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/idrees-abkar-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/065.mp3",
+    "bytes": 7169441,
+    "sha256": "e550861fe5cb67dc98336751c6c34cd3dfd81531b9db43696b1998385d91e5d2",
+    "duration_ms": 447660,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.069,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "bf8bfafaddb5b6a5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/idrees-abkar-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/066.mp3",
+    "bytes": 10713111,
+    "sha256": "ecdfac74003112de6330d873c04f16df3fe06e416eb157903a5bb09c4d845bfc",
+    "duration_ms": 446093,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.055,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "f5651c4c91f18623",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/idrees-abkar-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/067.mp3",
+    "bytes": 6170883,
+    "sha256": "bff0dc8962e9bdac7395e3b854ab0fb12606116da71b4571d97d7ed73daf9e69",
+    "duration_ms": 385254,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.083,
+   "flags": [],
+   "hash": "1daa89b687913214",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/idrees-abkar-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/068.mp3",
+    "bytes": 6133456,
+    "sha256": "9e86b4f7bc7ce21251418f6374265989b55c3b64448d8a85fcbd016c7d5d78f8",
+    "duration_ms": 382903,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "ff9ed64d052ef1b5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/idrees-abkar-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/069.mp3",
+    "bytes": 6161043,
+    "sha256": "a900095a21e39cb50704fc3d3353684fb11dce5d13266c3f38c8d87f500c8e35",
+    "duration_ms": 384627,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.06,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0166e591e6540413",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/idrees-abkar-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/070.mp3",
+    "bytes": 5954154,
+    "sha256": "8770dd9970c7f27dadb834cb951621071be31f82f1a22a60745facb6051d2f5b",
+    "duration_ms": 371696,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "e7bf82dafe181eae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/idrees-abkar-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/071.mp3",
+    "bytes": 4534758,
+    "sha256": "f6636e5e2cc6085cad028ec0ffb372af5f45dad6398e8ee5207859f33105d02f",
+    "duration_ms": 282984,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.059,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e904ffe6e6123ca7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/idrees-abkar-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/072.mp3",
+    "bytes": 5515712,
+    "sha256": "b06176b59efcce49684751d256290fb6bc713266c72703dcabe9eed5e43b109d",
+    "duration_ms": 344294,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "e2750b68253c8103",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/idrees-abkar-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/073.mp3",
+    "bytes": 5007478,
+    "sha256": "241c0ca5d7b420b26cd0ce5e6bed683e111befad3768a2cde4d41a111e9820f6",
+    "duration_ms": 312529,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.079,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "5011b60550ab94e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/idrees-abkar-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/074.mp3",
+    "bytes": 5699621,
+    "sha256": "2382412dfa8a05bd14a2afa0f8750fd3118737453d5b690fc3fe70ae97f7259c",
+    "duration_ms": 355788,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "7ce918002f496edf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/idrees-abkar-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/075.mp3",
+    "bytes": 6461974,
+    "sha256": "81e8dd9ef32fba7375ede1822735015cd854b4bee1766943f624b15f1cdec2bf",
+    "duration_ms": 403435,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.096,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "e89527f05a635e4b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/idrees-abkar-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/076.mp3",
+    "bytes": 7218060,
+    "sha256": "b5961cb65418e809e67a2c3c464923bcb920d18614eea3725456a46033bca60c",
+    "duration_ms": 450691,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.085,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "989d1a98d96ce362",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/idrees-abkar-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/077.mp3",
+    "bytes": 4239268,
+    "sha256": "560e63d1e06a7278fe904c15ab88c0978fe027329823d8680b181bea3fe6f4b7",
+    "duration_ms": 264516,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "c37141becf76e5be",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/idrees-abkar-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/078.mp3",
+    "bytes": 3527710,
+    "sha256": "30dd9051809b2d8ed7582744da71d32e0f8fe00405389e083d3a59c40748332f",
+    "duration_ms": 220056,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "7eab1befb047e226",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/idrees-abkar-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/079.mp3",
+    "bytes": 3282141,
+    "sha256": "02481ee7774a9c09485b604d4c751fe52c75e2c59026bd735746dfc0899c65c1",
+    "duration_ms": 204696,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "e2109f75828f5655",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/idrees-abkar-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/080.mp3",
+    "bytes": 2650600,
+    "sha256": "5e249b6d6d0b564d0fe12036c35279a62515cba41d157dab6c8dfdf4da1c3e49",
+    "duration_ms": 165224,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "6f329a4052f7419b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/idrees-abkar-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/081.mp3",
+    "bytes": 1855645,
+    "sha256": "3ec124a2e305cf123bf9d101d6c71195fbbd6117232e5eb7592dab1b08b938d1",
+    "duration_ms": 115540,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "06268fbcf4e3906a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/idrees-abkar-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/082.mp3",
+    "bytes": 1394637,
+    "sha256": "3749990cf9c0690f84ce145badbbc8f2954a818a1aa6af210b1186544b5057d4",
+    "duration_ms": 86727,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "00dc89dc1997a5c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/idrees-abkar-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/083.mp3",
+    "bytes": 3125827,
+    "sha256": "ef4c92a46caa4cb03ea407980e98d9330dc18cd2c56d98eec1bd2a6d34d679dd",
+    "duration_ms": 194926,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "28d67b725cd35ec3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/idrees-abkar-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/084.mp3",
+    "bytes": 1920849,
+    "sha256": "a4b13cb9aa9d1550f403b8ec799c4d75573cac7fc013b26c1b125aec8bb39ad8",
+    "duration_ms": 119615,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "869e1b079ae368d1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/idrees-abkar-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/085.mp3",
+    "bytes": 1950939,
+    "sha256": "b1dd53db2a5717b60e70cbec6efb0d7576a4eaf9ab2b56d6ae97faf620e80157",
+    "duration_ms": 121496,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "0821d8687738096f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/idrees-abkar-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/086.mp3",
+    "bytes": 1168519,
+    "sha256": "50c621808561d790dd31694159a64038258361418fb02da0790336707a2636d5",
+    "duration_ms": 72594,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "2e59f59792bba4a4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/idrees-abkar-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/087.mp3",
+    "bytes": 1341971,
+    "sha256": "a4282bb6734d25911d9a45a23bfa758be4a3b5f19bb84a6a9b941889c34ddcf8",
+    "duration_ms": 83435,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "df9b57860ac94f6f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/idrees-abkar-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/088.mp3",
+    "bytes": 1662969,
+    "sha256": "c5b6da46f5fffac834fa66fee4e037e735d1d744adbb7f1400c9e296252c4cfd",
+    "duration_ms": 103497,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "696de382cf79a858",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/idrees-abkar-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/089.mp3",
+    "bytes": 2501808,
+    "sha256": "656dab267d19698a7d704c953afd9b8b3180b7dbf7a93f55b6d63d4d6f702b6b",
+    "duration_ms": 155925,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "1fafc6f96359115c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/idrees-abkar-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/090.mp3",
+    "bytes": 1411771,
+    "sha256": "fd236261c0ad2d526e894c4cbb231139ef13b386cb633ca97d5296af47cd43c4",
+    "duration_ms": 87798,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "e5ece24fb86ea66f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/idrees-abkar-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/091.mp3",
+    "bytes": 1048984,
+    "sha256": "a5c4292e213e553be4ab07c0b4db1cebc5c2bc10f16d6ecf90749c343c3cab74",
+    "duration_ms": 65123,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "5408fe8f5a06d85d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/idrees-abkar-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/092.mp3",
+    "bytes": 1461925,
+    "sha256": "20c4d5a9615a6c68eccf2a70f3b350a9c022fd2c74e52cccdf3a3cbd1a9152fb",
+    "duration_ms": 90932,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.107,
+   "flags": [],
+   "hash": "6bd189e6f24e8732",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/idrees-abkar-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/093.mp3",
+    "bytes": 844600,
+    "sha256": "243abe9ef367b3d70b57c8ef588b959f25c02a9a9c8c753b75b6f93736ec66df",
+    "duration_ms": 52349,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "c7c39423925016bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/idrees-abkar-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/094.mp3",
+    "bytes": 514414,
+    "sha256": "d7e8cfada167115cdbe34371f8b505ea932872109c7e9bae1a0d8e375b5514b3",
+    "duration_ms": 31713,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "157b2682a883c42c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/idrees-abkar-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/095.mp3",
+    "bytes": 701239,
+    "sha256": "8a7bfdb3b02c8e98a4d54ae5e73ab6a6bf7353959714dfd8165d3f3dd0f88637",
+    "duration_ms": 43389,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "40cbc5af61e48e71",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/idrees-abkar-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/096.mp3",
+    "bytes": 1329433,
+    "sha256": "0922293960d3ed19f6cd533625326ef4ce7ce1a911e8ff0e7ad67f0d0900c6b6",
+    "duration_ms": 82651,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "0ea49b26bf1ec3bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/idrees-abkar-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/097.mp3",
+    "bytes": 531966,
+    "sha256": "d8f86de158942877f7201efdc17086920c60cae5cc3518219d7f93acc1bafcf6",
+    "duration_ms": 32810,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.1,
+   "flags": [],
+   "hash": "59eea51d74a65a27",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/idrees-abkar-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/098.mp3",
+    "bytes": 1739036,
+    "sha256": "a912e04cd96791f047704aae0266e27254e9c052d94c3f787ad6bbea91ad2e67",
+    "duration_ms": 108251,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "c9f9cf3763727bc0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/idrees-abkar-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/099.mp3",
+    "bytes": 800300,
+    "sha256": "cc8f8cbc842d0501bc4ba496f180da56a4654e75215a5b6a88a2f96f52cb89d9",
+    "duration_ms": 49580,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.075,
+   "flags": [],
+   "hash": "05c18672094abfb3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/idrees-abkar-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/100.mp3",
+    "bytes": 841070,
+    "sha256": "9b3718da8cbbdff2a3457cc09418d5a4552acd637c1df82fd6acd2b375e858c0",
+    "duration_ms": 52140,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "9d4a02b46f7d81c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/idrees-abkar-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/101.mp3",
+    "bytes": 725066,
+    "sha256": "c94cd0b1028866f252ab6fc869fe0a3dacb4f3f56ce356e1a423bd122a9af5ca",
+    "duration_ms": 44878,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "0f963e2fd8bdc27c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/idrees-abkar-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/102.mp3",
+    "bytes": 617652,
+    "sha256": "7028488ce49c3eab3cef92d78b4218b9a6150661347cc42bca47db46000d263d",
+    "duration_ms": 38165,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "cf7da426930bf3ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/idrees-abkar-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/103.mp3",
+    "bytes": 315881,
+    "sha256": "43c2d40a2dd6c6662535338cf245422fae13a46002d96d5ed19ada0dd2d21564",
+    "duration_ms": 19304,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "6815026514fdd289",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/idrees-abkar-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/104.mp3",
+    "bytes": 692048,
+    "sha256": "bd84f8d37c08faed2fa2f17f84e708de3ef42a5e332658a3399e1a6b5f19ee65",
+    "duration_ms": 42815,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.091,
+   "flags": [],
+   "hash": "ed0985719c94e3f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/idrees-abkar-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/105.mp3",
+    "bytes": 478049,
+    "sha256": "8624050fa79dd8cd6900b172913e0dc48d4032d89c2162f475a960714dbcd27f",
+    "duration_ms": 29440,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "22ac725d35fc0e60",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/idrees-abkar-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/106.mp3",
+    "bytes": 428730,
+    "sha256": "508b524bf8285eecbfd1dbb745231e0b7583b946bcab8ca1bb977a98faa423bb",
+    "duration_ms": 26358,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "fa566cb0f794d9d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/idrees-abkar-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/107.mp3",
+    "bytes": 537401,
+    "sha256": "892cddc42a9bf7d5354d8e2774e8b76be033ff2bfe2f996887d5e5b81b58ee88",
+    "duration_ms": 33149,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "1bf68891ff4a11a7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/idrees-abkar-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/108.mp3",
+    "bytes": 277432,
+    "sha256": "69cac7a00689e494d265fa139ae962e656abd8be3d517d0830beda2714356e60",
+    "duration_ms": 16901,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "97377b1fc6bf0e17",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/idrees-abkar-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/109.mp3",
+    "bytes": 587976,
+    "sha256": "af585f27bd8a148aac203f67c1f752299dab7dcd0014dbd0ac928e73a343c3ec",
+    "duration_ms": 36310,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.006,
+   "flags": [],
+   "hash": "2cba98a5ee29847d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/idrees-abkar-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/110.mp3",
+    "bytes": 500619,
+    "sha256": "4433a5db3a61eaeddc2f90b6c939ef497ab301e28187c2cbcdd2937ca8961a41",
+    "duration_ms": 30851,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "cdbfa59f22a3db31",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/idrees-abkar-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/111.mp3",
+    "bytes": 495605,
+    "sha256": "cb5dee65731b148a54c2fa871206edbea11adb8571d7af5ecd76a6d86d6a884d",
+    "duration_ms": 30537,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "085de053c4c31899",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/idrees-abkar-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/112.mp3",
+    "bytes": 247338,
+    "sha256": "c7d85f976cbe8fc9349e4e1c5596a19852aa9c2dc2718a62e43e23578a498bcb",
+    "duration_ms": 15020,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.095,
+   "flags": [],
+   "hash": "ad0d5ae3251da768",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/idrees-abkar-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/113.mp3",
+    "bytes": 400310,
+    "sha256": "0b136cff63a9a91aaa0459e952d2c9336a65bd41932f2ea8ef60924b9d0d8a8f",
+    "duration_ms": 24581,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "1a4eeebf44a71c7f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/idrees-abkar-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/114.mp3",
+    "bytes": 589226,
+    "sha256": "5ebf61ccccfe4c244b0fa8ea3a65665e7dbd7217dac25132453faff0a863f187",
+    "duration_ms": 36389,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.034,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ac4f96f1c46a317e",
+   "version": "1.0.0"
+  }
+ ]
+}

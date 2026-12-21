@@ -1,0 +1,1511 @@
+{
+ "id": "fahad-kandari-r1",
+ "reciter": {
+  "id": "fahad-kandari",
+  "name_en": "Fahad Al-Kandari",
+  "name_ar": "فهد الكندري"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/",
+  "mp3quran": {
+   "reciter_id": 83,
+   "moshaf_id": 83
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Fahad Al-Kandari"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   6,
+   12,
+   14,
+   17,
+   18,
+   19,
+   22,
+   23,
+   30,
+   31,
+   36,
+   42,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 77,
+  "complete": false
+ },
+ "stats": {
+  "words_timed": 31149,
+  "audio_hours": 12.21
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 12.21,
+    "unexplained_per_hour": 7.2,
+    "structural_surah_share": 0.013,
+    "poor_fit_surah_share": 0,
+    "pause_share": 0.98
+   }
+  },
+  "fit_median": 0.052,
+  "surahs_flagged": 21,
+  "boundaries_in_pause": 0.98,
+  "repeats_found": 496
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 77 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/fahad-kandari-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/001.mp3",
+    "bytes": 998190,
+    "sha256": "8d0f2bbc87fab9e0bf2fd8324c61249ec24d90c8542f23454d5b85021e96f7ea",
+    "duration_ms": 60697,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "b60f7c2cf9056b62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/fahad-kandari-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/002.mp3",
+    "bytes": 107138465,
+    "sha256": "9e0113d6ec79187ae6f3afe2792a8b0fb6070e1659d5fb9500cd8a3e580a8122",
+    "duration_ms": 6687922,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.07,
+   "flags": [
+    "21 stretch(es) of speech not in the text"
+   ],
+   "hash": "1e12c0d7fe6d953c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/fahad-kandari-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/006.mp3",
+    "bytes": 76215796,
+    "sha256": "ca234bf8bf4c717e2e7d244c7a2ff7724a76b85a6b6c8c99351c326be2df8d89",
+    "duration_ms": 4757119,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.09,
+   "flags": [
+    "21 stretch(es) of speech not in the text"
+   ],
+   "hash": "df917c4537d11bb5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/fahad-kandari-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/012.mp3",
+    "bytes": 36553812,
+    "sha256": "391d0b6d8d2e57c53260cd1ce011b9185252014f0fba7bba76b0a86b89d9328f",
+    "duration_ms": 2281535,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.072,
+   "flags": [
+    "8 stretch(es) of speech not in the text"
+   ],
+   "hash": "02fa20dacb1a898c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/fahad-kandari-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/014.mp3",
+    "bytes": 9147102,
+    "sha256": "9d64d872586f4ac61ada4d3d1b469f545794c1a497c26aabf029cc252a26944d",
+    "duration_ms": 1138808,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.059,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b458a09f41a07f9e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/fahad-kandari-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/017.mp3",
+    "bytes": 30038223,
+    "sha256": "ce4fdd1fd11ba21bbca8b39e0cf39f105b18e2eb341b81355517d93a0f73e9a0",
+    "duration_ms": 1875708,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.082,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "e824bf3f654894ef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/fahad-kandari-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/018.mp3",
+    "bytes": 37429003,
+    "sha256": "efeebfb6ced3da69b4ae8d762d51994c1483f8ac16fb85dd98f5b0954d1aadf2",
+    "duration_ms": 2337622,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.042,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b41c24f6e98a411c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/fahad-kandari-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/019.mp3",
+    "bytes": 22172645,
+    "sha256": "a9abb1e3eebf397f97d28814003e69d2fcee59edd3bee88f5a2a9d2feb2a82df",
+    "duration_ms": 1384118,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.067,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "c29346eeee042954",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/fahad-kandari-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/022.mp3",
+    "bytes": 28794334,
+    "sha256": "57c45d0fe7631d4b4ae6b3ac5a6e039a301b29a77233ef6d439170fff4031be8",
+    "duration_ms": 1797968,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.058,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "7c0b23031ace8875",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/fahad-kandari-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/023.mp3",
+    "bytes": 27109823,
+    "sha256": "3317523071b90acdf652d9cc48aecf1aa43d4829311b1391f1f71aa8bdfdfc03",
+    "duration_ms": 1692665,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.05,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "4abb49d0eb926be5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/fahad-kandari-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/030.mp3",
+    "bytes": 18286446,
+    "sha256": "5451689055615387c1ed390611cf3474f8389bdb7dc3c00c1213a278ed842f21",
+    "duration_ms": 1141214,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "2dd8553c7ec1377b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/fahad-kandari-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/031.mp3",
+    "bytes": 13261761,
+    "sha256": "ca9959fe2607239357fb0509f1b9b7e4f76566aa0e144448c4e8df68620cf38e",
+    "duration_ms": 827188,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.058,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "abbc85283e622505",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/fahad-kandari-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/036.mp3",
+    "bytes": 26722768,
+    "sha256": "18aeef7babab05a24fedb91ef082d7b27bf9dd9d96fa385310348cfc29b5a75c",
+    "duration_ms": 1112921,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.049,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b06b307415d25a0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/fahad-kandari-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/042.mp3",
+    "bytes": 20252566,
+    "sha256": "a32af9291f7a24efb0ea5319306814a136438367822cb613b66b1c1aa9de2ca4",
+    "duration_ms": 1264094,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.039,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ebdbb4127652bbea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/fahad-kandari-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/051.mp3",
+    "bytes": 9770582,
+    "sha256": "15cbe6c3a888a0905eed3eab6a5c783b2ca0ef920d83dd9ec2a00fdf175bfaae",
+    "duration_ms": 609408,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "9be3013af69dea25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/fahad-kandari-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/052.mp3",
+    "bytes": 12424778,
+    "sha256": "2297b0641a6fe83fe9c28a67aad7191aed0fff99a091e3719017bc2ce085b0be",
+    "duration_ms": 517172,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "86380c4468bc45a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/fahad-kandari-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/053.mp3",
+    "bytes": 12743290,
+    "sha256": "2a82bc05d672f4d4457f5fb934c274d30dd6d4d7253f4be9b81218ca731a61b2",
+    "duration_ms": 530442,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.085,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7c96a4683444e077",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/fahad-kandari-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/054.mp3",
+    "bytes": 7806984,
+    "sha256": "f54a5ae8c1c71e6494f845547b147968aa4cfce38fdbaac9efc978d6af0d44bd",
+    "duration_ms": 486249,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.042,
+   "flags": [
+    "speech after the text (16 letters)"
+   ],
+   "hash": "7e4dd64735c2f127",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/fahad-kandari-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/055.mp3",
+    "bytes": 12819592,
+    "sha256": "2910e4041b96ff12ea0c264a2219a42d82254ee3d786cfaccbc5318ce98fb6da",
+    "duration_ms": 799556,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.037,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "hash": "55ab5f823f3deac1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/fahad-kandari-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/056.mp3",
+    "bytes": 11660159,
+    "sha256": "9448ccbb411e16a8ba0f8e01487e93330bf3237f860df6ee734725ae6b584c45",
+    "duration_ms": 727086,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "f09303d27e97cf18",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/fahad-kandari-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/057.mp3",
+    "bytes": 11859518,
+    "sha256": "4b411a2e35cce2841b8eff494f3b30a9155b021870b6c4f85bf14d480e11d803",
+    "duration_ms": 739532,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.044,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "d57ed62958b50e42",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/fahad-kandari-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/058.mp3",
+    "bytes": 10513303,
+    "sha256": "1e8ae4724643d6ca5d797aa95f2a518e2905743297e12393e6da0b56a94398dc",
+    "duration_ms": 655406,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.075,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "0546d476d3222284",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/fahad-kandari-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/059.mp3",
+    "bytes": 9760953,
+    "sha256": "ca79ce581a1a8df03e823c3e8d1558ba21e01166a50029e1c02e5e743612ef7f",
+    "duration_ms": 608386,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "756ab4358e50494c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/fahad-kandari-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/060.mp3",
+    "bytes": 7473918,
+    "sha256": "4695e8193106c73e38dbc2eb92371011c1066723db81d4325b21309a8b00f0cc",
+    "duration_ms": 465444,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.068,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "abc6e1fb62dc5b77",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/fahad-kandari-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/061.mp3",
+    "bytes": 4591200,
+    "sha256": "fddae6eaf46acacbd8a84670a63e664e7355b35cc26ea86c3248a0c917d9fdfe",
+    "duration_ms": 285280,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.07,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "bcd94beef8c5612d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/fahad-kandari-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/062.mp3",
+    "bytes": 4102613,
+    "sha256": "788c46ead532368a02ab27674d918c7e96fa6a3f9c0fed0cfc27a9b9fe83fb04",
+    "duration_ms": 254746,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "021e12ad5fc8478e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/fahad-kandari-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/063.mp3",
+    "bytes": 5063530,
+    "sha256": "33704b475d68c9b4a5759cabd575a6ff16da5a38e0ce8cfb4cad1cf3be830fd6",
+    "duration_ms": 314793,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.065,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "3f1c366982b4cc3b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/fahad-kandari-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/064.mp3",
+    "bytes": 6070393,
+    "sha256": "6ca86fff7dd2710570addbe16ae600a8e36c8cec6dbea4b9b516ac5d1905fea9",
+    "duration_ms": 377719,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "414518fc5bd00999",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/fahad-kandari-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/066.mp3",
+    "bytes": 7027510,
+    "sha256": "10869d8a364c47ef0fe0b4e7ba8900ecd0baf63bd42abf295b5340291e9d80b2",
+    "duration_ms": 437534,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6e30da434ab257ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/fahad-kandari-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/067.mp3",
+    "bytes": 3640754,
+    "sha256": "74f571da556966640fdfaec6011b6b0fea0a625dfda7c51bf884e672a23533ad",
+    "duration_ms": 453538,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.06,
+   "flags": [],
+   "hash": "a7b47e3c096e4925",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/fahad-kandari-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/068.mp3",
+    "bytes": 3974964,
+    "sha256": "095cd85ec1ce6bdaecd76d9394abfaf949b63e489d3206d07ecbb4364efd908f",
+    "duration_ms": 495308,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "78e62bf06a35d585",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/fahad-kandari-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/069.mp3",
+    "bytes": 3433245,
+    "sha256": "513f1b7a91d65a793bbd95980e4f6d7ab287e7e6d76e241b3e4eb3948ae3e227",
+    "duration_ms": 427598,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "95c392c50c738cae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/fahad-kandari-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/070.mp3",
+    "bytes": 2812369,
+    "sha256": "f6588e2b06eabe3da79518725efd93a22bb64d89f962737024197c3f12ed5622",
+    "duration_ms": 349989,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "57579d443754c0c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/fahad-kandari-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/071.mp3",
+    "bytes": 2701591,
+    "sha256": "b16eb90107b8c434d657a8cd48f0538972a0cc14ce4ee38b3e510fc94ccd700c",
+    "duration_ms": 336144,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "fd75cedbe4cf5653",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/fahad-kandari-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/072.mp3",
+    "bytes": 3015276,
+    "sha256": "55d5d042290865012bdb639e6f50644eafca955ed374e17399ea739e06e13996",
+    "duration_ms": 375354,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.044,
+   "flags": [],
+   "hash": "bc79d4e2c0938ffc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/fahad-kandari-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/073.mp3",
+    "bytes": 2212181,
+    "sha256": "cea8f9fed14f2cf2a986f749da9261c984f00b9ef01f3bc77583a9c9aee93f9f",
+    "duration_ms": 274965,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "c6f07315d0198725",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/fahad-kandari-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/074.mp3",
+    "bytes": 3003824,
+    "sha256": "764a5939dbe1a69504eb6dfd3d16299494b551a9f735fdc1af1e393fe7ad165c",
+    "duration_ms": 373917,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "724371e204827474",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/fahad-kandari-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/075.mp3",
+    "bytes": 1926922,
+    "sha256": "7694e31327c2426b111a315f3117254f5617d3bd65eb4c28ace2ae4957eafeb3",
+    "duration_ms": 239308,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "b3ce5127d761c7d6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/fahad-kandari-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/076.mp3",
+    "bytes": 2963666,
+    "sha256": "bda14de4f6228aaed5aabc8822556ba3734723bb7a662f0612f4f262e4e0bd0f",
+    "duration_ms": 368901,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "d6ab37ee8f948e39",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/fahad-kandari-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/077.mp3",
+    "bytes": 2652109,
+    "sha256": "347140c50cd86e6688ee0d2ab9f1f1a563d97bb82f992b25253ecaf6562c6a0d",
+    "duration_ms": 329953,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "b7fb87188bd563f7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/fahad-kandari-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/078.mp3",
+    "bytes": 4647605,
+    "sha256": "1eec774cced785360be8dc3da42805f1aa3e2ffd48ffb22cd6f8bc0dbe47f16c",
+    "duration_ms": 290586,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "5fc568f437200a1a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/fahad-kandari-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/079.mp3",
+    "bytes": 4117603,
+    "sha256": "f45c137897fff97234416298f36c4117431dc16945a243a486c70ab79240d4b9",
+    "duration_ms": 257384,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "5a20bb9f96eb9bf6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/fahad-kandari-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/080.mp3",
+    "bytes": 3518783,
+    "sha256": "4397d4b93686bffb6235ea0c7641023ad14dda85544b601e1b2135dcf4119342",
+    "duration_ms": 219873,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "4102ff8c69d9c230",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/fahad-kandari-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/081.mp3",
+    "bytes": 2608061,
+    "sha256": "6433683c2a603dd83a9de2c7c9a2b7a99b4031c2ae909b0f267a02919ce6a1f3",
+    "duration_ms": 162821,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "730237916d862602",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/fahad-kandari-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/082.mp3",
+    "bytes": 2221504,
+    "sha256": "cd88a99561685847a78f61d57cd6572d8e03d4b1c415dfbfe3e1bee45be040e9",
+    "duration_ms": 138606,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "ffea8020547b520e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/fahad-kandari-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/083.mp3",
+    "bytes": 4906573,
+    "sha256": "e86caddd944f130d126f55d925df59327f7def142690df1b37be88e5c994aeff",
+    "duration_ms": 306808,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "66f6f19934190f90",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/fahad-kandari-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/084.mp3",
+    "bytes": 2641425,
+    "sha256": "656e27f95803d9b312851c17e3bc0b8cb7db1c5f5cfe91fa6ed6b1beb77fd959",
+    "duration_ms": 164911,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "90085a149411e00a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/fahad-kandari-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/085.mp3",
+    "bytes": 2899125,
+    "sha256": "3b09933262d334196c4f482091fe42b70a72e62ef9f4d8631944f7b52ce008ed",
+    "duration_ms": 181055,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "f747cac5fc2e64db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/fahad-kandari-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/086.mp3",
+    "bytes": 1468398,
+    "sha256": "89cfa654ef2409b8778c428c69767dbf1a00dde4a1c79c9692f3287bb340220c",
+    "duration_ms": 91429,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "7131c5a43af5aeed",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/fahad-kandari-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/087.mp3",
+    "bytes": 1689823,
+    "sha256": "20c3b76ff26a38bb24334253298afd3ce92ad30c26a74b74ed5fe6024073c7ac",
+    "duration_ms": 105300,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "026386f8eab4115b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/fahad-kandari-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/088.mp3",
+    "bytes": 2082647,
+    "sha256": "41e9e1efdbadcb9d7bc4691f759db2f0d18c5e85521b53c1a5dca6f1329b4460",
+    "duration_ms": 129907,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "28ee368c6e23f7c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/fahad-kandari-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/089.mp3",
+    "bytes": 3758977,
+    "sha256": "506a5bbeef3101fdd3bdab44ec71f217fd53a78970bec24656797099aa0e2929",
+    "duration_ms": 234919,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "6b8fac88d863bed5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/fahad-kandari-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/090.mp3",
+    "bytes": 1855374,
+    "sha256": "4e44435180c408145a8cbbdc7b87438ca02bd1537f0ce52b87cb4183b7ba696e",
+    "duration_ms": 115670,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "34cb43bffa6d3c0d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/fahad-kandari-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/091.mp3",
+    "bytes": 1357193,
+    "sha256": "5ac55ee49587b0ed0c4957453ec34d567aceb3787cfc84b8c8104aede57dae62",
+    "duration_ms": 84454,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "5b7f8761b67861ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/fahad-kandari-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/092.mp3",
+    "bytes": 1813254,
+    "sha256": "39b4f02a631c933a2ead39b5026381c562d807e4bbab1d1b67b33725c78cf9e2",
+    "duration_ms": 113032,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.101,
+   "flags": [],
+   "hash": "b6f00ea13def87ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/fahad-kandari-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/093.mp3",
+    "bytes": 1179547,
+    "sha256": "870de4fb37fc0548dfca3a5ea8e77c923d9575facf6e0754af4b0f3bd0fa9745",
+    "duration_ms": 73326,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "fe2b6950c22cccc1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/fahad-kandari-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/094.mp3",
+    "bytes": 643705,
+    "sha256": "c9a76a51e8ea9976c43022a1611f99120df941d8c0507f165303e2486a3632d8",
+    "duration_ms": 39758,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "3083d496e69f6efb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/fahad-kandari-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/095.mp3",
+    "bytes": 1046521,
+    "sha256": "399a6909a53911162f3e1226d05e7fdb01a0329d0bc7eb9b81252457f4d07373",
+    "duration_ms": 64993,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "6bbff1c61facfb8e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/fahad-kandari-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/096.mp3",
+    "bytes": 1568477,
+    "sha256": "fe16f5ac7856c626d1bf9a5e61ee9b9f024d737c4e84ead91690bbfc6c7eab51",
+    "duration_ms": 97698,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.089,
+   "flags": [],
+   "hash": "ee1663543957b604",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/fahad-kandari-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/097.mp3",
+    "bytes": 728770,
+    "sha256": "b225c01e817705fd77faca1f98e7e66b4bdcadac9927f2ba4ef1b10da35683a3",
+    "duration_ms": 45087,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "526e5f586be168d0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/fahad-kandari-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/098.mp3",
+    "bytes": 2188145,
+    "sha256": "1ab9b0cab9eb64700660cadb640b83412562e8a722e66a91ad5d50a4e442c7d3",
+    "duration_ms": 136516,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "c23abd89a62cff7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/fahad-kandari-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/099.mp3",
+    "bytes": 953541,
+    "sha256": "cecef1b355973718a5ba3d7c6579b6abc1bf9767decbcb44f3a4aa8de6c11df1",
+    "duration_ms": 59167,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "e43db7d90c5f5455",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/fahad-kandari-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/100.mp3",
+    "bytes": 1184973,
+    "sha256": "eb27752f6c04002c2da797e9f88eb6779894fd5f684f8586735388db9badb3bc",
+    "duration_ms": 73665,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.025,
+   "flags": [],
+   "hash": "4e6e74995c56b26f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/fahad-kandari-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/101.mp3",
+    "bytes": 1000242,
+    "sha256": "90253c2f4b7367d51188d3d2ad7859f7ac501344dfadf540673b86a418d08d95",
+    "duration_ms": 62093,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "25bfa1f483c9f576",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/fahad-kandari-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/102.mp3",
+    "bytes": 933524,
+    "sha256": "310d53a4d16d0b4684b851662a18b1018c7fb9b039b4f4e76da40acd1b433114",
+    "duration_ms": 57914,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "665a2662d5e8ddda",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/fahad-kandari-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/103.mp3",
+    "bytes": 448413,
+    "sha256": "83ec0581b9a54ce0e17cc3764b95bd76cbb4a97e908fec42605c2e1c29702844",
+    "duration_ms": 27533,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.132,
+   "flags": [],
+   "hash": "b36baaeb9d8f7e46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/fahad-kandari-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/104.mp3",
+    "bytes": 817180,
+    "sha256": "aac7e882908059c9e0241ab47a941f8707a6ba93c9b022963a8a03611135274b",
+    "duration_ms": 50625,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "6b47d685286bfaf5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/fahad-kandari-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/105.mp3",
+    "bytes": 751702,
+    "sha256": "433ad2d83d8b079a204f73b48e3a0bb6a0562bdecd5a3f84317bca3ef17520ae",
+    "duration_ms": 46524,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "f97533449817e6f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/fahad-kandari-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/106.mp3",
+    "bytes": 625770,
+    "sha256": "dd9ef86a0163978768ac833588d3908eef3571b297a4340693db009922fce520",
+    "duration_ms": 38635,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "532c48f449dfed7f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/fahad-kandari-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/107.mp3",
+    "bytes": 832889,
+    "sha256": "47b9a51c4b582381401dea60d8bd916ce7cdab836655dccdc7b3aaee16e5c12d",
+    "duration_ms": 51618,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "210898d433ad82d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/fahad-kandari-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/108.mp3",
+    "bytes": 360565,
+    "sha256": "123e52e74fd1b98bdd6c9ee19f0484c64d1276b8c7ae43f05e782a098a799646",
+    "duration_ms": 22021,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.024,
+   "flags": [],
+   "hash": "cc85aacdc9863613",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/fahad-kandari-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/109.mp3",
+    "bytes": 813009,
+    "sha256": "066d4fda7cdca672a0fc29eda1d4f029bcca008288e1168cebc6224bfe415c1d",
+    "duration_ms": 50364,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.015,
+   "flags": [],
+   "hash": "134a39424340c0ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/fahad-kandari-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/110.mp3",
+    "bytes": 521103,
+    "sha256": "57310bbe3468225a4b5d1e529a3d4e605d17041d9c0ccda2c6695dda2457c147",
+    "duration_ms": 32078,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "c6f6d5f573907f4b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/fahad-kandari-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/111.mp3",
+    "bytes": 629942,
+    "sha256": "70db0db48ad859f3c32de1faddb05e6e55c5e5dba9b43021df257cabe06d01a1",
+    "duration_ms": 38896,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.093,
+   "flags": [],
+   "hash": "8dc709268e21cc34",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/fahad-kandari-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/112.mp3",
+    "bytes": 342214,
+    "sha256": "c472cabe49037187abc4a181f89a3f1a63c486d938bc980a6a31c207cbacb2e7",
+    "duration_ms": 20872,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "e2dcd9bdcc21b21f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/fahad-kandari-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/113.mp3",
+    "bytes": 504842,
+    "sha256": "10610785efe30a17e5fc8b8ee2980823501abc18e3a7de0204628a777cf36e9f",
+    "duration_ms": 31060,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "afff426e2a36c215",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/fahad-kandari-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/114.mp3",
+    "bytes": 799525,
+    "sha256": "676ead3836b2d3089e517ad3d4ec6dcd47001e25765d8658b91ac3df9dfed618",
+    "duration_ms": 49528,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "4858c6a0c3889ffe",
+   "version": "1.0.0"
+  }
+ ]
+}

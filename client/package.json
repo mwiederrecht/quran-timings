@@ -1,0 +1,36 @@
+{
+  "name": "quran-timings",
+  "version": "0.1.0",
+  "description": "Word-by-word and verse timings for whole-surah Quran recordings: a tiny typed client for the Quran Timings Library API, with wordAt/ayahAt lookups, <audio> highlight sync and WebVTT/SRT/LRC export.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^3.0.0"
+  },
+  "keywords": ["quran", "recitation", "timings", "word-by-word", "forced-alignment", "subtitles", "webvtt", "tajweed", "hifz", "karaoke"],
+  "author": "Melissa Wiederrecht",
+  "repository": { "type": "git", "url": "git+https://github.com/mwiederrecht/quran-timings.git", "directory": "client" },
+  "homepage": "https://quran-timings.pages.dev",
+  "bugs": { "url": "https://github.com/mwiederrecht/quran-timings/issues" },
+  "engines": { "node": ">=18" }
+}

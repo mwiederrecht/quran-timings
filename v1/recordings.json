@@ -1,0 +1,419 @@
+{
+ "count": 23,
+ "recordings": [
+  {
+   "id": "abdulaziz-turki-r1",
+   "reciter": {
+    "id": "abdulaziz-turki",
+    "name_en": "Abdulaziz Alturki",
+    "name_ar": "عبدالعزيز التركي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 7,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulaziz-turki-r1.json"
+  },
+  {
+   "id": "abdulbari-muhammad-r1",
+   "reciter": {
+    "id": "abdulbari-muhammad",
+    "name_en": "Abdulbari Muhammad",
+    "name_ar": "عبدالبارئ محمد"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 86,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulbari-muhammad-r1.json"
+  },
+  {
+   "id": "abdulhadi-kanakeri-r1",
+   "reciter": {
+    "id": "abdulhadi-kanakeri",
+    "name_en": "Abdulhadi Kanakeri",
+    "name_ar": "عبدالهادي أحمد كناكري"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 9,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulhadi-kanakeri-r1.json"
+  },
+  {
+   "id": "abdullah-ghailan-r1",
+   "reciter": {
+    "id": "abdullah-ghailan",
+    "name_en": "Abdullah Ghailan",
+    "name_ar": "عبدالله غيلان"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 5,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdullah-ghailan-r1.json"
+  },
+  {
+   "id": "abdulmohsen-harthi-r1",
+   "reciter": {
+    "id": "abdulmohsen-harthi",
+    "name_en": "Abdulmohsen Al-Harthi",
+    "name_ar": "عبدالمحسن الحارثي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 19,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulmohsen-harthi-r1.json"
+  },
+  {
+   "id": "abdulrahman-oosi-r1",
+   "reciter": {
+    "id": "abdulrahman-oosi",
+    "name_en": "Abdulrahman Al-Oosi",
+    "name_ar": "عبدالرحمن العوسي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 32,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulrahman-oosi-r1.json"
+  },
+  {
+   "id": "abdulrasheed-sufi-r3",
+   "reciter": {
+    "id": "abdulrasheed-sufi",
+    "name_en": "Abdulrasheed Sufi",
+    "name_ar": "عبدالرشيد صوفي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 26,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/abdulrasheed-sufi-r3.json"
+  },
+  {
+   "id": "adel-rayyan-r1",
+   "reciter": {
+    "id": "adel-rayyan",
+    "name_en": "Adel Rayyan",
+    "name_ar": "عادل ريان"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 43,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/adel-rayyan-r1.json"
+  },
+  {
+   "id": "badr-turki-r1",
+   "reciter": {
+    "id": "badr-turki",
+    "name_en": "Badr Al-Turki",
+    "name_ar": "بدر التركي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 4,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/badr-turki-r1.json"
+  },
+  {
+   "id": "fahad-kandari-r1",
+   "reciter": {
+    "id": "fahad-kandari",
+    "name_en": "Fahad Al-Kandari",
+    "name_ar": "فهد الكندري"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 77,
+   "complete": false,
+   "words_timed": 31149,
+   "surahs_flagged": 21,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/fahad-kandari-r1.json"
+  },
+  {
+   "id": "hazza-balushi-r1",
+   "reciter": {
+    "id": "hazza-balushi",
+    "name_en": "Hazza Al-Balushi",
+    "name_ar": "هزاع البلوشي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 91,
+   "complete": false,
+   "words_timed": 39540,
+   "surahs_flagged": 34,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/hazza-balushi-r1.json"
+  },
+  {
+   "id": "idrees-abkar-r1",
+   "reciter": {
+    "id": "idrees-abkar",
+    "name_en": "Idrees Abkar",
+    "name_ar": "إدريس أبكر"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 60,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/idrees-abkar-r1.json"
+  },
+  {
+   "id": "islam-sobhi-r1",
+   "reciter": {
+    "id": "islam-sobhi",
+    "name_en": "Islam Sobhi",
+    "name_ar": "إسلام صبحي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 109,
+   "complete": false,
+   "words_timed": 73404,
+   "surahs_flagged": 55,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/islam-sobhi-r1.json"
+  },
+  {
+   "id": "jamal-abdullah-r1",
+   "reciter": {
+    "id": "jamal-abdullah",
+    "name_en": "Jamal Shaker Abdullah",
+    "name_ar": "جمال شاكر عبدالله"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 11,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/jamal-abdullah-r1.json"
+  },
+  {
+   "id": "khalid-abdulkafi-r1",
+   "reciter": {
+    "id": "khalid-abdulkafi",
+    "name_en": "Khalid Abdulkafi",
+    "name_ar": "خالد عبدالكافي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 17,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/khalid-abdulkafi-r1.json"
+  },
+  {
+   "id": "muhammad-al-luhaidan",
+   "reciter": {
+    "id": "muhammad-luhaidan",
+    "name_en": "Muhammad Al-Luhaidan",
+    "name_ar": "محمد اللحيدان"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 22,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/muhammad-al-luhaidan.json"
+  },
+  {
+   "id": "mukhtar-haj-r1",
+   "reciter": {
+    "id": "mukhtar-haj",
+    "name_en": "Mukhtar Al-Haj",
+    "name_ar": "مختار الحاج"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 8,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/mukhtar-haj-r1.json"
+  },
+  {
+   "id": "saber-abdulhakam-r1",
+   "reciter": {
+    "id": "saber-abdulhakam",
+    "name_en": "Saber Abdulhakam",
+    "name_ar": "صابر عبدالحكم"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 30,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/saber-abdulhakam-r1.json"
+  },
+  {
+   "id": "saber-abdulhakam-r2",
+   "reciter": {
+    "id": "saber-abdulhakam",
+    "name_en": "Saber Abdulhakam",
+    "name_ar": "صابر عبدالحكم"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 17,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/saber-abdulhakam-r2.json"
+  },
+  {
+   "id": "saleh-sahood-r1",
+   "reciter": {
+    "id": "saleh-sahood",
+    "name_en": "Saleh Al-Sahood",
+    "name_ar": "صالح الصاهود"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 10,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/saleh-sahood-r1.json"
+  },
+  {
+   "id": "sayed-ramadan-r1",
+   "reciter": {
+    "id": "sayed-ramadan",
+    "name_en": "Sayed Ramadan",
+    "name_ar": "سيد رمضان"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 26,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/sayed-ramadan-r1.json"
+  },
+  {
+   "id": "shirzad-taher-r1",
+   "reciter": {
+    "id": "shirzad-taher",
+    "name_en": "Shirzad Abdulrahman Taher",
+    "name_ar": "شيرزاد عبدالرحمن طاهر"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 25,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/shirzad-taher-r1.json"
+  },
+  {
+   "id": "zain-ahmad-r1",
+   "reciter": {
+    "id": "zain-ahmad",
+    "name_en": "Alzain Muhammad Ahmad",
+    "name_ar": "الزين محمد أحمد"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77430,
+   "surahs_flagged": 11,
+   "version": "1.0.0",
+   "updated": "2026-12-21",
+   "url": "recordings/zain-ahmad-r1.json"
+  }
+ ]
+}

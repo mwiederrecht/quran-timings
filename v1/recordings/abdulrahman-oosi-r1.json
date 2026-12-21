@@ -1,0 +1,2199 @@
+{
+ "id": "abdulrahman-oosi-r1",
+ "reciter": {
+  "id": "abdulrahman-oosi",
+  "name_en": "Abdulrahman Al-Oosi",
+  "name_ar": "عبدالرحمن العوسي"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/",
+  "mp3quran": {
+   "reciter_id": 225,
+   "moshaf_id": 225
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Abdulrahman Aloosi"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77430,
+  "audio_hours": 27.52
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 27.52,
+    "unexplained_per_hour": 1.5,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.079,
+    "pause_share": 0.999
+   }
+  },
+  "fit_median": 0.049,
+  "surahs_flagged": 32,
+  "boundaries_in_pause": 0.999,
+  "repeats_found": 483
+ },
+ "method": {
+  "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-21",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-21",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "02d691d"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/001.mp3",
+    "bytes": 808930,
+    "sha256": "d182eb1d46b639a4d35407edd14ae4c8ffb77e5d55964b6e30a44d7416e624a9",
+    "duration_ms": 50129,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.099,
+   "flags": [
+    "poor overall fit 0.099 (reciter median 0.05)"
+   ],
+   "hash": "97e126f8716417fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/002.mp3",
+    "bytes": 114144830,
+    "sha256": "11f41c02141bd43caaa164ced18e83e6050818a722b8bbd0cc583984c82dec49",
+    "duration_ms": 7133623,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6117,
+   "fit_median": 0.049,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "5cbc64f812f1b86f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/003.mp3",
+    "bytes": 68682576,
+    "sha256": "2486062b3fb13c649c2bbf3e9166ab29e4a4ccabc952ecae13bd074bcf2f01a2",
+    "duration_ms": 4292232,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "7fd8dc96b34488a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/004.mp3",
+    "bytes": 75847646,
+    "sha256": "edee4b8bd802267e9cc8f3805c50646f2fc880255cd86eb2482f0ccd5e7c4792",
+    "duration_ms": 4740049,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "e25abe99445d0ecd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/005.mp3",
+    "bytes": 58420006,
+    "sha256": "85c4708ed9ac0797708666f619e89f9c0cb267db7520a1c5045969599dfbb836",
+    "duration_ms": 3650821,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "55b2655ebd375685",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/006.mp3",
+    "bytes": 60520249,
+    "sha256": "57dd96602e8400e80d0dbb4a0b02c36620b4052a2233a780f9441be7a1c29cba",
+    "duration_ms": 3782087,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.047,
+   "flags": [],
+   "hash": "07b88c192cfbfb56",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/007.mp3",
+    "bytes": 69490489,
+    "sha256": "281fed2b7adc9d64d476c11be1fbc8f854839fc510b87952d1f58ea03349c177",
+    "duration_ms": 4342727,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.049,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "5caec2d04b7684b6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/008.mp3",
+    "bytes": 26238819,
+    "sha256": "3ae83a38989d8500eb33d93b29b917e2b8d132addac366303676f1f21f689201",
+    "duration_ms": 1639497,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.044,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "679c67cb57ca8248",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/009.mp3",
+    "bytes": 49165133,
+    "sha256": "83ea3fccd7e8edb614288f1205dfe95c39f6f9dd18fb8b3d01be50e77fa2907c",
+    "duration_ms": 3072392,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.05,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "74fb3200bec2e287",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/010.mp3",
+    "bytes": 34852113,
+    "sha256": "bcd62c0366a00cae990bc4f79d39bb91159cc73623b11b804fef86572b273924",
+    "duration_ms": 2177829,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "a8a32b84713a9760",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/011.mp3",
+    "bytes": 38528896,
+    "sha256": "b8ce547e097d38ed2bf80c2d1f987c0da8940f3d7b5783a03544089ca2450f15",
+    "duration_ms": 2407628,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "e4c4ff1a2e21ba28",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/012.mp3",
+    "bytes": 39403270,
+    "sha256": "bf9c90778c5c58380a7e56e3c5cde109cb841fc842a4f2744cb288c9508cea15",
+    "duration_ms": 2462276,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.068,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "dccc15fafe021b4a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/013.mp3",
+    "bytes": 19181573,
+    "sha256": "4594d9db7cfeedf584656b33929eda7ffcdb3330e30fc0c2cd6948c3d93b361d",
+    "duration_ms": 1198420,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "d4730d8492e51567",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/014.mp3",
+    "bytes": 18109094,
+    "sha256": "fa0484e5dd0776d1e3a4d1673d937f4c446ac806f828d2f4db9e2ba3343b1c37",
+    "duration_ms": 1131389,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.049,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "20219274a62371a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/015.mp3",
+    "bytes": 15029566,
+    "sha256": "1d8380c32e0f565d430084187d750b7ca1e296388dbdff31a98f246edc679c8e",
+    "duration_ms": 938919,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "c78e364b0a682cc6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/016.mp3",
+    "bytes": 39387810,
+    "sha256": "b5fd1863ef3179a53593cbc7e26dd37e65631b9ef89171f0a8f827bf542ca640",
+    "duration_ms": 2461309,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.06,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "hash": "7e3c002de413f2d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/017.mp3",
+    "bytes": 30375361,
+    "sha256": "576cdc58154784de280086564b57611143212137892e28a7258d3f826d36046c",
+    "duration_ms": 1898031,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.045,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "1d6a67799f64d2d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/018.mp3",
+    "bytes": 27372737,
+    "sha256": "9d9bab0143868a68b5893e39086c75b5161e760d5cb270ff0f175a92b293a834",
+    "duration_ms": 1710367,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "ac5fc7f8b92f369f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/019.mp3",
+    "bytes": 18960888,
+    "sha256": "e254da28454bd7af50b019c0da9583c40e87a81a9e8b21b964c3e9a6c861f7fb",
+    "duration_ms": 1184627,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "9619414bd0aeabb5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/020.mp3",
+    "bytes": 24890052,
+    "sha256": "777e6ee4a89f579c695c39bbb7ff0ba1b2c7c148d7ca47063679e09c94625c49",
+    "duration_ms": 1555200,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "0a30bb5529d4e125",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/021.mp3",
+    "bytes": 27345997,
+    "sha256": "e892f09dd26840d81363ef77141d5917f4c642056a64c8521e56d8d7abc3a728",
+    "duration_ms": 1708696,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "4e1e9576cfe5b757",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/022.mp3",
+    "bytes": 24242221,
+    "sha256": "e21e364bb5e083257e29c09798ecb748cc0a1ea75caa9556b09c2a32e0ef4dcd",
+    "duration_ms": 1514710,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.049,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b32c69f6f59bbf82",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/023.mp3",
+    "bytes": 21086641,
+    "sha256": "e5e2ae7a386f78d56c5ac9d6b620550dd4101d9f55d3d68f21a15e4b9e283ecd",
+    "duration_ms": 1317486,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.039,
+   "flags": [],
+   "hash": "f97adb9ee52f9aa1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/024.mp3",
+    "bytes": 28856073,
+    "sha256": "95956b548f6fbbf0df75b070db3a7c33ed9bc26a549d797480e9e47d46da8199",
+    "duration_ms": 1803076,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.049,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a05dcd94fdc259e7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/025.mp3",
+    "bytes": 17584557,
+    "sha256": "8017895762f94fc29b733c81dd37980e28005fc1d269b52b152c9785e22bc96d",
+    "duration_ms": 1098606,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "d9913f73072410f6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/026.mp3",
+    "bytes": 30318104,
+    "sha256": "3e65cb20cf2870c7194fbfa006ac0033c0f6dba4668c30431ca1f85803dbff52",
+    "duration_ms": 1894452,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "5d97587d9fe0e517",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/027.mp3",
+    "bytes": 24854533,
+    "sha256": "6bf08979989c6bec5bdded0cefa37b20d6c4a378b7af05d0ce7e45628c955184",
+    "duration_ms": 1552980,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "2e210ff2d1224c0f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/028.mp3",
+    "bytes": 28612823,
+    "sha256": "3d8a3fc4d9671bfd26d519347a3092eb20d78db43470716004a86bbabfa20c77",
+    "duration_ms": 1787873,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.054,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "f3acdd2aa2f1d833",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/029.mp3",
+    "bytes": 21611180,
+    "sha256": "6886f880c30466fa931041bccfc33d255008366d25f65c559f76da8be8b952de",
+    "duration_ms": 1350269,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.05,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "813d4365ed9ce613",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/030.mp3",
+    "bytes": 18934140,
+    "sha256": "81a15127e991c819c83bfc78807a611276cb885ba7b8c109f0140f633dc16194",
+    "duration_ms": 1182955,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.041,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "ec3e5c515fd70a28",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/031.mp3",
+    "bytes": 11206493,
+    "sha256": "c6516259414a62b2202dec415928643c8ed33932b9cb9b060500185630655a17",
+    "duration_ms": 699977,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "d31108b72b4844f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/032.mp3",
+    "bytes": 8148708,
+    "sha256": "5caff2ecd0df4934897f1cd3172ab110d90960777a24ac3996695cbd39080ed9",
+    "duration_ms": 508865,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "5b366eceb3f45821",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/033.mp3",
+    "bytes": 25280438,
+    "sha256": "d81cd41f3e082b222d61cd75fbf95f5d1142ca653c9dbdc87a27e44959192085",
+    "duration_ms": 1579598,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.046,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "85d8a5693a6dcd5e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/034.mp3",
+    "bytes": 18326840,
+    "sha256": "85d62aeb40388aaa517cc1ac7a3c6274ecba36834b9634fe1b17bab3e9d78325",
+    "duration_ms": 1144999,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "d67d0e00525cc80e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/035.mp3",
+    "bytes": 16232449,
+    "sha256": "ad427e0f3a9e699424cbe82eb0ae91cf68c9b39375d91cdf37eaf08e0392fef4",
+    "duration_ms": 1014100,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "bec1c6f6a8bf9181",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/036.mp3",
+    "bytes": 15637272,
+    "sha256": "646b991e9779a49dbb69566c037cc6c10312ae1acef7f4057e27450701474779",
+    "duration_ms": 976901,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "096acc056b1fedfc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/037.mp3",
+    "bytes": 19539770,
+    "sha256": "18cc8d5eba68f92d6afc7b1c0d99bccc06e8ce430bdccf774f367f199386b367",
+    "duration_ms": 1220807,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "2b9b999a30246f6c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/038.mp3",
+    "bytes": 15558273,
+    "sha256": "9092fabf704ceb004126be6bfcdb3858f35b3540e670322cfac5699b731651f2",
+    "duration_ms": 971964,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "944ed6436b1cd3bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/039.mp3",
+    "bytes": 23812980,
+    "sha256": "f676bff68cebf678495381c2bd656094e153240af5a09b8cfa4cde193d77805c",
+    "duration_ms": 1487882,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.052,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c67eb4a847a7bcd0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/040.mp3",
+    "bytes": 24627160,
+    "sha256": "14b787748a56aa00cc3cd11dddf08d0a53325e9146f7c595a452e8527541a8a3",
+    "duration_ms": 1538769,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.054,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "a64099c86ccfa3e6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/041.mp3",
+    "bytes": 17683606,
+    "sha256": "c5ee7a8cd25013b647bf74003f9403e700e09e7aacba113a951b1b177474955c",
+    "duration_ms": 1104797,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "9cb99ee13dd5fcb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/042.mp3",
+    "bytes": 16830557,
+    "sha256": "2ce5da8029e6c509f828f30c1aa1ff0d7f5e377b02d402666ba0b8c0b2a0b4c4",
+    "duration_ms": 1051481,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "5b95d0c93ce609a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/043.mp3",
+    "bytes": 19420655,
+    "sha256": "6964eab78eda5f9dba78b3cd3f52ed44f1520e556eeee4248da99b16ff2e4afc",
+    "duration_ms": 1213362,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "b1d3d5fe64156c39",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/044.mp3",
+    "bytes": 8223941,
+    "sha256": "bd7134c2877cdd9d503113618ef435df5d46eb63baa665d2c71c246f510db280",
+    "duration_ms": 513567,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "e44684cd75aa95a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/045.mp3",
+    "bytes": 9618675,
+    "sha256": "0bf4de9bab2e45070e6d2bc21e99a4cc4e58bb49c89de0062df4d7f3917d49b4",
+    "duration_ms": 600738,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.056,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "52b02242e7ea5fec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/046.mp3",
+    "bytes": 11473157,
+    "sha256": "5bd658d45d9bfa1c0138fa545f4ebd000d544efcf79b264c92132103b82a5ef7",
+    "duration_ms": 716643,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.048,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "900a16184409aff3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/047.mp3",
+    "bytes": 9398819,
+    "sha256": "05642b17a0793a18aca68b1b655ab484905bf9a1e7fa72165a00390f0b6190dc",
+    "duration_ms": 586998,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.058,
+   "flags": [],
+   "hash": "71e24ad529a92ef2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/048.mp3",
+    "bytes": 9485756,
+    "sha256": "219e9ae605ebc6b13ada212dbf67a908bc50d586de724c890605b636f38e6b8c",
+    "duration_ms": 592431,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "b37aea784211c628",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/049.mp3",
+    "bytes": 7734932,
+    "sha256": "f77b3c91332b53954b62d3e64cfd4780ea53b3793b4b71c18dc3146c4a013a8e",
+    "duration_ms": 483004,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.041,
+   "flags": [],
+   "hash": "1747a3cdc9edef72",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/050.mp3",
+    "bytes": 7752049,
+    "sha256": "e9be9dd85457de0abbc424e2de0d593371de71c2520d713b75d14fcd1d54262b",
+    "duration_ms": 484075,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.05,
+   "flags": [],
+   "hash": "7dfebeaa6b88917f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/051.mp3",
+    "bytes": 7917584,
+    "sha256": "bf13fa8dba07dc29af244ea2ae827715ab06756766f8b284f239c9e82ecb2e66",
+    "duration_ms": 494420,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "9f82bfce33c6e523",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/052.mp3",
+    "bytes": 7090849,
+    "sha256": "e3d91162ee969c2b859fc2291f71d2f6518c8a05b05d3229cad0ddc4bf909be4",
+    "duration_ms": 442749,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "47793206d604d8f2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/053.mp3",
+    "bytes": 7141841,
+    "sha256": "699dca837851c50236d3e79909276bfee31502f5afc3ff3fc93e8332d95dc546",
+    "duration_ms": 445936,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.096,
+   "flags": [
+    "poor overall fit 0.096 (reciter median 0.05)"
+   ],
+   "hash": "52a810faf387d3ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/054.mp3",
+    "bytes": 7697727,
+    "sha256": "6df46a1f45b9de4db9eef899c865b7cc749f28cc439481167a20b689c0517806",
+    "duration_ms": 480679,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "9e8063a3e4a3e6ad",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/055.mp3",
+    "bytes": 9476565,
+    "sha256": "a41cbe191844d11b3bf1dab15ad7959a327c1eb3719f5b150c3f774c8e7b3f15",
+    "duration_ms": 591856,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "f2a57fdbffaa2231",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/056.mp3",
+    "bytes": 9535500,
+    "sha256": "da3b33c056cf80f8b6ca7ee255682e30b377e5b31fe40f94ab0211a3f288b1c3",
+    "duration_ms": 595540,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "ce5a8b20b1b7e67b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/057.mp3",
+    "bytes": 11203571,
+    "sha256": "8ef23e1d3ec4cff99fa0af09702b44ea16c50cb3bebf2e2a5cca5d27ca406236",
+    "duration_ms": 699794,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.05,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b9662a398f29f61f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/058.mp3",
+    "bytes": 9259651,
+    "sha256": "d672d64a82309549e98f9339ff4092d0ab92956907264db875b87c9e993fc68c",
+    "duration_ms": 578299,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "53e927f4dd46e9c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/059.mp3",
+    "bytes": 8521943,
+    "sha256": "83e702232c53131a263359b03fca3d245ef2a4a2b73d69094e0466f00800ab56",
+    "duration_ms": 532193,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.035,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "01cea5ad53bf140c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/060.mp3",
+    "bytes": 6682098,
+    "sha256": "85d0a62c09b61fd13ffe119d2f77bbec4d8e7ca033277dded93e0ae08888195a",
+    "duration_ms": 417202,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.04,
+   "flags": [],
+   "hash": "d6aa5da66d79e0aa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/061.mp3",
+    "bytes": 4142982,
+    "sha256": "c78e86a9cc529ce0cfa715d4d3125c2b4fb3a844c7c1f0646844a78fe6b538c7",
+    "duration_ms": 258508,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.035,
+   "flags": [],
+   "hash": "0a5efacbb9e7c6cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/062.mp3",
+    "bytes": 3179593,
+    "sha256": "a28e4e22f35b48b706a8613b7658cf032d43d78e263cb9e374e80ce337ccc433",
+    "duration_ms": 198296,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "972a24591ff2d3a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/063.mp3",
+    "bytes": 3610935,
+    "sha256": "7687562689bb28acda6ce3410ecea56a6e435e7675325e3c83185a51725d815d",
+    "duration_ms": 225254,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.03,
+   "flags": [],
+   "hash": "8b93851d585e5f3d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/064.mp3",
+    "bytes": 4343194,
+    "sha256": "af9ea8143468332d0cc6495f19a5e72e4f831b5de7580bf6474ec488965dd89c",
+    "duration_ms": 271020,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "b31383a8e66db021",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/065.mp3",
+    "bytes": 5558614,
+    "sha256": "daf0da64084cb606f127a5793be86bb9850f3d990a6f73c84880bdcca9c10700",
+    "duration_ms": 346984,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b5da4590d7cfa0a7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/066.mp3",
+    "bytes": 5091339,
+    "sha256": "07ebca60dd42f272c5f144f9dc97d1bda580b195d74637d590cd08763921a3e3",
+    "duration_ms": 317780,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.056,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6a3b15bd3f4ddb9d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/067.mp3",
+    "bytes": 5838644,
+    "sha256": "cf37d2a0ae3cc7b0d0a44cad2bd96e818ab08fa4960f38daa3a3ceb78c4f4ca6",
+    "duration_ms": 364487,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.034,
+   "flags": [],
+   "hash": "95dce95b2f62af4c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/068.mp3",
+    "bytes": 6174684,
+    "sha256": "fe533362fc263496df1440c68f5cebc8c6b233e91187e036136565108f4a253c",
+    "duration_ms": 385489,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.056,
+   "flags": [],
+   "hash": "84e5212fe485afe0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/069.mp3",
+    "bytes": 5608353,
+    "sha256": "befed98f45462274ba76d83f8b619d7c38d668c913b93ef4da797202feb9d52e",
+    "duration_ms": 350093,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "e7c4d6062c0e7ce0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/070.mp3",
+    "bytes": 4655827,
+    "sha256": "4ec194055aaa0e5ae7726c36c799cea90a4b80c7d08e17d95f410e77dc1d32b6",
+    "duration_ms": 290560,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.033,
+   "flags": [],
+   "hash": "a99ea0836d737810",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/071.mp3",
+    "bytes": 4247047,
+    "sha256": "e689911131a053d3849a4df9430f66a38326876dec57554e680aae6955507a1c",
+    "duration_ms": 265012,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "87449a13ac8b4fe9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/072.mp3",
+    "bytes": 5353391,
+    "sha256": "eae754c860fb2e7de9bc1c673f733f889759edee06a7ffd3d0c6282eb604d602",
+    "duration_ms": 334158,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.037,
+   "flags": [],
+   "hash": "af66cb2a2b3e1c06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/073.mp3",
+    "bytes": 3892633,
+    "sha256": "19a7df998a7053a49bc5570354353be10e80fdec3cf1987a280d658ffbbcf4ee",
+    "duration_ms": 242860,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.049,
+   "flags": [],
+   "hash": "4299da3f712565e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/074.mp3",
+    "bytes": 5658932,
+    "sha256": "5f19c0638a422552a4f84a9f0c28aaf399145ada3a7cc4ee87f0103d50393e5f",
+    "duration_ms": 353254,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "74883003b8d58609",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/075.mp3",
+    "bytes": 3487631,
+    "sha256": "fe8e3b04ecebf5a0cf866a044f6d9ef0130e9904f24581ae378d5268399c34ae",
+    "duration_ms": 217548,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.054,
+   "flags": [],
+   "hash": "b656aac63bad6963",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/076.mp3",
+    "bytes": 5128536,
+    "sha256": "280b081a732b0442a01a47470c2c480aa641aa242afb030f008ae5db7363c22c",
+    "duration_ms": 320104,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "5b98f68693ea3ed9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/077.mp3",
+    "bytes": 4328150,
+    "sha256": "9d1550c201b4220d156e866be468aad5a5c3cf71c0a6990eead27b7b51c00c77",
+    "duration_ms": 270080,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "e0ab318b98909e48",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/078.mp3",
+    "bytes": 3863788,
+    "sha256": "d77df4d00be590d022f84823975a372fcdf1d357b574275515d000045205ee9d",
+    "duration_ms": 241058,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.029,
+   "flags": [],
+   "hash": "84230fb684e9a27f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/079.mp3",
+    "bytes": 3768501,
+    "sha256": "36eb45d8ea539fbc7b6852a4aabcdfe2b191690ea220952c7cbd210f7c3977d5",
+    "duration_ms": 235102,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.073,
+   "flags": [],
+   "hash": "08c727e338b424f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/080.mp3",
+    "bytes": 3199645,
+    "sha256": "484fffda7ba0ebb6e89a65dc5bc57c0753b05f001df2d5b2ee8e8e9f926692a1",
+    "duration_ms": 199549,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "9622faaba74d2eb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/081.mp3",
+    "bytes": 2232916,
+    "sha256": "9c34e5453ce64355fda288f37b971281f7e948d07fc149e0e5fe504cc47d46ff",
+    "duration_ms": 139128,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "f85b0888d4d57208",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/082.mp3",
+    "bytes": 1822065,
+    "sha256": "29a0a9737ad327b935ff76feabc5ccade84a5b55110c6aab3f7c4fd33885e0eb",
+    "duration_ms": 113450,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.038,
+   "flags": [],
+   "hash": "c3679a8f64e33344",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/083.mp3",
+    "bytes": 3864635,
+    "sha256": "87af123163852b65394ea35b2e39c0e32811928b1d2e8755bde494d794b3fd6f",
+    "duration_ms": 241110,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "042a278978d9d868",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/084.mp3",
+    "bytes": 2246713,
+    "sha256": "fc0ab43e435e35e18895d710e1d6a61806acbcda3f491720370e9beb6224f167",
+    "duration_ms": 139990,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "840c137c0245ac35",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/085.mp3",
+    "bytes": 2271365,
+    "sha256": "87a4468dfe2d19ea753790d8e41233e96ca3e7a5d1e43816e2f2e5a2aa82a88a",
+    "duration_ms": 141531,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "815aeb103c212d03",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/086.mp3",
+    "bytes": 2777932,
+    "sha256": "de109a7822e18ea3366d1bfa01314a9cdf2a5c42cdf99f0052f51543159a797e",
+    "duration_ms": 86596,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "d1734b64a5322474",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/087.mp3",
+    "bytes": 1545369,
+    "sha256": "58201b6d767a258dc404086659f84324405bd77ac294d284a1dbc6e55e2d8f7d",
+    "duration_ms": 96157,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.107,
+   "flags": [
+    "poor overall fit 0.107 (reciter median 0.05)"
+   ],
+   "hash": "71e859b222b06eb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/088.mp3",
+    "bytes": 1964589,
+    "sha256": "427b740a15dd6191616c48246710c6196b7bcb1bc2a37528b8f85769bce0f77c",
+    "duration_ms": 122358,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.052,
+   "flags": [],
+   "hash": "fbde6380874b586b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/089.mp3",
+    "bytes": 2996522,
+    "sha256": "799a584d92e9bb0cf64cccdee2ff13b960e0cb01e5509fc8e26e6dc668799304",
+    "duration_ms": 186854,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "2925a6139eaf7453",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/090.mp3",
+    "bytes": 1739301,
+    "sha256": "cbdc860c5aade0f3eb5df0182c890ea81263e92c986da00f3de8940fb91c8b49",
+    "duration_ms": 108278,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.053,
+   "flags": [],
+   "hash": "9555854931707847",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/091.mp3",
+    "bytes": 1288324,
+    "sha256": "f43de927a8dd169562e1466cb81885e8128ffb3b8cccd76e6f79e80a9cb9028b",
+    "duration_ms": 80091,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "0e97cd875190f9b0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/092.mp3",
+    "bytes": 1657798,
+    "sha256": "ed06d40ef08ea34b2a53d9f30d8946bb5a976e687492a5bedd975028defd4980",
+    "duration_ms": 103184,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.113,
+   "flags": [
+    "poor overall fit 0.113 (reciter median 0.05)"
+   ],
+   "hash": "bd28b880a5fe9e35",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/093.mp3",
+    "bytes": 940580,
+    "sha256": "3365dc3e22379cf7d7bfabe46589cd6986af505c5c528529d31ad2669a6d21cb",
+    "duration_ms": 58358,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.1,
+   "flags": [
+    "poor overall fit 0.1 (reciter median 0.05)"
+   ],
+   "hash": "7c4bde06cf1e9809",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/094.mp3",
+    "bytes": 618336,
+    "sha256": "164ccac834cb618a0671587e0bad513811c4febca7e28c52eef91f509a79737c",
+    "duration_ms": 38217,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.091,
+   "flags": [
+    "poor overall fit 0.091 (reciter median 0.05)"
+   ],
+   "hash": "eb6ede3966cdb657",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/095.mp3",
+    "bytes": 915502,
+    "sha256": "49d5fc35d95df1c1bdc7ca2c7e7f0f2fd604cd35d5d553cbbe9f85bbcf27efde",
+    "duration_ms": 56790,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "e5d576b9ecbf18cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/096.mp3",
+    "bytes": 1463030,
+    "sha256": "014042b875c6d23c78c4e7ca5ffa2e2c03b5e39709644d096e8df8988f8fa570",
+    "duration_ms": 91011,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.11,
+   "flags": [
+    "poor overall fit 0.11 (reciter median 0.05)"
+   ],
+   "hash": "c321794f36eaa4d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/097.mp3",
+    "bytes": 689387,
+    "sha256": "8c16db7f1b9aaf76aed9dfa48343d97275c2126f95974111c9df4132f11089e6",
+    "duration_ms": 42658,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "500efb53eb4f9bb6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/098.mp3",
+    "bytes": 1847976,
+    "sha256": "b3d463d29396457eb0ce022784218083525ce63970df0c859f27b53aa0e13682",
+    "duration_ms": 115069,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "46e87303bfc5c1db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/099.mp3",
+    "bytes": 860340,
+    "sha256": "55476684b3f169403366e46ebe8d7b5a0a135c6ecdb5a650a425e440279629e9",
+    "duration_ms": 53342,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.067,
+   "flags": [],
+   "hash": "90db3b1e4712e236",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/100.mp3",
+    "bytes": 935574,
+    "sha256": "12a60d58c7caedf1d05e98cef504ee3d3d9f7d9643141f7622129d7a2c5817f1",
+    "duration_ms": 58044,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.02,
+   "flags": [],
+   "hash": "74f0ae334f4533dd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/101.mp3",
+    "bytes": 933064,
+    "sha256": "e21546f83a66e862312594d38e2aedd0ec317167ee97738db6035cee2fbce68b",
+    "duration_ms": 57887,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "ccfcf9f939b15fda",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/102.mp3",
+    "bytes": 743730,
+    "sha256": "2823e750cca35e6787956be22bc5690cec85794f49dd07ee02743c7a9a9009d1",
+    "duration_ms": 46054,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.072,
+   "flags": [],
+   "hash": "95366e1eee831b2c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/103.mp3",
+    "bytes": 397651,
+    "sha256": "0f0ad9f4e2a1d81340346f09bc2a68fd3a29bacadb25284e90c38feac32687b5",
+    "duration_ms": 24424,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.139,
+   "flags": [
+    "poor overall fit 0.139 (reciter median 0.05)"
+   ],
+   "hash": "d5836fd4f9ce7ce9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/104.mp3",
+    "bytes": 791374,
+    "sha256": "8f7dfcdf99b1fc073a90ed5eb352f99f30f63d4e1c2e94058fce3ec51f8651bc",
+    "duration_ms": 49032,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.036,
+   "flags": [],
+   "hash": "217f66bd12832b19",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/105.mp3",
+    "bytes": 586986,
+    "sha256": "515e80517a83f77c8f95a2ebef828e1f82142a3e10438b70f762391ccc675ea4",
+    "duration_ms": 36258,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.051,
+   "flags": [],
+   "hash": "a7eab955576a8fa0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/106.mp3",
+    "bytes": 513424,
+    "sha256": "d0ec099b1477af5aaffe0cc48cfa6355f3ab9dbd4e431c3b87301cb88f26dad8",
+    "duration_ms": 31660,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "bc2b21a2ffe6226b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/107.mp3",
+    "bytes": 689392,
+    "sha256": "026c58e3d6d7164374d0c0f68603611af1db0daacb251113d74e77aa5574222d",
+    "duration_ms": 42658,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.043,
+   "flags": [],
+   "hash": "91336a488ceb63b1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/108.mp3",
+    "bytes": 396820,
+    "sha256": "6089061e80c1edec444485402e61ed273a68af67cd6359a30a516459830ac08e",
+    "duration_ms": 24372,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "d4f8d22b6c31c489",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/109.mp3",
+    "bytes": 700681,
+    "sha256": "a1cd409b4f40e10a53a46a235ce41a38d6007a2160e1a149143a69feb6121514",
+    "duration_ms": 43363,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.021,
+   "flags": [],
+   "hash": "978bd2d8429c3c5b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/110.mp3",
+    "bytes": 485005,
+    "sha256": "530bcd004b680113c6dd090d673bb79d5c0b5ad4506bc052182e4422214973ad",
+    "duration_ms": 29884,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.046,
+   "flags": [],
+   "hash": "3c27de8c58e29c84",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/111.mp3",
+    "bytes": 593675,
+    "sha256": "85ce6b27602553160933a66d07cc7f6b5ccfbfa334a1cf553a5a7bb6d8e06607",
+    "duration_ms": 36676,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.048,
+   "flags": [],
+   "hash": "9d14f67abdff696c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/112.mp3",
+    "bytes": 350846,
+    "sha256": "a3926fa3d635ac24350685f00b137ab7e683bb669730af9055903b925790a4e6",
+    "duration_ms": 21499,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.042,
+   "flags": [],
+   "hash": "252b89a7ac43393b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/113.mp3",
+    "bytes": 497127,
+    "sha256": "8328175babc4d65ec4bc7398fc48b4f60e67606df1fb886b2e3215690c779d4b",
+    "duration_ms": 30642,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.045,
+   "flags": [],
+   "hash": "7f2d67b8df42436a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/abdulrahman-oosi-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/114.mp3",
+    "bytes": 535577,
+    "sha256": "deed3aeb8fd3219ec42b6a43cb10d43ab15a0517e8b6b564bbd76ce4c4ebd828",
+    "duration_ms": 33045,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.122,
+   "flags": [
+    "poor overall fit 0.122 (reciter median 0.05)"
+   ],
+   "hash": "9888dacdc35bf1c7",
+   "version": "1.0.0"
+  }
+ ]
+}
