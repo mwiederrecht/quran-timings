@@ -198,14 +198,14 @@
    "flags": 0
   },
   {
-   "recording": "muhammad-al-luhaidan",
+   "recording": "muhammad-luhaidan-r1",
    "reciter": {
     "id": "muhammad-luhaidan",
     "name_en": "Muhammad Al-Luhaidan",
     "name_ar": "محمد اللحيدان"
    },
    "style": "murattal",
-   "url": "recordings/muhammad-al-luhaidan/surahs/69.json",
+   "url": "recordings/muhammad-luhaidan-r1/surahs/69.json",
    "audio": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/069.mp3",
    "duration_ms": 320000,
    "flags": 0

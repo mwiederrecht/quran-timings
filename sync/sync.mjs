@@ -29,6 +29,7 @@ const CFG = JSON.parse(readFileSync(join(ROOT, "sync", "config.json"), "utf8"));
 const V1 = join(ROOT, "v1");
 const SITE = "https://quran.software/timings";
 const TODAY = new Date().toISOString().slice(0, 10);
+const CREDIT = "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0";
 
 const readJSON = (p, d) => (existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : d);
 const writeJSON = (p, obj) => { mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, JSON.stringify(obj) + "\n"); };
@@ -95,12 +96,18 @@ function sourceOf(meta) {
 // source QF shape -> v1 surah
 function convertSurah(qf, man, id, n, flags) {
   const a = qf.audio_file;
-  const ayahs = a.verse_timings.map((v) => ({
-    ayah: Number(v.verse_key.split(":")[1]),
-    start: v.timestamp_from,
-    end: v.timestamp_to,
-    words: v.segments.map((s) => [s[0], s[1], s[2]]),
-  }));
+  const ayahs = a.verse_timings.map((v) => {
+    let words = v.segments.map((s) => [s[0], s[1], s[2]]);
+    if (v.verse_key === "2:181") {
+      // The source word list counts this ayah's number (١٨١) as a 14th word, and the aligner timed it.
+      // Drop it and let word 13 run to the end of that time.
+      const ph = words.filter((w) => w[0] === 14);
+      words = words.filter((w) => w[0] !== 14);
+      const last = words.filter((w) => w[0] === 13).pop();
+      if (ph.length && last) last[2] = Math.max(last[2], ...ph.map((w) => w[2]));
+    }
+    return { ayah: Number(v.verse_key.split(":")[1]), start: v.timestamp_from, end: v.timestamp_to, words };
+  });
   const repeats = (a.repeat_passes || []).map((p) => ({
     start: p.timestamp_from, end: p.timestamp_to,
     words: p.segments.map((s) => [Number(String(s[0]).split(":")[1]), s[1], s[2], s[3]]),
@@ -144,7 +151,7 @@ for (const slug of slugs.sort()) {
   const riw = RIWAYAH[meta.riwayah];
   if (!riw) { skipped[slug] = "unknown riwayah " + meta.riwayah; continue; }
 
-  const id = slug;
+  const id = CFG.ids?.[slug] || slug;
   const man = readJSON(join(dir, "audio_manifest.json"), { files: {} });
   const prev = readJSON(join(V1, "recordings", `${id}.json`));
   const prevHashes = Object.fromEntries((prev?.surahs || []).map((s) => [s.surah, s]));
@@ -168,7 +175,7 @@ for (const slug of slugs.sort()) {
   }
   if (!surahs.length) { skipped[slug] = "no surahs"; continue; }
 
-  const rid = reciterId(slug);
+  const rid = reciterId(id);
   const nameEn = CFG.names_en[rid] || meta.name_en.replace(/\s*\(.*\)\s*$/, "");
   const style = STYLE[meta.style] || meta.style.toLowerCase();
   const src = sourceOf(meta);
@@ -190,7 +197,7 @@ for (const slug of slugs.sort()) {
     },
     licence: {
       timings: "CC-BY-4.0",
-      credit: "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+      credit: CREDIT,
       audio: `Not included. The recording belongs to its publisher; play or download it from ${src.name} under that site's own terms.`,
     },
     coverage: { surahs: surahs.map((x) => x.n), count: surahs.length, complete: surahs.length === 114 },
@@ -287,10 +294,9 @@ if (!DRY) {
     writePretty(join(V1, "surahs", `${n}.json`), { surah: n, count: who.length, recordings: who });
   }
 
-  const lookup = { mp3quran_moshaf: {}, mp3quran_reciter: {}, qf_recitation: {}, qul_recitation: {}, audio_base: {} };
+  const lookup = { mp3quran_moshaf: {}, qf_recitation: {}, qul_recitation: {}, audio_base: {} };
   for (const r of recs) {
     if (r.source.mp3quran?.moshaf_id) lookup.mp3quran_moshaf[r.source.mp3quran.moshaf_id] = r.id;
-    if (r.source.mp3quran?.reciter_id) (lookup.mp3quran_reciter[r.source.mp3quran.reciter_id] ||= []).push(r.id);
     if (r.source.qf_recitation_id) lookup.qf_recitation[r.source.qf_recitation_id] = r.id;
     if (r.source.qul_recitation_id) lookup.qul_recitation[r.source.qul_recitation_id] = r.id;
     lookup.audio_base[r.source.audio_base] = r.id;
@@ -302,9 +308,10 @@ if (!DRY) {
     name: "Quran Timings Library",
     api: "v1",
     docs: SITE,
-    base_url: SITE + "",
+    base_url: SITE + "/v1/",
     note: "Every url in this API is relative to base_url (or to any mirror of it, e.g. https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/).",
-    licence: "Timings CC BY 4.0 (credit: Quran Timings Library, Melissa Wiederrecht). Audio not included.",
+    licence: "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
+    credit: CREDIT,
     updated: changes.length ? TODAY : prevIndex.updated || TODAY,
     source_commit: srcCommit,
     counts: {

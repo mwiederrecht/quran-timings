@@ -25,7 +25,7 @@
  },
  "licence": {
   "timings": "CC-BY-4.0",
-  "credit": "Quran Timings Library by Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
   "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
  },
  "coverage": {
@@ -144,7 +144,7 @@
   "complete": false
  },
  "stats": {
-  "words_timed": 73404,
+  "words_timed": 73403,
   "audio_hours": 25.62
  },
  "quality": {
@@ -175,7 +175,7 @@
   "aligner": "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
   "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
-  "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e"
+  "source_commit": "f3a839a9b5966da9aef7a12659b1261dd3e41078"
  },
  "version": "1.0.0",
  "updated": "2026-12-21",
@@ -184,7 +184,7 @@
    "version": "1.0.0",
    "date": "2026-12-21",
    "changes": "First published: 109 surahs.",
-   "source_commit": "02d691d"
+   "source_commit": "f3a839a"
   }
  ],
  "surahs": [
@@ -216,12 +216,12 @@
     "format": "mp3"
    },
    "ayahs": 286,
-   "words": 6117,
+   "words": 6116,
    "fit_median": 0.054,
    "flags": [
     "10 stretch(es) of speech not in the text"
    ],
-   "hash": "dc4fb636eb239ebf",
+   "hash": "81f0c9827f06906a",
    "version": "1.0.0"
   },
   {

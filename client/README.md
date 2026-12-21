@@ -7,6 +7,8 @@ Word-by-word and ayah timings for whole-surah Quran recitations: a tiny typed cl
 npm install quran-timings
 ```
 
+(Being published to npm; until then build it from this folder: `npm install && npm run build`.)
+
 ```ts
 import { createClient, syncAudio } from "quran-timings";
 
@@ -37,7 +39,7 @@ await qt.getRecording("badr-turki-r1");       // source, licence, quality, chang
 await qt.getSurahTimings("badr-turki-r1", 2); // one surah
 await qt.getAyahTimings("badr-turki-r1", 2, 255);
 await qt.getSurahCoverage(18);                // which recordings have Al-Kahf
-await qt.lookup({ mp3quranMoshaf: 254 });     // -> "badr-turki-r1" (or qfRecitation, qulRecitation, audioUrl)
+await qt.lookup({ mp3quranMoshaf: 254 });     // -> "badr-turki-r1" (or { audioUrl })
 ```
 
 Errors are `TimingsError` (with `.status` 404 when something is not in the library).
@@ -98,5 +100,6 @@ The timings fit one exact file. `verifyAudio(t, arrayBuffer)` checks a file's SH
 
 ## Licence
 
-Code MIT. The timings the client fetches are CC BY 4.0: credit "Quran Timings Library, Melissa
-Wiederrecht (quran.software/timings)". Audio belongs to its publishers and is not included.
+Code MIT. The timings the client fetches are CC BY 4.0: credit them as in the exported `CREDIT`
+constant, "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0".
+Audio belongs to its publishers and is not included.

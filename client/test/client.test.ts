@@ -67,7 +67,7 @@ describe("Tanzil word split matches the timings' word numbering", () => {
     expect(Object.values(text).reduce((a, s) => a + Object.keys(s).length, 0)).toBe(6236);
   });
   it("every word position in a full recording exists in the text, and every text word is timed", () => {
-    let bad: string[] = [];
+    const bad: string[] = [];
     for (let n = 1; n <= 114; n++) {
       const t: SurahTimings = load(`recordings/${rec}/surahs/${n}.json`);
       for (const a of t.ayahs) {
@@ -76,8 +76,6 @@ describe("Tanzil word split matches the timings' word numbering", () => {
         if (Math.max(...pos) > want || pos.size < want) bad.push(`${n}:${a.ayah} timed ${pos.size} text ${want}`);
       }
     }
-    // 2:181: QF's word list counts the ayah number as a 14th word, which is never timed
-    bad = bad.filter((b) => !b.startsWith("2:181 "));
     expect(bad).toEqual([]);
   }, 60_000);
 });
@@ -100,6 +98,11 @@ describe("exports", () => {
     const l = toLRC(s112).trim().split("\n");
     expect(l.filter((x) => /^\[\d\d:\d\d\.\d\d\]/.test(x)).length).toBe(4);
     expect(l[2]).toMatch(/<\d\d:\d\d\.\d\d>/);
+  });
+  it("cue ids are unique even when the reciter repeats words", () => {
+    const t: SurahTimings = load(`recordings/${rec}/surahs/36.json`);
+    const ids = toVTT(t).split("\n\n").slice(2).map((c) => c.split("\n")[0]);
+    expect(new Set(ids).size).toBe(ids.length);
   });
   it("QF shape and Tanzil", () => {
     const q = toQF(s112);

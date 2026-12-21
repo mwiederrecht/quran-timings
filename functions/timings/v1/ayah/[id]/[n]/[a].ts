@@ -9,7 +9,8 @@ type Ctx = { request: Request; env: Env; params: { id: string; n: string; a: str
 const headers = { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "public, max-age=3600", "x-content-type-options": "nosniff" };
 const notFound = (msg: string) => new Response(JSON.stringify({ error: msg }), { status: 404, headers });
 
-export const onRequestGet = async ({ request, env, params }: Ctx) => {
+export const onRequest = async ({ request, env, params }: Ctx) => {
+  if (request.method !== "GET" && request.method !== "HEAD") return new Response(null, { status: 405, headers: { allow: "GET, HEAD" } });
   const { id, n } = params;
   const m = params.a.match(/^(\d{1,3})\.json$/);
   if (!/^[a-z0-9-]+$/.test(id) || !/^\d{1,3}$/.test(n) || !m) return notFound("use ayah/{recording}/{surah}/{ayah}.json");

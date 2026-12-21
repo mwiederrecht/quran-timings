@@ -11,7 +11,7 @@ interface Env { ASSETS: { fetch: (r: Request | string) => Promise<Response> } }
 type Ctx = { request: Request; env: Env; params: { id: string; n: string; name: string } };
 
 let TEXT: Record<number, Record<number, string[]>> | null = null;
-const TANZIL_NOTE = "Quran text: Tanzil Uthmani, tanzil.net, CC BY 3.0 (verbatim).";
+const TANZIL_NOTE = "Quran text: Tanzil Project Uthmani text, tanzil.net, CC BY 3.0.";
 
 const headers = (type: string) => ({
   "content-type": type,
@@ -21,7 +21,8 @@ const headers = (type: string) => ({
 });
 const notFound = (msg: string) => new Response(JSON.stringify({ error: msg }), { status: 404, headers: headers("application/json; charset=utf-8") });
 
-export const onRequestGet = async ({ request, env, params }: Ctx) => {
+export const onRequest = async ({ request, env, params }: Ctx) => {
+  if (request.method !== "GET" && request.method !== "HEAD") return new Response(null, { status: 405, headers: { allow: "GET, HEAD" } });
   const { id, n } = params;
   const rest = params.name;
   if (!/^[a-z0-9-]+$/.test(id) || !/^\d{1,3}$/.test(n)) return notFound("bad id or surah");

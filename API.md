@@ -5,7 +5,7 @@ Base URL: **`https://quran.software/timings/v1/`**
 The API is a set of static JSON files, plus a few small functions that cut and convert
 them. There is no key, no sign-up, no rate limit and no cookies. Every response carries
 `Access-Control-Allow-Origin: *`, so you can call it from a browser, a mobile app or a server.
-Data changes at most once a day; responses are cached for an hour.
+Data changes at most a few times a day; every response, static or generated, may be cached for an hour (`Cache-Control: public, max-age=3600`).
 
 The same `v1/` files sit in the public GitHub repository, so any mirror of the repository
 serves the same API. jsDelivr is one:
@@ -29,13 +29,14 @@ mirror; the generated endpoints (marked *generated* below) are on quran.software
 | Tanzil timing file (one ayah start per line) | `export/{id}/{n}/tanzil.txt` | generated |
 | A whole recording in one file, for offline use | `recordings/{id}/bundle.json` | quran.software only |
 | Which recordings cover surah n | `surahs/{n}.json` | |
-| Find a recording from an mp3quran.net moshaf id, a QF or QUL recitation id, or an audio URL | `lookup.json` | |
+| Find a recording from an mp3quran.net moshaf id or an audio URL | `lookup.json` | |
 
 `{id}` is a recording id from `recordings.json`, such as `badr-turki-r1`. `{n}` is the surah
 number (1-114) and `{a}` the ayah number, without leading zeros.
 
-Subtitles show the Arabic words by default, from the Tanzil Uthmani text (credited in each
-file). Add `?text=keys` for verse keys instead (`112:1:3`).
+Subtitles show the Arabic words by default, from the Tanzil Uthmani text. Add `?text=keys` for
+verse keys instead (`112:1:3`). The VTT and LRC files carry the credit lines in a comment; SRT has
+no comment syntax, so put the credit (below) in your video's description.
 
 Bulk downloads (a zip per recording with JSON and CSV, and one zip with everything) are on the
 [GitHub releases page](https://github.com/mwiederrecht/quran-timings/releases/latest).
@@ -75,14 +76,18 @@ Bulk downloads (a zip per recording with JSON and CSV, and one zip with everythi
   of the same recitation (a different bitrate, a trimmed copy, a different site's file)
   will be off by a few hundred ms or more. Play `audio.url` itself, or check your copy's
   SHA-256 (`verifyAudio()` in the npm package does this).
-- `words` is `[position, start, end]`, in time order. If the reciter repeats a word inside
-  the ayah's main reading, that word has more than one segment.
-- `preamble`: the isti'adha and basmala before ayah 1, when recited. For every surah except
-  Al-Fatihah the basmala is here, not in ayah 1. In Al-Fatihah the basmala is ayah 1.
-- `repeats`: places where the reciter goes back over words he has already read (waqf and
-  ibtida'). Each pass is `{start, end, words: [[ayah, position, start, end], ...]}`. Each
-  ayah in `ayahs` keeps one span, its furthest-forward reading. A highlighter that follows
-  the reciter back should merge these in (the npm package's `words()` and `wordAt()` do).
+- `words` is `[position, start, end]`, in time order. When the reciter goes back inside an ayah
+  and reads some words again, the positions go back too (for example 5, 6, 7, 5, 6, 7, 8), so a
+  repeated word has more than one segment. A karaoke highlighter just follows the segments in order;
+  the word-level subtitles show the repeated words again, as he says them.
+- `preamble`: the isti'adha and basmala before ayah 1. For every surah except Al-Fatihah the
+  basmala is here, not in ayah 1; in Al-Fatihah the basmala is ayah 1. Empty when the file starts
+  straight at ayah 1 (some publishers cut the basmala off) or the aligner did not find one.
+- `repeats`: the less common case where the reciter goes back across an ayah boundary (ends
+  ayah 5, then starts again from the middle of ayah 4). Each pass is
+  `{start, end, words: [[ayah, position, start, end], ...]}`, and each ayah in `ayahs` keeps one
+  span, its furthest-forward reading. Usually empty. A highlighter that follows the reciter back
+  should merge these words in by time (the npm package's `words()` and `wordAt()` do).
 - `flags`: why the automatic checks say a person should listen to this surah (for example
   "3 stretch(es) of speech not in the text"). Empty when nothing was flagged. Flagged surahs
   are still usable; the flag says where to look.
@@ -99,15 +104,54 @@ The library ships no Quran text. To show words, use any text with that word spli
 Tanzil Uthmani text (`https://quran.software/timings/text/quran-uthmani.txt`, verbatim, CC BY
 3.0, tanzil.net) splits the same way in 6,232 of 6,236 ayahs; `tanzilWords()` in the npm
 package handles the other four (2:181, 8:6, 13:37, 37:130, where one QF word is two Tanzil
-tokens) and removes the basmala Tanzil prints at the start of ayah 1. QF's word list counts
-2:181's ayah number as a 14th word; it is never timed.
+tokens) and removes the basmala Tanzil prints at the start of ayah 1.
+
+**Without the npm package** (Swift, Kotlin, Dart, Python), the rule to number Tanzil's words is:
+
+1. Read lines `surah|ayah|text` (skip the `#` notice at the end).
+2. Split `text` on spaces. A token with no letter in it (a pause mark such as `ۖ` or `ۚ`) belongs
+   to the word before it: append it to that word.
+3. For ayah 1 of every surah except 1 and 9, drop the first four words (Tanzil's basmala).
+4. In 2:181, 8:6, 13:37 and 37:130, join word *p* and word *p+1* (with a space), where *p* is 3, 4,
+   8 and 3 respectively. Now word *k* (1-based) is position *k* in the timings.
+
+```dart
+List<String> words(int surah, int ayah, String text) {
+  final out = <String>[];
+  for (final t in text.trim().split(RegExp(r'\s+'))) {
+    if (out.isEmpty || RegExp(r'\p{L}', unicode: true).hasMatch(t)) out.add(t); else out[out.length - 1] += ' $t';
+  }
+  var w = (ayah == 1 && surah != 1 && surah != 9) ? out.sublist(4) : out;
+  const merge = {'2:181': 3, '8:6': 4, '13:37': 8, '37:130': 3};
+  final p = merge['$surah:$ayah'];
+  if (p != null) w.replaceRange(p - 1, p + 1, ['${w[p - 1]} ${w[p]}']);
+  return w;
+}
+```
+
+In 2:181 the Quran Foundation word list also counts the ayah number (١٨١) as a 14th word. The
+library drops it, so 2:181 has 13 timed words.
+
+## Credit
+
+CC BY 4.0 asks you to credit the timings wherever you use them (an app's credits or about
+screen, a video's description, a paper):
+
+```
+Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0
+```
+
+The same line is in `index.json` and each recording's `licence.credit`. The audio is not covered
+by this licence: it belongs to its publisher, and you play it from the publisher under their terms.
 
 ## A recording
 
 `GET recordings/{id}.json` gives everything about one recording:
 
 - `reciter`: `{id, name_en, name_ar}`. A reciter can have more than one recording.
-- `riwayah` (`hafs` for now), `style` (`murattal`, `mujawwad`, `muallim`).
+- `riwayah`: `{id, name_en, name_ar}`, `id` is `hafs` for every recording so far. `style`:
+  `murattal`, `mujawwad` or `muallim`.
+- `stats`: `words_timed` and `audio_hours`.
 - `source`: who publishes the audio, the folder the files come from, and cross-references:
   `mp3quran.reciter_id` / `moshaf_id`, `qf_recitation_id`, `qul_recitation_id`.
 - `licence`: the timings' licence and credit line, and a note that the audio is not ours.
@@ -128,7 +172,6 @@ tokens) and removes the basmala Tanzil prints at the start of ayah 1. QF's word 
 ```json
 {
   "mp3quran_moshaf": { "254": "badr-turki-r1" },
-  "mp3quran_reciter": { "254": ["badr-turki-r1"] },
   "qf_recitation": {},
   "qul_recitation": {},
   "audio_base": { "https://cdn.mp3quran.net/audio/badr-turki/r1/": "badr-turki-r1" }
@@ -136,13 +179,15 @@ tokens) and removes the basmala Tanzil prints at the start of ayah 1. QF's word 
 ```
 
 If you play mp3quran.net audio, the moshaf id from their API (`/api/v3/reciters`,
-`moshaf[].id`) finds the recording. Otherwise match the start of your audio URL against
+`moshaf[].id`) finds the recording; use the moshaf id, not the reciter id, because one reciter
+can have recordings in different riwayat. Otherwise match the start of your audio URL against
 `audio_base`. Then compare the file hash: a match on the folder is not proof that the files
-are the same.
+are the same. `qf_recitation` and `qul_recitation` are empty for now: recordings timed on
+quran.com's audio are not in the library yet.
 
 ## Errors and versions
 
-A missing recording, surah or ayah is a 404. Fields are only ever added within `v1`; a field
+A missing recording, surah or ayah is a 404 with a small JSON body (`{"error": ...}`). Fields are only ever added within `v1`; a field
 that changes meaning or goes away means `v2`, and `v1` stays up. Recordings are only withdrawn
 when a problem is found, and the changelog says why.
 

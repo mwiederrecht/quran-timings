@@ -2,16 +2,17 @@
  "name": "Quran Timings Library",
  "api": "v1",
  "docs": "https://quran.software/timings",
- "base_url": "https://quran.software/timings",
+ "base_url": "https://quran.software/timings/v1/",
  "note": "Every url in this API is relative to base_url (or to any mirror of it, e.g. https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/).",
- "licence": "Timings CC BY 4.0 (credit: Quran Timings Library, Melissa Wiederrecht). Audio not included.",
+ "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
+ "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
  "updated": "2026-12-21",
- "source_commit": "02d691d5218fbeb89b3d2fb5e17ea082591df56e",
+ "source_commit": "f3a839a9b5966da9aef7a12659b1261dd3e41078",
  "counts": {
   "recordings": 23,
   "reciters": 22,
   "surah_files": 2557,
-  "words_timed": 1692693,
+  "words_timed": 1692671,
   "audio_hours": 581.6
  },
  "endpoints": {
@@ -102,7 +103,7 @@
    "updated": "2026-12-21"
   },
   {
-   "id": "muhammad-al-luhaidan",
+   "id": "muhammad-luhaidan-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
   },

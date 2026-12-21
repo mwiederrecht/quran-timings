@@ -54,6 +54,7 @@ function inline(s) {
   return esc(s)
     .replace(/`([^`]+)`/g, (_, c) => `<code>${c}</code>`)
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[\s(|])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>")
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 }
 function md(src) {
@@ -87,11 +88,18 @@ function md(src) {
         i++;
       }
       out.push(`<ul>${items.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>`);
+    } else if (/^\d+\. /.test(l)) {
+      const items = [];
+      while (i < lines.length && (/^\d+\. /.test(lines[i]) || (/^\s{2,}\S/.test(lines[i]) && items.length))) {
+        if (/^\d+\. /.test(lines[i])) items.push(lines[i].replace(/^\d+\. /, "")); else items[items.length - 1] += " " + lines[i].trim();
+        i++;
+      }
+      out.push(`<ol>${items.map((x) => `<li>${inline(x)}</li>`).join("")}</ol>`);
     } else if (!l.trim()) {
       i++;
     } else {
       const buf = [];
-      while (i < lines.length && lines[i].trim() && !/^(#|\||```|\s*- )/.test(lines[i])) buf.push(lines[i++]);
+      while (i < lines.length && lines[i].trim() && !/^(#|\||```|\s*- |\d+\. )/.test(lines[i])) buf.push(lines[i++]);
       out.push(`<p>${inline(buf.join(" "))}</p>`);
     }
   }
@@ -189,8 +197,8 @@ write("index.html", page({
 <p>The geometry behind qurtuba.art as a code library: construct, tile and export Islamic geometric patterns (SVG) from their rules.</p>
 </section>
 <section class="card" aria-labelledby="c-census">
-<h3 id="c-census">Tajweed census data <span class="tag plan">planned</span></h3>
-<p>Every tajweed rule occurrence in the Quran, as open data: counts and positions for each rule, under each way of stopping, from ghunna.</p>
+<h3 id="c-census">Islamic pattern census <span class="tag plan">planned</span></h3>
+<p>Every known historic geometric pattern, with the building it is found in and its sources, as open data.</p>
 </section>
 </div>
 
@@ -238,7 +246,7 @@ write("ar/index.html", page({
 <h2>قريبًا</h2>
 <div class="cards">
 <section class="card"><h3>مكتبة أنماط قرطبة <span class="tag plan">قيد الإعداد</span></h3><p>هندسة قرطبة مكتبةً برمجية: إنشاء الزخارف الهندسية الإسلامية وتكرارها وتصديرها (SVG) من قواعدها.</p></section>
-<section class="card"><h3>إحصاء أحكام التجويد <span class="tag plan">قيد الإعداد</span></h3><p>كل موضع لكل حكم من أحكام التجويد في القرآن الكريم بيانات مفتوحة، مع اختلافها بالوقف والوصل.</p></section>
+<section class="card"><h3>إحصاء الزخارف الإسلامية <span class="tag plan">قيد الإعداد</span></h3><p>كل زخرفة هندسية تاريخية معروفة، مع المبنى الذي توجد فيه ومصادرها، بيانات مفتوحة.</p></section>
 </div>
 
 <h2>استخدمها بحرية</h2>
@@ -289,6 +297,7 @@ write("timings/index.html", page({
 <p>You get the publisher's audio URL (with size and SHA-256) and, for each ayah, <code>[word, start_ms, end_ms]</code> for every word. Play that exact audio URL and highlight word <code>w</code> of ayah <code>a</code> while <code>start &lt;= t &lt; end</code>. The full list of recordings is <a href="/timings/v1/recordings.json"><code>recordings.json</code></a>.</p>
 <h3>JavaScript / TypeScript</h3>
 <pre><code>npm install quran-timings</code></pre>
+<p class="small muted">The npm package is being published; until it is, use the JSON directly (above) or build it from <a href="${GH}/tree/main/client">client/</a>.</p>
 <pre><code>import { createClient, syncAudio } from "quran-timings";
 
 const qt = createClient();
@@ -300,7 +309,7 @@ syncAudio(audio, t, (word, prev) =&gt; {
   word &amp;&amp; document.getElementById(\`w-\${word.ayah}-\${word.word}\`)?.classList.add("on");
 });
 audio.play();</code></pre>
-<p>Also in the package: <code>wordAt(t, ms)</code>, <code>ayahAt(t, ms)</code>, <code>span(t, {ayah})</code> for repeat-this-ayah loops, <code>toVTT</code> / <code>toSRT</code> / <code>toLRC</code>, <code>verifyAudio()</code>, <code>lookup()</code> by mp3quran.net or quran.com ids, and offline bundles. Typed, ESM and CommonJS, no dependencies. Works in browsers, Node 18+, Deno, Bun and React Native.</p>
+<p>Also in the package: <code>wordAt(t, ms)</code>, <code>ayahAt(t, ms)</code>, <code>span(t, {ayah})</code> for repeat-this-ayah loops, <code>toVTT</code> / <code>toSRT</code> / <code>toLRC</code>, <code>verifyAudio()</code>, <code>lookup()</code> by mp3quran.net moshaf id or audio URL, and offline bundles. Typed, ESM and CommonJS, no dependencies. Works in browsers, Node 18+, Deno, Bun and React Native.</p>
 <h3>Swift, Kotlin, Dart, Python</h3>
 <p>There is nothing to install: it is plain JSON over HTTPS with open CORS. Fetch the surah file, decode <code>ayahs[].words</code> as arrays of three integers, and binary-search the start times against your player's position. To ship it inside an app, download <code>recordings/{id}/bundle.json</code> (one recording, every surah) or a zip from the <a href="${GH}/releases/latest">releases page</a>.</p>
 <h3>Video, reels and subtitles</h3>
@@ -309,12 +318,12 @@ audio.play();</code></pre>
 <p><code>export/{id}/{n}/qf.json</code> returns the same <code>audio_file.verse_timings[].segments</code> shape as the Quran Foundation API, and the word numbering is the same, so your player code reads it unchanged.</p>
 
 <h2 id="quality">How the timings are made, and how good they are</h2>
-<p><strong>These timings are machine-aligned, not hand-marked.</strong> Each recording is aligned with <a href="https://github.com/mwiederrecht/quran-align-anything">quran-align-anything</a>, an open CTC forced aligner built on the wav2vec2 Arabic speech model <code>jonatasgrosman/wav2vec2-large-xlsr-53-arabic</code>. It finds the isti'adha and basmala, follows the reciter when he goes back over words, and puts ayah boundaries in the pauses.</p>
+<p><strong>These timings are machine-aligned, not hand-marked.</strong> Each recording is aligned with quran-align-anything, a CTC forced aligner built on the wav2vec2 Arabic speech model <code>jonatasgrosman/wav2vec2-large-xlsr-53-arabic</code>. It finds the isti'adha and basmala, follows the reciter when he goes back over words, and puts ayah boundaries in the pauses.</p>
 <p>Measured on held-out recordings never used for tuning (5 surahs by 4 reciters, 5,160 words, compared with the Quran Foundation's own timings): <strong>median word-start error 51-54 ms</strong>, 74-77% of words within 100 ms. For comparison, another open dataset scored 96 ms median on the same files.</p>
 <p>Every recording passes an automatic quality gate before it is published (unexplained speech, missing audio, poor fit, ayah ends in pauses); recordings that fail are not published. Surahs the checks want a person to listen to carry <code>flags</code>. No recording has yet been checked by a person listening end to end. If you hear a word lit at the wrong time, please <a href="${GH}/issues">open an issue</a> with the recording, surah and ayah.</p>
 
 <h2 id="licence">Licence, credits and how to cite</h2>
-<p><strong>Timings: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> Use them in free or paid apps, change them, redistribute them; credit "Quran Timings Library, Melissa Wiederrecht (quran.software/timings)". Code (npm client, scripts): MIT.</p>
+<p><strong>Timings: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> Use them in free or paid apps, change them, redistribute them; credit "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0" (in your app's credits, or a video's description). Code (npm client, scripts): MIT.</p>
 <p><strong>Audio is not ours and is not included.</strong> Each recording belongs to its publisher (${sources.map(esc).join(", ")}). We link to the publisher's own files and never copy them; when you play or download audio, you do so from the publisher under their terms. Reciters' names are shown to say whose recitation it is, not to suggest that they endorse this library.</p>
 <p><strong>Quran text</strong> in the demo and subtitles: <a href="https://tanzil.net">Tanzil Project</a> Uthmani text, CC BY 3.0, used verbatim (<a href="/timings/text/quran-uthmani.txt">file with its notice</a>). Word numbering: Quran Foundation (quran.com) word positions. Fonts: Amiri Quran and Cairo (SIL Open Font License), served from this site.</p>
 <p>Cite as:</p>
@@ -367,6 +376,7 @@ ${rows}
 }));
 
 // ------------------------------------------------------------------ 404, favicon, robots, sitemap, headers, routes
+write("timings/v1/404.html", JSON.stringify({ error: "not found", docs: SITE + "/timings/api/" }) + "\n");
 write("404.html", page({ path: "/404", title: "Not found: quran.software", description: "Page not found.", body: `<h1>Not found</h1><p>That page or file is not here. Try the <a href="/timings/">Timings Library</a> or the <a href="/">home page</a>.</p>` }));
 write("favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0f5c4a"/><path d="M16 6l2.6 6.3L25 13l-4.9 4.3L21.6 24 16 20.6 10.4 24l1.5-6.7L7 13l6.4-.7z" fill="#fff"/></svg>`);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /timings/v1/\nSitemap: ${SITE}/sitemap.xml\n`);

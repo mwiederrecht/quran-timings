@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-21 (source 02d691d)
+## 2026-12-21 (source f3a839a)
 
 - abdulaziz-turki-r1 1.0.0: First published: 114 surahs.
 - abdulbari-muhammad-r1 1.0.0: First published: 114 surahs.
@@ -17,7 +17,7 @@
 - islam-sobhi-r1 1.0.0: First published: 109 surahs.
 - jamal-abdullah-r1 1.0.0: First published: 114 surahs.
 - khalid-abdulkafi-r1 1.0.0: First published: 114 surahs.
-- muhammad-al-luhaidan 1.0.0: First published: 114 surahs.
+- muhammad-luhaidan-r1 1.0.0: First published: 114 surahs.
 - mukhtar-haj-r1 1.0.0: First published: 114 surahs.
 - saber-abdulhakam-r1 1.0.0: First published: 114 surahs.
 - saber-abdulhakam-r2 1.0.0: First published: 114 surahs.

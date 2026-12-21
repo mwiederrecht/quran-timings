@@ -28,7 +28,7 @@
       "style": "Murattal",
       "server": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/",
       "mp3quran_reciter_id": "107",
-      "moshaf_id": "",
+      "moshaf_id": "107",
       "qf_match": "",
       "qul_match": "",
       "gate": {
@@ -83,6 +83,11 @@
     "qf9-minshawi-murattal": "minshawi",
     "qf3-sudais": "sudais",
     "qf10-shuraym": "shuraym",
-    "qf4-shatri": "shatri"
+    "qf4-shatri": "shatri",
+    "muhammad-luhaidan-r1": "muhammad-luhaidan"
+  },
+  "ids": {
+    "_about": "public id for a source slug, where the source slug does not follow the <reciter>-r<N> pattern",
+    "muhammad-al-luhaidan": "muhammad-luhaidan-r1"
   }
 }

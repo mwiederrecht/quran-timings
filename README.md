@@ -30,7 +30,7 @@ GET https://quran.software/timings/v1/recordings/badr-turki-r1/surahs/1.json
   "recording": "badr-turki-r1",
   "surah": 1,
   "audio": { "url": "https://cdn.mp3quran.net/audio/badr-turki/r1/001.mp3", "bytes": …, "sha256": "…", "duration_ms": … },
-  "preamble": [{ "type": "istiadha", "start": …, "end": … }],
+  "preamble": [],                       // isti'adha / basmala before ayah 1, when present
   "ayahs": [{ "ayah": 1, "start": …, "end": …, "words": [[1, …, …], [2, …, …], [3, …, …], [4, …, …]] }, …],
   "repeats": [],
   "flags": []
@@ -45,6 +45,9 @@ JavaScript / TypeScript:
 ```sh
 npm install quran-timings
 ```
+
+(The npm package is being published. Until then, use the JSON directly as above, or build the
+package from [`client/`](client/).)
 
 ```ts
 import { createClient, syncAudio, wordAt, toVTT } from "quran-timings";
@@ -89,7 +92,7 @@ Video and reels: every surah has subtitle files with the Arabic words,
 | `export/{id}/{n}/qf.json`, `tanzil.txt` | Quran Foundation shape, Tanzil timing file |
 | `recordings/{id}/bundle.json` | the whole recording, for offline use |
 | `surahs/{n}.json` | which recordings cover surah n |
-| `lookup.json` | from mp3quran.net moshaf id, quran.com / QUL recitation id, or audio URL to our id |
+| `lookup.json` | from an mp3quran.net moshaf id or an audio URL to our id |
 
 Data format, word numbering, versioning and the reasons for each choice: **[API.md](API.md)**.
 The static files are also in this repository under [`v1/`](v1/), so
@@ -98,9 +101,10 @@ The static files are also in this repository under [`v1/`](v1/), so
 ## How the timings are made, and how good they are
 
 **Machine-aligned, not hand-marked.** Each recording is aligned with
-[quran-align-anything](https://github.com/mwiederrecht/quran-align-anything) 0.3.0, a CTC forced aligner on
+quran-align-anything 0.3.0, a CTC forced aligner on
 the wav2vec2 Arabic model `jonatasgrosman/wav2vec2-large-xlsr-53-arabic`. It finds the isti'adha and
-basmala, follows the reciter back over repeated words, and places ayah boundaries in the pauses.
+basmala, follows the reciter back over repeated words (inside an ayah, positions in `words` go back,
+e.g. 5, 6, 7, 5, 6, 7, 8), and places ayah boundaries in the pauses.
 
 Held-out test (5 surahs × 4 reciters, 5,160 words, never used for tuning, compared with the Quran
 Foundation's own timings): **median word-start error 51-54 ms**, 74-77% of words within 100 ms; ayah
@@ -116,8 +120,8 @@ a person listening.** If a word lights at the wrong time, please
 
 ## Licence and credits
 
-- **Timings** (everything under `v1/`): [CC BY 4.0](LICENSE-DATA.txt). Credit:
-  "Quran Timings Library, Melissa Wiederrecht (quran.software/timings)".
+- **Timings** (everything under `v1/`): [CC BY 4.0](LICENSE-DATA.txt). Credit, in your app's credits
+  or a video's description: "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0".
 - **Code** (client, scripts, functions): [MIT](LICENSE).
 - **Audio is not included and is not ours.** Each recording belongs to its publisher (currently
   [mp3quran.net](https://mp3quran.net)); this library links to the publisher's own files. Reciters'

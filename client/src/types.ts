@@ -17,7 +17,8 @@ export interface AyahTiming {
   ayah: number;
   start: number;
   end: number;
-  /** In time order. A word the reciter repeats has more than one segment. */
+  /** In time order. When the reciter goes back inside the ayah, positions go back too
+   * (e.g. 5, 6, 7, 5, 6, 7, 8): the repeated words have more than one segment. */
   words: WordSegment[];
 }
 
@@ -129,7 +130,6 @@ export interface Index {
 
 export interface Lookup {
   mp3quran_moshaf: Record<string, string>;
-  mp3quran_reciter: Record<string, string[]>;
   qf_recitation: Record<string, string>;
   qul_recitation: Record<string, string>;
   audio_base: Record<string, string>;

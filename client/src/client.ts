@@ -20,7 +20,8 @@ export interface LookupQuery {
   qfRecitation?: number;
   /** QUL (qul.tarteel.ai) recitation id */
   qulRecitation?: number;
-  /** an audio file URL you already play: matched against each recording's audio folder */
+  /** an audio file URL you already play: matched against each recording's audio folder.
+   * A match means "same folder"; compare the file's SHA-256 (verifyAudio) to be sure. */
   audioUrl?: string;
 }
 

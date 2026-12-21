@@ -185,14 +185,14 @@
    "flags": 1
   },
   {
-   "recording": "muhammad-al-luhaidan",
+   "recording": "muhammad-luhaidan-r1",
    "reciter": {
     "id": "muhammad-luhaidan",
     "name_en": "Muhammad Al-Luhaidan",
     "name_ar": "محمد اللحيدان"
    },
    "style": "murattal",
-   "url": "recordings/muhammad-al-luhaidan/surahs/46.json",
+   "url": "recordings/muhammad-luhaidan-r1/surahs/46.json",
    "audio": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/046.mp3",
    "duration_ms": 720823,
    "flags": 0

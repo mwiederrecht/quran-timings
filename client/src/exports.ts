@@ -16,6 +16,9 @@ export interface ExportOptions {
   repeats?: boolean;
 }
 
+/** The attribution CC BY 4.0 asks for. Keep it with the timings (in a file, a video description, an app's credits). */
+export const CREDIT = "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0";
+
 const pad = (n: number, w = 2) => String(n).padStart(w, "0");
 function clock(ms: number, sep: "." | ",") {
   ms = Math.max(0, Math.round(ms));
@@ -26,15 +29,20 @@ function clock(ms: number, sep: "." | ",") {
 function cues(t: SurahTimings, o: ExportOptions) {
   const text: CueText = o.text || ((a, w) => (w ? `${t.surah}:${a}:${w}` : `${t.surah}:${a}`));
   if (o.level === "ayah") return t.ayahs.map((a) => ({ start: a.start, end: a.end, text: text(a.ayah), id: `${t.surah}:${a.ayah}` }));
-  return words(t, { repeats: o.repeats !== false }).map((w) => ({
-    start: w.start, end: w.end, text: text(w.ayah, w.word), id: `${t.surah}:${w.ayah}:${w.word}${w.repeat ? "r" : ""}`,
-  }));
+  const seen = new Map<string, number>();
+  return words(t, { repeats: o.repeats !== false }).map((w) => {
+    // a word the reciter says again gets "#2", "#3"... so cue ids stay unique
+    const key = `${t.surah}:${w.ayah}:${w.word}`;
+    const k = (seen.get(key) || 0) + 1;
+    seen.set(key, k);
+    return { start: w.start, end: w.end, text: text(w.ayah, w.word), id: k > 1 ? `${key}#${k}` : key };
+  });
 }
 
 /** WebVTT, for <track>, video players and editors. Cue ids are verse keys ("112:1:3"). */
 export function toVTT(t: SurahTimings, o: ExportOptions = {}): string {
   const body = cues(t, o).map((c) => `${c.id}\n${clock(c.start, ".")} --> ${clock(c.end, ".")}\n${c.text}`).join("\n\n");
-  return `WEBVTT\n\nNOTE Quran Timings Library, recording ${t.recording}, surah ${t.surah}, version ${t.version}. Timings CC BY 4.0. Audio: ${t.audio.url}\n\n${body}\n`;
+  return `WEBVTT\n\nNOTE Timings: ${CREDIT}. Recording ${t.recording}, surah ${t.surah}, version ${t.version}. Audio (not included, belongs to its publisher): ${t.audio.url}\n\n${body}\n`;
 }
 
 /** SubRip (.srt), for most video editors. */
@@ -50,7 +58,7 @@ export function toLRC(t: SurahTimings, o: Omit<ExportOptions, "level"> = {}): st
     return `${pad(Math.floor(cs / 6000))}:${pad(Math.floor(cs / 100) % 60)}.${pad(cs % 100)}`;
   };
   const lines = t.ayahs.map((a) => `[${tag(a.start)}]` + a.words.map((w) => `<${tag(w[1])}>${text(a.ayah, w[0])}`).join(" ") + `<${tag(a.end)}>`);
-  return [`[ti:Surah ${t.surah}]`, `[re:Quran Timings Library ${t.recording} ${t.version}]`, ...lines].join("\n") + "\n";
+  return [`[ti:Surah ${t.surah}]`, `[re:${CREDIT}]`, `[ve:${t.recording} ${t.version}]`, ...lines].join("\n") + "\n";
 }
 
 /**
