@@ -9,3 +9,7 @@ Her own words, verbatim and dated. Everything else in this repository is the AI'
 ## 21 Dec 2026, 16:55 UTC (after buying quran.software and qurantimings.com)
 
 "All three done.  Make me SO proud.  We are trying to plant our flag here ;)"
+
+## 21 Dec 2026, 17:27 UTC (on Quran Foundation's terms; option B)
+
+"B - no accuracy numbers.  Its just OUR timings, khalas.  NO need to freak out about it."

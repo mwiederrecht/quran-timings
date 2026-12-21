@@ -317,9 +317,8 @@ audio.play();</code></pre>
 <h3>Already using quran.com's timings?</h3>
 <p><code>export/{id}/{n}/qf.json</code> returns the same <code>audio_file.verse_timings[].segments</code> shape as the Quran Foundation API, and the word numbering is the same, so your player code reads it unchanged.</p>
 
-<h2 id="quality">How the timings are made, and how good they are</h2>
-<p><strong>These timings are machine-aligned, not hand-marked.</strong> Each recording is aligned with quran-align-anything, a CTC forced aligner built on the wav2vec2 Arabic speech model <code>jonatasgrosman/wav2vec2-large-xlsr-53-arabic</code>. It finds the isti'adha and basmala, follows the reciter when he goes back over words, and puts ayah boundaries in the pauses.</p>
-<p>Measured on held-out recordings never used for tuning (5 surahs by 4 reciters, 5,160 words, compared with the Quran Foundation's own timings): <strong>median word-start error 51-54 ms</strong>, 74-77% of words within 100 ms. For comparison, another open dataset scored 96 ms median on the same files.</p>
+<h2 id="quality">How the timings are made</h2>
+<p><strong>These are our own timings, machine-aligned, not hand-marked.</strong> Each recording is aligned automatically by our own aligner, which uses the open wav2vec2 Arabic speech model <code>jonatasgrosman/wav2vec2-large-xlsr-53-arabic</code> (Apache-2.0). It finds the isti'adha and basmala, follows the reciter when he goes back over words, and puts ayah boundaries in the pauses.</p>
 <p>Every recording passes an automatic quality gate before it is published (unexplained speech, missing audio, poor fit, ayah ends in pauses); recordings that fail are not published. Surahs the checks want a person to listen to carry <code>flags</code>. No recording has yet been checked by a person listening end to end. If you hear a word lit at the wrong time, please <a href="${GH}/issues">open an issue</a> with the recording, surah and ayah.</p>
 
 <h2 id="licence">Licence, credits and how to cite</h2>

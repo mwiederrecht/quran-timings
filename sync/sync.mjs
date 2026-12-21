@@ -212,7 +212,7 @@ for (const slug of slugs.sort()) {
       repeats_found: g.summary.repeats_fixed_total ?? null,
     },
     method: {
-      aligner: "quran-align-anything 0.3.0 (https://github.com/mwiederrecht/quran-align-anything)",
+      aligner: "our own forced aligner (quran-align-anything 0.3.0)",
       model: "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
       word_numbering: "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
       source_commit: srcCommit,

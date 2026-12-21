@@ -98,18 +98,13 @@ Data format, word numbering, versioning and the reasons for each choice: **[API.
 The static files are also in this repository under [`v1/`](v1/), so
 `https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/` works as a mirror.
 
-## How the timings are made, and how good they are
+## How the timings are made
 
-**Machine-aligned, not hand-marked.** Each recording is aligned with
-quran-align-anything 0.3.0, a CTC forced aligner on
-the wav2vec2 Arabic model `jonatasgrosman/wav2vec2-large-xlsr-53-arabic`. It finds the isti'adha and
+**Our own timings, machine-aligned, not hand-marked.** Each recording is aligned automatically by our
+own aligner, which uses the open wav2vec2 Arabic speech model `jonatasgrosman/wav2vec2-large-xlsr-53-arabic`
+(Apache-2.0). It finds the isti'adha and
 basmala, follows the reciter back over repeated words (inside an ayah, positions in `words` go back,
 e.g. 5, 6, 7, 5, 6, 7, 8), and places ayah boundaries in the pauses.
-
-Held-out test (5 surahs × 4 reciters, 5,160 words, never used for tuning, compared with the Quran
-Foundation's own timings): **median word-start error 51-54 ms**, 74-77% of words within 100 ms; ayah
-boundaries 80-82 ms median. Another open dataset scored 96 ms median on the same files. Details are in the
-alignment repository's README.
 
 Before a recording is published it must pass an automatic quality gate: under 30 stretches of
 unexplained speech per hour, under 10% of surahs with missing audio or long gaps, under 10% fitting poorly,
