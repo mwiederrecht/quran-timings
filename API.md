@@ -168,9 +168,7 @@ machine-made inside the published word timings, checked automatically, not check
 - `words` follows the surah file's `words`, segment for segment, so a word the reciter repeats
   inside an ayah has letters for each reading. Preamble words (isti'adha, basmala) and the passes in
   `repeats` have no letters yet.
-- Checked so far on three surahs of one recording (Al-Fātiḥah, Al-Kawthar, Al-Ikhlāṣ, Badr al-Turki)
-  against a second, independent acoustic model (Meta MMS): median difference in letter start 20 ms;
-  96% of letters not marked `approx` within 100 ms of it (64% of the `approx` ones).
+- Checked automatically against a second, independent acoustic model; not yet checked by ear.
 
 To find the letter in your text: split the word into base letters (category `Lo`) and take the
 one at `index`; highlight it with its marks.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21 (source 22a6e02)
+
+- badr-turki-r1 1.1.0: letter timings (beta) added for 7 surahs.
+
 ## 2026-12-21 (source 05176ee)
 
 - fahad-kandari-r1 1.1.0: 8 surahs re-aligned (2, 6, 12, 14, 17, 18, 19, 22).

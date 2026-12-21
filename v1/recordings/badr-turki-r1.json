@@ -180,11 +180,17 @@
   "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
   "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
-  "source_commit": "05176eeaeefd341dde195807871b684ca1da99dc"
+  "source_commit": "22a6e02b93dabe36dbc771ac2393d5c914dc3704"
  },
- "version": "1.0.0",
+ "version": "1.1.0",
  "updated": "2026-12-21",
  "changelog": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-21",
+   "changes": "letter timings (beta) added for 7 surahs.",
+   "source_commit": "22a6e02"
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-21",
@@ -226,8 +232,9 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "has_letters": true,
    "hash": "8d9080ced69b622a",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 3,
@@ -536,8 +543,9 @@
    "words": 1335,
    "fit_median": 0.081,
    "flags": [],
+   "has_letters": true,
    "hash": "0a6f01ae83c0a4af",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 21,
@@ -672,8 +680,9 @@
    "words": 1430,
    "fit_median": 0.062,
    "flags": [],
+   "has_letters": true,
    "hash": "26e3ec1a023a974c",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 29,
@@ -791,8 +800,9 @@
    "words": 775,
    "fit_median": 0.062,
    "flags": [],
+   "has_letters": true,
    "hash": "c49067d622ff2d24",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 36,
@@ -1097,8 +1107,9 @@
    "words": 360,
    "fit_median": 0.098,
    "flags": [],
+   "has_letters": true,
    "hash": "5cd82ac4fd37f4ec",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 54,
@@ -1182,8 +1193,9 @@
    "words": 472,
    "fit_median": 0.06,
    "flags": [],
+   "has_letters": true,
    "hash": "7b4d408220148c1f",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 59,
@@ -1284,8 +1296,9 @@
    "words": 241,
    "fit_median": 0.038,
    "flags": [],
+   "has_letters": true,
    "hash": "39df43e9c2f4502c",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   {
    "surah": 65,
@@ -2139,5 +2152,6 @@
    "hash": "ff35a6bf39b2a3c7",
    "version": "1.0.0"
   }
- ]
+ ],
+ "has_letters": true
 }

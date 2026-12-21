@@ -145,7 +145,9 @@ function convertLetters(L, s) {
   const byAyah = new Map(L.ayahs.map((a) => [a.ayah, a]));
   const ayahs = [];
   for (const a of s.ayahs) {
-    const la = byAyah.get(a.ayah);
+    let la = byAyah.get(a.ayah);
+    // 2:181: the published words drop the source's phantom 14th word (the ayah number); drop its letters too
+    if (s.surah === 2 && a.ayah === 181 && la) la = { ...la, words: la.words.filter((w) => w.position !== 14) };
     if (!la || la.words.length !== a.words.length) return null;
     const words = [];
     for (let i = 0; i < a.words.length; i++) {
