@@ -136,7 +136,8 @@ recitations* (v1) [Data set]. https://quran.software/timings · see [CITATION.cf
   into `v1/`, bumps versions and writes [CHANGELOG.md](CHANGELOG.md). `sync/config.json` lists exclusions.
 - `scripts/build-site.mjs`: builds quran.software (hub, docs, demo, catalogue, API files) into `dist/`.
 - `scripts/release.mjs`: zips per recording (JSON + CSV) for GitHub releases.
-- `scripts/publish.ps1`: the daily job: sync, commit, push, build, deploy, release.
+- `sync/publish.py`: the scheduled job (every 6 hours): sync, commit, push, build and deploy, release zips.
+- `scripts/mac-deploy.sh`: builds the site and deploys it to Cloudflare Pages.
 - `functions/`: Cloudflare Pages Functions for the generated endpoints (ayahs, subtitles, QF shape).
 - `client/`: the npm package `quran-timings`.
 

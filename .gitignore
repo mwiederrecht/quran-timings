@@ -4,3 +4,4 @@ client/dist/
 release/
 .wrangler/
 *.log
+logs/
