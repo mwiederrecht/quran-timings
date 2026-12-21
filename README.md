@@ -120,6 +120,8 @@ a person listening.** If a word lights at the wrong time, please
 
 - **Timings** (everything under `v1/`): [CC BY 4.0](LICENSE-DATA.txt). Credit, in your app's credits
   or a video's description: "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0".
+  If your app or project has a website, please also link to [quran.software](https://quran.software): it is how
+  other developers find these tools.
 - **Code** (client, scripts, functions): [MIT](LICENSE).
 - **Audio is not included and is not ours.** Each recording belongs to its publisher (currently
   [mp3quran.net](https://mp3quran.net)); this library links to the publisher's own files. Reciters'

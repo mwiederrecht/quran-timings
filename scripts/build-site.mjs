@@ -207,7 +207,7 @@ write("index.html", page({
 </div>
 
 <h2>Use them freely</h2>
-<p>Code is MIT. Data is CC BY 4.0: use it in free or paid apps, and credit it. Recordings and Quran text belong to their publishers; we link to them and say whose they are. Questions, bugs and requests: open an issue on GitHub.</p>
+<p>Code is MIT. Data is CC BY 4.0: use it in free or paid apps, and credit it. If you use any of these, a link back to quran.software from your site or app is the kindest thanks: it helps the next developer find them. Recordings and Quran text belong to their publishers; we link to them and say whose they are. Questions, bugs and requests: open an issue on GitHub.</p>
 `,
 }));
 
@@ -258,7 +258,7 @@ write("ar/index.html", page({
 </div>
 
 <h2>استخدمها بحرية</h2>
-<p>الشيفرة برخصة MIT، والبيانات برخصة CC BY 4.0: استخدمها في التطبيقات المجانية والمدفوعة مع ذكر المصدر. التلاوات ونص القرآن ملك ناشريها؛ نربط إليها ونذكر أصحابها.</p>
+<p>الشيفرة برخصة MIT، والبيانات برخصة CC BY 4.0: استخدمها في التطبيقات المجانية والمدفوعة مع ذكر المصدر. وإن استخدمت شيئًا منها فنرجو أن تضع رابطًا إلى quran.software في موقعك أو تطبيقك، فبه يجدها غيرك من المطوّرين. التلاوات ونص القرآن ملك ناشريها؛ نربط إليها ونذكر أصحابها.</p>
 `,
 }));
 
@@ -330,7 +330,7 @@ audio.play();</code></pre>
 <p>Every recording passes an automatic quality gate before it is published (unexplained speech, missing audio, poor fit, ayah ends in pauses); recordings that fail are not published. Surahs the checks want a person to listen to carry <code>flags</code>. No recording has yet been checked by a person listening end to end. If you hear a word lit at the wrong time, please <a href="${GH}/issues">open an issue</a> with the recording, surah and ayah.</p>
 
 <h2 id="licence">Licence, credits and how to cite</h2>
-<p><strong>Timings: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> Use them in free or paid apps, change them, redistribute them; credit "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0" (in your app's credits, or a video's description). Code (npm client, scripts): MIT.</p>
+<p><strong>Timings: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> Use them in free or paid apps, change them, redistribute them; credit "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0" (in your app's credits, or a video's description). If you have a website, we'd be grateful for a link to <a href="https://quran.software">quran.software</a>: it's how other developers find these tools. Code (npm client, scripts): MIT.</p>
 <p><strong>Audio is not ours and is not included.</strong> Each recording belongs to its publisher (${sources.map(esc).join(", ")}). We link to the publisher's own files and never copy them; when you play or download audio, you do so from the publisher under their terms. Reciters' names are shown to say whose recitation it is, not to suggest that they endorse this library.</p>
 <p><strong>Quran text</strong> in the demo and subtitles: <a href="https://tanzil.net">Tanzil Project</a> Uthmani text, CC BY 3.0, used verbatim (<a href="/timings/text/quran-uthmani.txt">file with its notice</a>). Word numbering: Quran Foundation (quran.com) word positions. Fonts: Amiri Quran and Cairo (SIL Open Font License), served from this site.</p>
 <p>Cite as:</p>
