@@ -121,19 +121,59 @@ ship inside an app. `surahs/{n}/ayahs.json` gives one surah in every recording
 (`{surah, recordings: [{recording, reciter, style, version, audio, preamble, ayahs}]}`), for a
 reciter picker that switches recordings and keeps the place.
 
-## Letters (planned)
+## Letters (beta)
 
-Letter-by-letter timings are being prototyped. They will come as an optional extra, so nothing above
-changes:
+Letter-by-letter timings come as an optional extra, so nothing above changes. They are **beta**:
+machine-made inside the published word timings, checked automatically, not checked by ear.
 
-- a separate file per surah, `recordings/{id}/surahs/{n}/letters.json`, so word-level files stay small:
-  `{recording, surah, version, audio, ayahs: [{ayah, words: [{position, letters: [[index, start, end], ...]}]}]}`,
-  where `index` is the 0-based position of the letter in the word's Uthmani spelling (the exact letter
-  convention will be documented with the release);
+- A separate file per surah, `recordings/{id}/surahs/{n}/letters.json`, so word-level files stay small.
 - `has_letters: true` on recordings and surahs in `recordings/{id}.json` that have them;
-- `letters` in `index.json`'s endpoints.
+  `letters` in `index.json`'s endpoints.
 
-Clients that ignore unknown fields need no change.
+```json
+{
+  "recording": "badr-turki-r1", "surah": 112, "version": "1.1.0", "letters_version": "0.1-beta", "beta": true,
+  "audio": { "url": "…/112.mp3", "bytes": 431228, "sha256": "…", "duration_ms": 16823 },
+  "ayahs": [
+    { "ayah": 1, "words": [
+        { "position": 1, "letters": [[0, 4451, 4611], [1, 4611, 4791]] },
+        { "position": 2, "letters": [[0, 4791, 4931], [1, 4931, 5071]], "approx": [1] },
+        …
+    ] },
+    …
+  ]
+}
+```
+
+**The letter convention.**
+
+- A *letter* is a base Arabic letter (Unicode general category `Lo`) in the word's Uthmani
+  spelling, Tanzil's or Quran Foundation's (they agree letter for letter in every word; only the
+  marks differ). `index` is the 0-based count of such letters in the word. Everything else
+  (harakat, shadda, sukun, maddah, the dagger alif U+0670, the small waw and ya U+06E5/U+06E6,
+  pause marks, tatweel) belongs to the letter before it. So a long vowel written as a dagger alif
+  is timed with its letter, and a pause mark never shifts the numbering.
+- `letters` is `[index, start, end]`, whole milliseconds in `audio.url`, in reading order. The first
+  letter starts at the word's start and the last ends at the word's end (the same times as in the
+  surah file); each letter ends where the next begins.
+- A letter that is not pronounced in continuous reading has **no entry**, so indexes can skip: an
+  assimilated letter (no vowel or sukun of its own and the next letter doubled: the sun lām, idghām,
+  the first lām of Allāh), a letter marked silent (U+06DF, U+06E0), a hamzat al-waṣl that was not voiced.
+- A doubled letter (shadda) is one entry and includes its hold: for a doubled nūn or mīm the nasal
+  murmur (ghunnah) before the release is part of the letter.
+- `approx` (only when not empty) lists letters whose **start** is an estimate: long-vowel letters
+  (ā, ū, ī written as alif, wāw, yā), which the model hears somewhere inside the long vowel, so
+  they start 100 ms after the letter before is released; and doubled letters other than a nūn or mīm
+  with a clear nasal murmur, which may start late by up to the length of their hold.
+- `words` follows the surah file's `words`, segment for segment, so a word the reciter repeats
+  inside an ayah has letters for each reading. Preamble words (isti'adha, basmala) and the passes in
+  `repeats` have no letters yet.
+- Checked so far on three surahs of one recording (Al-Fātiḥah, Al-Kawthar, Al-Ikhlāṣ, Badr al-Turki)
+  against a second, independent acoustic model (Meta MMS): median difference in letter start 20 ms;
+  96% of letters not marked `approx` within 100 ms of it (64% of the `approx` ones).
+
+To find the letter in your text: split the word into base letters (category `Lo`) and take the
+one at `index`; highlight it with its marks.
 
 ## Word numbering
 
