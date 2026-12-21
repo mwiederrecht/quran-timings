@@ -5,3 +5,4 @@ release/
 .wrangler/
 *.log
 logs/
+dist-data/

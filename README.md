@@ -46,8 +46,7 @@ JavaScript / TypeScript:
 npm install quran-timings
 ```
 
-(The npm package is being published. Until then, use the JSON directly as above, or build the
-package from [`client/`](client/).)
+On npm: [quran-timings](https://www.npmjs.com/package/quran-timings). Source in [`client/`](client/).
 
 ```ts
 import { createClient, syncAudio, wordAt, toVTT } from "quran-timings";

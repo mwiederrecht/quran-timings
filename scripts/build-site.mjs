@@ -19,6 +19,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist");
+// the API files go to R2 (scripts/r2-sync.mjs), not into the Pages deployment
+const DATA = join(ROOT, "dist-data", "v1");
 const SITE = "https://quran.software";
 const GH = "https://github.com/mwiederrecht/quran-timings";
 const NPM = "https://www.npmjs.com/package/quran-timings";
@@ -30,12 +32,13 @@ const fmt = (n) => n.toLocaleString("en-US");
 
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(DIST, { recursive: true });
+rmSync(join(ROOT, "dist-data"), { recursive: true, force: true });
 
 // ------------------------------------------------------------------ static files and data
 cpSync(join(ROOT, "site", "fonts"), join(DIST, "fonts"), { recursive: true });
 cpSync(join(ROOT, "site", "style.css"), join(DIST, "style.css"));
 cpSync(join(ROOT, "site", "timings"), join(DIST, "timings"), { recursive: true });
-cpSync(join(ROOT, "v1"), join(DIST, "timings", "v1"), { recursive: true });
+cpSync(join(ROOT, "v1"), DATA, { recursive: true });
 const index = json("v1/index.json");
 const recs = json("v1/recordings.json").recordings;
 const reciters = json("v1/reciters.json").reciters;
@@ -45,7 +48,7 @@ for (const r of recs) {
   full[r.id] = rec;
   const surahs = {};
   for (const s of rec.surahs) surahs[s.surah] = json(`v1/recordings/${r.id}/surahs/${s.surah}.json`);
-  write(`timings/v1/recordings/${r.id}/bundle.json`, JSON.stringify({ recording: rec, surahs }));
+  writeFileSync(join(DATA, "recordings", r.id, "bundle.json"), JSON.stringify({ recording: rec, surahs }));
 }
 const C = index.counts;
 
@@ -305,7 +308,7 @@ write("timings/index.html", page({
 <p>You get the publisher's audio URL (with size and SHA-256) and, for each ayah, <code>[word, start_ms, end_ms]</code> for every word. Only need where each ayah starts? Use <code>…/surahs/1/ayahs.json</code> (<code>[[ayah, start, end], ...]</code>) or <a href="/timings/v1/recordings/badr-turki-r1/ayahs.json"><code>recordings/{id}/ayahs.json</code></a> for the whole recording. Play that exact audio URL and highlight word <code>w</code> of ayah <code>a</code> while <code>start &lt;= t &lt; end</code>. The full list of recordings is <a href="/timings/v1/recordings.json"><code>recordings.json</code></a>.</p>
 <h3>JavaScript / TypeScript</h3>
 <pre><code>npm install quran-timings</code></pre>
-<p class="small muted">The npm package is being published; until it is, use the JSON directly (above) or build it from <a href="${GH}/tree/main/client">client/</a>.</p>
+<p class="small muted">On npm: <a href="https://www.npmjs.com/package/quran-timings">quran-timings</a>. Source in <a href="${GH}/tree/main/client">client/</a>.</p>
 <pre><code>import { createClient, syncAudio } from "quran-timings";
 
 const qt = createClient();
@@ -383,7 +386,6 @@ ${rows}
 }));
 
 // ------------------------------------------------------------------ 404, favicon, robots, sitemap, headers, routes
-write("timings/v1/404.html", JSON.stringify({ error: "not found", docs: SITE + "/timings/api/" }) + "\n");
 write("404.html", page({ path: "/404", title: "Not found: quran.software", description: "Page not found.", body: `<h1>Not found</h1><p>That page or file is not here. Try the <a href="/timings/">Timings Library</a> or the <a href="/">home page</a>.</p>` }));
 write("favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0f5c4a"/><path d="M16 6l2.6 6.3L25 13l-4.9 4.3L21.6 24 16 20.6 10.4 24l1.5-6.7L7 13l6.4-.7z" fill="#fff"/></svg>`);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /timings/v1/\nSitemap: ${SITE}/sitemap.xml\n`);
@@ -395,11 +397,6 @@ write("_headers", `/*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
-/timings/v1/*
-  Access-Control-Allow-Origin: *
-  Cache-Control: public, max-age=3600
-  X-Robots-Tag: noindex
-
 /timings/text/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400
@@ -407,7 +404,7 @@ write("_headers", `/*
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 `);
-write("_routes.json", JSON.stringify({ version: 1, include: ["/timings/v1/export/*", "/timings/v1/ayah/*"], exclude: [] }, null, 1));
+write("_routes.json", JSON.stringify({ version: 1, include: ["/timings/v1/*"], exclude: [] }, null, 1));
 
 const count = (d) => readdirSync(d, { withFileTypes: true }).reduce((a, e) => a + (e.isDirectory() ? count(join(d, e.name)) : 1), 0);
 const n = count(DIST);

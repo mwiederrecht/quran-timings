@@ -3,7 +3,7 @@
  */
 import type { SurahTimings } from "../../../../../../client/src/types";
 
-interface Env { ASSETS: { fetch: (r: Request | string) => Promise<Response> } }
+interface Env { ASSETS: { fetch: (r: Request | string) => Promise<Response> }; DATA: { get: (k: string) => Promise<{ json: () => Promise<unknown> } | null> } }
 type Ctx = { request: Request; env: Env; params: { id: string; n: string; a: string } };
 
 const headers = { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "public, max-age=3600", "x-content-type-options": "nosniff" };
@@ -14,8 +14,8 @@ export const onRequest = async ({ request, env, params }: Ctx) => {
   const { id, n } = params;
   const m = params.a.match(/^(\d{1,3})\.json$/);
   if (!/^[a-z0-9-]+$/.test(id) || !/^\d{1,3}$/.test(n) || !m) return notFound("use ayah/{recording}/{surah}/{ayah}.json");
-  const src = await env.ASSETS.fetch(new URL(`/timings/v1/recordings/${id}/surahs/${Number(n)}.json`, request.url).toString());
-  if (!src.ok || !(src.headers.get("content-type") || "").includes("json")) return notFound(`no surah ${n} in recording ${id}`);
+  const src = await env.DATA.get(`v1/recordings/${id}/surahs/${Number(n)}.json`);
+  if (!src) return notFound(`no surah ${n} in recording ${id}`);
   const t = (await src.json()) as SurahTimings;
   const a = t.ayahs.find((x) => x.ayah === Number(m[1]));
   if (!a) return notFound(`no ayah ${n}:${m[1]} in recording ${id}`);

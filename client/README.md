@@ -7,7 +7,7 @@ Word-by-word and ayah timings for whole-surah Quran recitations: a tiny typed cl
 npm install quran-timings
 ```
 
-(Being published to npm; until then build it from this folder: `npm install && npm run build`.)
+On npm: [quran-timings](https://www.npmjs.com/package/quran-timings).
 
 ```ts
 import { createClient, syncAudio } from "quran-timings";
