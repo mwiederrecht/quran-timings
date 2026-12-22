@@ -1,5 +1,5 @@
 {
- "count": 23,
+ "count": 24,
  "reciters": [
   {
    "id": "abdulaziz-turki",
@@ -151,6 +151,14 @@
    "name_ar": "مختار الحاج",
    "recordings": [
     "mukhtar-haj-r1"
+   ]
+  },
+  {
+   "id": "nasser-qatami",
+   "name_en": "Nasser Alqatami",
+   "name_ar": "ناصر القطامي",
+   "recordings": [
+    "nasser-qatami-r1"
    ]
   },
   {

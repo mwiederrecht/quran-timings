@@ -1,6 +1,6 @@
 {
  "surah": 20,
- "count": 23,
+ "count": 24,
  "recordings": [
   {
    "recording": "abdulaziz-turki-r1",
@@ -221,6 +221,19 @@
    "url": "recordings/mukhtar-haj-r1/surahs/20.json",
    "audio": "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/020.mp3",
    "duration_ms": 1827762,
+   "flags": 0
+  },
+  {
+   "recording": "nasser-qatami-r1",
+   "reciter": {
+    "id": "nasser-qatami",
+    "name_en": "Nasser Alqatami",
+    "name_ar": "ناصر القطامي"
+   },
+   "style": "murattal",
+   "url": "recordings/nasser-qatami-r1/surahs/20.json",
+   "audio": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/020.mp3",
+   "duration_ms": 1514475,
    "flags": 0
   },
   {

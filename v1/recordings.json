@@ -1,5 +1,5 @@
 {
- "count": 24,
+ "count": 25,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -324,6 +324,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/mukhtar-haj-r1.json"
+  },
+  {
+   "id": "nasser-qatami-r1",
+   "reciter": {
+    "id": "nasser-qatami",
+    "name_en": "Nasser Alqatami",
+    "name_ar": "ناصر القطامي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 19,
+   "version": "1.0.0",
+   "updated": "2026-12-22",
+   "url": "recordings/nasser-qatami-r1.json"
   },
   {
    "id": "saber-abdulhakam-r1",

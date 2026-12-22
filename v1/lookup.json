@@ -14,6 +14,7 @@
   "66": "abdulmohsen-harthi-r1",
   "70": "abdulhadi-kanakeri-r1",
   "83": "fahad-kandari-r1",
+  "86": "nasser-qatami-r1",
   "107": "muhammad-luhaidan-r1",
   "225": "abdulrahman-oosi-r1",
   "231": "hazza-balushi-r1",
@@ -27,6 +28,7 @@
  },
  "qf_recitation": {},
  "qul_recitation": {
+  "104": "nasser-qatami-r1",
   "177": "badr-turki-r1"
  },
  "audio_base": {
@@ -48,6 +50,7 @@
   "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/": "khalid-abdulkafi-r1",
   "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/": "muhammad-luhaidan-r1",
   "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/": "mukhtar-haj-r1",
+  "https://cdn.mp3quran.net/audio/nasser-qatami/r1/": "nasser-qatami-r1",
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/": "saber-abdulhakam-r1",
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/": "saber-abdulhakam-r2",
   "https://cdn.mp3quran.net/audio/saleh-sahood/r1/": "saleh-sahood-r1",

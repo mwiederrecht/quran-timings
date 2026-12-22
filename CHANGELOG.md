@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 (source 362b4f1)
+
+- nasser-qatami-r1 1.0.0: First published: 114 surahs.
+
 ## 2026-12-22 (source 352278c)
 
 - abdullah-abdal-r1 1.0.0: First published: 114 surahs.

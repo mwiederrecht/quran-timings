@@ -1,0 +1,2288 @@
+{
+ "id": "nasser-qatami-r1",
+ "reciter": {
+  "id": "nasser-qatami",
+  "name_en": "Nasser Alqatami",
+  "name_ar": "ناصر القطامي"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/",
+  "mp3quran": {
+   "reciter_id": 86,
+   "moshaf_id": 86
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": 104,
+  "name_as_published": "Nasser Alqatami"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 26.96
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 26.96,
+    "unexplained_per_hour": 0.8,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.061,
+    "pause_share": 0.995
+   }
+  },
+  "fit_median": 0.044,
+  "surahs_flagged": 19,
+  "boundaries_in_pause": 0.995,
+  "repeats_found": 2563
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "362b4f14c1364d6f8b13606d760cb026086cab1b"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-22",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-22",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "362b4f1"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/nasser-qatami-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/001.mp3",
+    "bytes": 483656,
+    "sha256": "46ec82eb9c0fa87f43dcf8774645f60f31b1f5bd3eebdd33a881237bbc10e82f",
+    "duration_ms": 39732,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a739ed27981d5738",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/nasser-qatami-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/002.mp3",
+    "bytes": 90654379,
+    "sha256": "b0e3885d9bbdcc46fbaa64af09af281527d910b6e1b3ec04c6ee2828b253d7c1",
+    "duration_ms": 7553959,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.045,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "3d3dfb33270af6d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/nasser-qatami-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/003.mp3",
+    "bytes": 54193499,
+    "sha256": "41b136dde6f2bcdd34faca38b3da57d99d7b7c78894be7be4a4dc2276ede6df7",
+    "duration_ms": 4515553,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fcde402d3e7b48bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/nasser-qatami-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/004.mp3",
+    "bytes": 52844640,
+    "sha256": "2858b12b2762900fecf0968ae27df71b74b845ba045206445cb3fcbd5e1e8152",
+    "duration_ms": 4403148,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "30e6c80a69463aa8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/nasser-qatami-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/005.mp3",
+    "bytes": 41064149,
+    "sha256": "6ba375535bbb80e361c016e04879697566da5cc619f6613cb4e308f87c315c62",
+    "duration_ms": 3421440,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "094d0790eb6806a2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/nasser-qatami-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/006.mp3",
+    "bytes": 45072480,
+    "sha256": "aee907569675f144a0751f720eb076fcb01fe2b7fcdd1bafb0ebdd8b6b6033e2",
+    "duration_ms": 3755468,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "417456876fdaab67",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/nasser-qatami-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/007.mp3",
+    "bytes": 47406573,
+    "sha256": "6d46f9f4072638d4b072bd1c1dd34b58969e34e4d40c35d98a9bc86fc9f8bfea",
+    "duration_ms": 3949976,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "004410a3114c66c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/nasser-qatami-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/008.mp3",
+    "bytes": 18191853,
+    "sha256": "e6cfc4ccc04941930b21543fc96c0fb82bc3ad43422199389e5d26f9f518c4e0",
+    "duration_ms": 1515416,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "61ce154b0b6b2ee0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/nasser-qatami-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/009.mp3",
+    "bytes": 37586205,
+    "sha256": "279d15712ee8241e63cea6858f487cba8b6a108de41bba360a13f127d72a9968",
+    "duration_ms": 3131611,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.046,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d772d0ad7caa4658",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/nasser-qatami-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/010.mp3",
+    "bytes": 27262400,
+    "sha256": "c3a42750384c9aff35168ea72ff2e436f0cde46797be4406820b71bd7b6554f4",
+    "duration_ms": 2271295,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.045,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "1660181003a62e1b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/nasser-qatami-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/011.mp3",
+    "bytes": 30136914,
+    "sha256": "56e51cb0e100bfb3c6abc4761b9ad4b228b68335a6ffb4bb1d576f2d91f0dca7",
+    "duration_ms": 2510838,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2c536a9572eb83d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/nasser-qatami-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/012.mp3",
+    "bytes": 26453022,
+    "sha256": "03b68619b0ce6843030b284aa15767be18863dc595bdc5e3f286ccebbfb10243",
+    "duration_ms": 2203847,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "159c4dd6efbd74ca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/nasser-qatami-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/013.mp3",
+    "bytes": 12684195,
+    "sha256": "c57db8ac8dc12669236c33022aaef2828759a930d3e645603dc9cc23de64a96e",
+    "duration_ms": 1056444,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6726b8ea97ac5f4c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/nasser-qatami-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/014.mp3",
+    "bytes": 13817073,
+    "sha256": "d5dd033b4d7f7865e8d1a9a71b61e78ee8596977ea7ebd26e7170c40e2ad2ddc",
+    "duration_ms": 1150851,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.047,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b5093d9baba20182",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/nasser-qatami-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/015.mp3",
+    "bytes": 10171111,
+    "sha256": "d969fd55c26d5a26aa6280c7aa0414e57a93026a42f2523b9092cde28d31e827",
+    "duration_ms": 847020,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "36444a6822bd1e76",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/nasser-qatami-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/016.mp3",
+    "bytes": 27977113,
+    "sha256": "d8d105ecb3deec33ffe6327f91190c5583c646151f6e4431f24652e54f91da25",
+    "duration_ms": 2330854,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.039,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a321c2d58ed4bb06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/nasser-qatami-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/017.mp3",
+    "bytes": 22451274,
+    "sha256": "e705a4b0d1eef93db13e72112dac3b974eadd623c1ddc707e1688c2ada2ce0a5",
+    "duration_ms": 1870367,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.048,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "20a79c9e7d2460c7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/nasser-qatami-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/018.mp3",
+    "bytes": 22174167,
+    "sha256": "6617e35fa77757c2519b54d11ab2a842efd4c9159e075cfc827c7dc2cabc55ec",
+    "duration_ms": 1847275,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1cd0eae5a1735103",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/nasser-qatami-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/019.mp3",
+    "bytes": 14628331,
+    "sha256": "ed67fe9eac5ca9554e47983e1857e2411b47c3ec8245f89e465a63815e747bd4",
+    "duration_ms": 1218456,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "75edc42df719d991",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/nasser-qatami-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/020.mp3",
+    "bytes": 18180566,
+    "sha256": "d623573fac64d4ad63f80df0fc30f48672cfc687e477a9c062eb600f414b6cb7",
+    "duration_ms": 1514475,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fa1f7e3127befc32",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/nasser-qatami-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/021.mp3",
+    "bytes": 18739800,
+    "sha256": "add9c11f8cb11ccb244fe2a6c02302dffde5d398797b008b8307835495f14a4b",
+    "duration_ms": 1561078,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f26f69f57698adac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/nasser-qatami-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/022.mp3",
+    "bytes": 20073922,
+    "sha256": "48d43cea51b511f3047b7fce19d30ba094f7db552078ffa797db97c4727bc2cd",
+    "duration_ms": 1672255,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.055,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "fb0744d0b16212c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/nasser-qatami-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/023.mp3",
+    "bytes": 16873717,
+    "sha256": "195ce7642f4d5aba36544098a5b3666070f6abdaea3ed275ec91fd64b66b4f51",
+    "duration_ms": 1405571,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4ed293804aad7d8e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/nasser-qatami-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/024.mp3",
+    "bytes": 19932547,
+    "sha256": "1caf9fd46485b912948eeb560738316648a66c18ad6613ae10c528a288a48a46",
+    "duration_ms": 1660474,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d77fb67a2b9d7576",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/nasser-qatami-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/025.mp3",
+    "bytes": 13362858,
+    "sha256": "262c47b09d5b326d4f676053894c9da7e0170b227beb8692ce552b10d09ae47f",
+    "duration_ms": 1112999,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6ec3ef193c9161b7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/nasser-qatami-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/026.mp3",
+    "bytes": 19980200,
+    "sha256": "7625e01b5b4759c5342881367ca6fdabccbe7c11d3893619323fc92702728416",
+    "duration_ms": 1664444,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "54415b1193363cf5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/nasser-qatami-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/027.mp3",
+    "bytes": 16204456,
+    "sha256": "480a54c22c2f79a4bdfd182eacc56e0038d5db5963f3e66624fe85536b89f2f8",
+    "duration_ms": 1349799,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.047,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cd80119308802d33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/nasser-qatami-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/028.mp3",
+    "bytes": 20656663,
+    "sha256": "eeab1fd82a854325b018622151eafae26c1b81ff109ac4825683ef08d0dc19a0",
+    "duration_ms": 1720816,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "84e3b5dca65c36b6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/nasser-qatami-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/029.mp3",
+    "bytes": 14571598,
+    "sha256": "2959478e132950350e14d78320b969715ba0633d53bb7bbe4d6a99e3449bf2d3",
+    "duration_ms": 1213727,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2a323ffb7ddd6570",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/nasser-qatami-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/030.mp3",
+    "bytes": 12106785,
+    "sha256": "eb084cfca1ea93739bc50f1dea0118addb5350570dff1edece1c3734db9db044",
+    "duration_ms": 1008327,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "26f91da3d7ed691a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/nasser-qatami-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/031.mp3",
+    "bytes": 7042685,
+    "sha256": "7d12cab489441c563a6195147f6fc5ec5b506deacc14c8b99e6312517b56dec4",
+    "duration_ms": 586318,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3d50ba5a77bb4fe4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/nasser-qatami-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/032.mp3",
+    "bytes": 5476596,
+    "sha256": "3bb98fb879c7a13c0422ad338d808efeaf8bf752a6146b5ad23b24647f59b3fa",
+    "duration_ms": 455811,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2aabed94ec2532d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/nasser-qatami-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/033.mp3",
+    "bytes": 17984651,
+    "sha256": "529ecab17310394ca384efc29ba219e4894f6e54c2b3c45fc4eb254657a065f0",
+    "duration_ms": 1498149,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "07c8b695d8c5cbde",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/nasser-qatami-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/034.mp3",
+    "bytes": 12103648,
+    "sha256": "dbefc1c0ba4f8440f9e8628d76afb0e7d30834f17cd866f6ceab8c0a8279768b",
+    "duration_ms": 1008065,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9c88d2a9b7e1cf8f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/nasser-qatami-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/035.mp3",
+    "bytes": 11014969,
+    "sha256": "b1eb0d0730cdea50cc99a75b9e627557600c8fc4f5330f0757d7e09ed3c50f0f",
+    "duration_ms": 917342,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "10355d521e0e42cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/nasser-qatami-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/036.mp3",
+    "bytes": 11608368,
+    "sha256": "028ef34f5f9ad2dce61e038311d6fb585bcdaef608f4217f1b4cdb1e09b095a3",
+    "duration_ms": 966792,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.039,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8d4bc5b56f23c848",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/nasser-qatami-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/037.mp3",
+    "bytes": 13797327,
+    "sha256": "7f460d9c4c0d94aa0e8e41a2d04346c81619c7f1b07e9db547e4551c9ab86e55",
+    "duration_ms": 1149205,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c164fa91eb48bc0b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/nasser-qatami-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/038.mp3",
+    "bytes": 11391757,
+    "sha256": "6877d170d2a2292b0c84315f550c01f29ab91738c1db772d8a964988373248d7",
+    "duration_ms": 948741,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fe0aa83549043c88",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/nasser-qatami-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/039.mp3",
+    "bytes": 19519709,
+    "sha256": "8a4df4ed09f7c2b2073e252c64fb27642ccd4ccc36e001d671186659cbcdc594",
+    "duration_ms": 1626070,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.048,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "b24e1bf0293fe458",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/nasser-qatami-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/040.mp3",
+    "bytes": 17870232,
+    "sha256": "786ee454bb718e2564da67374bb49acd6befd165581d60a798d79e80a488642b",
+    "duration_ms": 1488614,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.043,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "36d3ca16e0141562",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/nasser-qatami-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/041.mp3",
+    "bytes": 12124340,
+    "sha256": "91c196863768894f563829c4bba7e6bebe05afcb80d01f8c64ca9e5ad9345fa6",
+    "duration_ms": 1009789,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1d3727906a284040",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/nasser-qatami-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/042.mp3",
+    "bytes": 11714009,
+    "sha256": "0aca0e03e5ed6cc36dbe26389f39a629cf208a1bc533e5ce72180b227f93cb0a",
+    "duration_ms": 975595,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b90b939d73b5e432",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/nasser-qatami-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/043.mp3",
+    "bytes": 12297377,
+    "sha256": "fa7aa8ffe67bfa9104e0e009da92515dec08330cb1d0fb747e499c7e0736ceea",
+    "duration_ms": 1024209,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2b009cd4f478ef2d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/nasser-qatami-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/044.mp3",
+    "bytes": 6157451,
+    "sha256": "1fa61571f76ba1a2917760db53d2c3d9257d60788f2b016abc56d0dfccd13ad1",
+    "duration_ms": 512549,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c307eeb83d84b343",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/nasser-qatami-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/045.mp3",
+    "bytes": 7221054,
+    "sha256": "668f361a09d1e1ac69e8430d0ff1baccc4c22f9848d4a8bbd4367514c72251d9",
+    "duration_ms": 601182,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b2cfecce44de94c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/nasser-qatami-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/046.mp3",
+    "bytes": 9199670,
+    "sha256": "88ad1d3a816c673fc71ec11599df009eba57b221582879cfda5c396ed4a0af78",
+    "duration_ms": 766067,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "52896145595a6a07",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/nasser-qatami-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/047.mp3",
+    "bytes": 8714106,
+    "sha256": "9816fad771dd5b4bcdf115f731849cb6640007663b43cb56be115aa17799e3ce",
+    "duration_ms": 725603,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "07e998027284f1c5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/nasser-qatami-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/048.mp3",
+    "bytes": 7607558,
+    "sha256": "6498ad2ea4ff8362fc55f7f2919dc013d97e409646aa2d39e9d8caad136870dc",
+    "duration_ms": 633391,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "febb2c7fd0557496",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/nasser-qatami-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/049.mp3",
+    "bytes": 4681951,
+    "sha256": "6f48198fb3d52c86c35555a25dd1f8e16f82e235324ac7fa2d7c300a06e6f94c",
+    "duration_ms": 389590,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.053,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "b4ee60a8e080aeab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/nasser-qatami-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/050.mp3",
+    "bytes": 6043342,
+    "sha256": "559c45817fadacb44648e1cbe003d8a3aeb2c05853648b3446d36ebf75ca7c0b",
+    "duration_ms": 503040,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d1ada307e9a30efc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/nasser-qatami-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/051.mp3",
+    "bytes": 5273468,
+    "sha256": "3a77ea42f7bd4c825ed2f7b3b723ddbd33497c706bd048c8a19caa4065ba0a7b",
+    "duration_ms": 438883,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.033,
+   "flags": [],
+   "has_letters": true,
+   "hash": "15b2341c556102f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/nasser-qatami-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/052.mp3",
+    "bytes": 4473490,
+    "sha256": "aa96df3ffe380a6a5047b94cf952e255c704b46896463e0c5c05fc416ca90060",
+    "duration_ms": 372219,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6c9320ad8fe2f6c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/nasser-qatami-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/053.mp3",
+    "bytes": 4501390,
+    "sha256": "b969b9b24fe522faae854b36230f98ad769dd76abdb0b9dc792240b6e11427fa",
+    "duration_ms": 374544,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.094,
+   "flags": [
+    "poor overall fit 0.094 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "63f5aa715c41d82b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/nasser-qatami-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/054.mp3",
+    "bytes": 4245287,
+    "sha256": "87516e0b78689abb45cad50dfbeadc4dbb2f3c01698c5cfa7d0079bdff1e81d4",
+    "duration_ms": 353202,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "48812eefd8939ed0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/nasser-qatami-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/055.mp3",
+    "bytes": 6764955,
+    "sha256": "41fd34e8b8a9b1bc5b1eeaf52d861e644a5e04871e00a9a3d59692705fc9705f",
+    "duration_ms": 563174,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.024,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fd1afa865edff52e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/nasser-qatami-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/056.mp3",
+    "bytes": 6414810,
+    "sha256": "cf5725f7ec3978ef78624e94b39241bb509e8d86064057edeff49b25b888da34",
+    "duration_ms": 533995,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.032,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cc9c09095fbd61e1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/nasser-qatami-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/057.mp3",
+    "bytes": 8953910,
+    "sha256": "94b5f65af8d0b43357e45e8c93e93b88521fad6d9c02dcd6cfeae72a3437e4f4",
+    "duration_ms": 745587,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f8673e3a10fbde00",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/nasser-qatami-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/058.mp3",
+    "bytes": 6911975,
+    "sha256": "3c8162ef4230c3b5b2ebb748525754a7d82e77859ab36baa3312e0bef86ffaf2",
+    "duration_ms": 575425,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "aa64867916ca7b8a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/nasser-qatami-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/059.mp3",
+    "bytes": 7250831,
+    "sha256": "383e9baabb92ddebebd0d88773d2086e03b93b389cec5a613af9a1f2c50d2257",
+    "duration_ms": 603664,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7569f76587312b23",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/nasser-qatami-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/060.mp3",
+    "bytes": 5107959,
+    "sha256": "cf9a2576afe078e1463f330774144c0dcb4683a84998b1fb19a54bb556644c11",
+    "duration_ms": 425091,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d5a2ee6fdde2f297",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/nasser-qatami-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/061.mp3",
+    "bytes": 3263813,
+    "sha256": "0b836356b2757a4ed68e58a425497a51b04207f73553fc07879d7f2dcda79bda",
+    "duration_ms": 271412,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "860fd6b32d8273d3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/nasser-qatami-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/062.mp3",
+    "bytes": 2417762,
+    "sha256": "e6055d14439980151b715b0ae26eb9f96d45806f13c32cdda7f6415e6958e685",
+    "duration_ms": 200908,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b5a25751124b02e7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/nasser-qatami-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/063.mp3",
+    "bytes": 2913046,
+    "sha256": "29b65ca37026ed05aeb360e601dda04de30a54965b345cccd75831e4138572ca",
+    "duration_ms": 242181,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7556c3a606d15f4f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/nasser-qatami-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/064.mp3",
+    "bytes": 4157205,
+    "sha256": "ddfeb9144691faa1c9a743482bee98602d7c31ff058b42c638175ba98d87af49",
+    "duration_ms": 345861,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "67ac67b7fe8c1f49",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/nasser-qatami-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/065.mp3",
+    "bytes": 3908307,
+    "sha256": "808b4a051a0145c2b2cbd803d4832eabb12a5f31c2c1d72b9d663299a711068c",
+    "duration_ms": 325120,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d91fd95be955c36d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/nasser-qatami-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/066.mp3",
+    "bytes": 3508321,
+    "sha256": "5e035ed26af64aa89cce1d011975c650207313e61c88aacc1a39ce1c1bbdc8ad",
+    "duration_ms": 291788,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "92b715890426857c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/nasser-qatami-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/067.mp3",
+    "bytes": 4919245,
+    "sha256": "82be57aa7f23ac7305fad77390295b2a3feb8f74484c88be32b96fc679d4bc45",
+    "duration_ms": 409365,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.039,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b9172495d552ae89",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/nasser-qatami-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/068.mp3",
+    "bytes": 4548098,
+    "sha256": "13f64e8864699705861aee137dc63c83bcf95e1b015fc752141783aa2d26e9ba",
+    "duration_ms": 378436,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "df4d02e0a4703958",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/nasser-qatami-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/069.mp3",
+    "bytes": 4356569,
+    "sha256": "8fb590ec6c8917e7fee3cc3dbd96b97bde26fcdd6fdabec53cd77eeadf5817ec",
+    "duration_ms": 362475,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "230b33e5edbf0010",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/nasser-qatami-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/070.mp3",
+    "bytes": 3303000,
+    "sha256": "36db3f7d0f96011a4043dc329e17481d7fb21920c6545b24f1d0cd904ab246b7",
+    "duration_ms": 274678,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "be9393d0155a562f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/nasser-qatami-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/071.mp3",
+    "bytes": 3158171,
+    "sha256": "0aee1cc40e961a08988d8911455670eec736ab220e1e4b11e48f407d6997d9ec",
+    "duration_ms": 262609,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bb57ba3f525667c1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/nasser-qatami-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/072.mp3",
+    "bytes": 3566624,
+    "sha256": "d11ea243d74100c9c900e2d8ec8a286f6d9af0b01518fe370306f330df2c9ac9",
+    "duration_ms": 296647,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a82f51788356201c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/nasser-qatami-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/073.mp3",
+    "bytes": 2914300,
+    "sha256": "c111e2b4999082840fcac7a5fbb68f4bc12d7f5a9f5b4d576c5d631eeb7f4403",
+    "duration_ms": 242286,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "99a4755a60183049",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/nasser-qatami-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/074.mp3",
+    "bytes": 3515222,
+    "sha256": "15749ab563ed818fce19bf9b41b3644e3b1aa1a8bfb4455d6be4ef022b21cab3",
+    "duration_ms": 292362,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.026,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7fe768d029cb527c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/nasser-qatami-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/075.mp3",
+    "bytes": 2802236,
+    "sha256": "d52fa52cf4ab22c63062776d4bd27fb0d01f802f82250ab2f03c24640c26109d",
+    "duration_ms": 232285,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "659eb4f778f274df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/nasser-qatami-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/076.mp3",
+    "bytes": 4216134,
+    "sha256": "44d055dd87f74e115fdc6ea28104b087a32084dd8e9b48af5d3ef90b87aad35a",
+    "duration_ms": 350772,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6cc19328707217b1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/nasser-qatami-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/077.mp3",
+    "bytes": 3137802,
+    "sha256": "596e22fa7d81213fff830cc779a25fcbb95b80f1d860d03dd66d3ba92b9d8e4c",
+    "duration_ms": 260911,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1dee8d7edf5d655b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/nasser-qatami-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/078.mp3",
+    "bytes": 4863134,
+    "sha256": "a28300aaab8345defbe953c28c097f60bf5be65c113c15949346b1f42e2aac26",
+    "duration_ms": 303517,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.033,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "e20784053079d003",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/nasser-qatami-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/079.mp3",
+    "bytes": 4397530,
+    "sha256": "50fd5faf5684600e193651163d56104c867f2fa52f319be2e50dd0c9af78cbb3",
+    "duration_ms": 274416,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "65c1ec43ca87671a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/nasser-qatami-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/080.mp3",
+    "bytes": 4523331,
+    "sha256": "c3ce3ffeb24372dcca748cbe94f8328fa09eb931d9f31879e8c330c2c349c1ad",
+    "duration_ms": 282279,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.067,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "11475cceeb33bd69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/nasser-qatami-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/081.mp3",
+    "bytes": 2314838,
+    "sha256": "754bf655902e4d39445ab61525147d3a5ee3d6fb1b22912e9e0eeca43fbfdabd",
+    "duration_ms": 144248,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "58e316864bf060ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/nasser-qatami-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/082.mp3",
+    "bytes": 2706885,
+    "sha256": "473f41d7ffee3a4410067c17bcd6875f238b1a50fa05a59e734e7250d476dc94",
+    "duration_ms": 168751,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "362c8a4e105c9d0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/nasser-qatami-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/083.mp3",
+    "bytes": 4058568,
+    "sha256": "b2c29a1796994898b55c3c0f0d53c99f3ade1a5e5426613d105deabeeb4dd64f",
+    "duration_ms": 253231,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "06d2c334a99912ca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/nasser-qatami-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/084.mp3",
+    "bytes": 2447751,
+    "sha256": "c3c23bd6f70e8fdaa26c931c791b45cb0f7bd1c949a1aca265b2d7bff3c05f77",
+    "duration_ms": 152555,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "336661ca836c6300",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/nasser-qatami-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/085.mp3",
+    "bytes": 2860274,
+    "sha256": "d2c9cab6fe659b0a45b040dc8dac24987abb642e81ed2a71704b09594510f025",
+    "duration_ms": 178338,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.056,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "f0e30d787955ee5c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/nasser-qatami-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/086.mp3",
+    "bytes": 1448826,
+    "sha256": "66bcd2f695b39fda6918cabf3bb34948b33b2305d170f0a91531aae8d973d6ec",
+    "duration_ms": 90122,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d04a327f005986ba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/nasser-qatami-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/087.mp3",
+    "bytes": 1379861,
+    "sha256": "a5d898e25532e4050531dc2e47d57fe6cd07e0994da4751d079648819a39c0e2",
+    "duration_ms": 85812,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.104,
+   "flags": [
+    "poor overall fit 0.104 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "a8342f245d04ef29",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/nasser-qatami-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/088.mp3",
+    "bytes": 1572546,
+    "sha256": "c5bc89598b26f50f1386544e2902eb1ea87d60ee31bfca2a3a4eae2cd30e28aa",
+    "duration_ms": 97855,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ccc52eefd51b82b2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/nasser-qatami-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/089.mp3",
+    "bytes": 5348384,
+    "sha256": "de39282a450ba8b01cf222028b19b71834f610f3cd6ba0027e5ab810a1f87c41",
+    "duration_ms": 333845,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a6e35fa2925b39c6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/nasser-qatami-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/090.mp3",
+    "bytes": 1464290,
+    "sha256": "54fefab26d213c657d63be2e3a50769f945c39de1907eef718b1b937f2c7a22d",
+    "duration_ms": 91089,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dc82e5d03d25ceb5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/nasser-qatami-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/091.mp3",
+    "bytes": 1091890,
+    "sha256": "a0e54b2a5e1473e8ed5c6d829ccd046183fd88e1bf6d8b7ac079c41eb7c6df45",
+    "duration_ms": 67814,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.017,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a7960cbcccd3be7c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/nasser-qatami-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/092.mp3",
+    "bytes": 1638996,
+    "sha256": "6af4f8564004fa65714b1a997d1473ba5cd8ed4e9a42cdfc202b68af9da90fdf",
+    "duration_ms": 102008,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.094,
+   "flags": [
+    "poor overall fit 0.094 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "5e2cb5a50a16936a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/nasser-qatami-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/093.mp3",
+    "bytes": 790539,
+    "sha256": "2419963c5463deb9da0e6d99976002b687958934032d730485fa714c8a0abccf",
+    "duration_ms": 48980,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9582bee66750f86b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/nasser-qatami-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/094.mp3",
+    "bytes": 512598,
+    "sha256": "8c992eddd8d5d774f0f0c4d8393548c4e3dda66481db2ec0cfed914e9de84199",
+    "duration_ms": 31608,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.022,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2b00aa0b5d4af63d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/nasser-qatami-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/095.mp3",
+    "bytes": 819795,
+    "sha256": "f5d0110ce3480c072157058454c991a3690fd1180af5ec0144d550a1e494b2ad",
+    "duration_ms": 50808,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4eb2b564864b93cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/nasser-qatami-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/096.mp3",
+    "bytes": 1469306,
+    "sha256": "69657e5e14b4995b274d0ae60000eb6db13df89044fede0f799a0da0b4441f6e",
+    "duration_ms": 91402,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.146,
+   "flags": [
+    "poor overall fit 0.146 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "96e65e37fa206ba8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/nasser-qatami-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/097.mp3",
+    "bytes": 849053,
+    "sha256": "0065ab24913d9d8d80504a5dfc304b314c261246bbf1dcacbb1d77bab34beb51",
+    "duration_ms": 52637,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "39a01b38bfa7d63f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/nasser-qatami-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/098.mp3",
+    "bytes": 1899807,
+    "sha256": "4a0b0c8f560ae8cf3c0ae605c940176dad0af2c7204e207629f284efba39a5e6",
+    "duration_ms": 118309,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cef1626df7a2bc76",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/nasser-qatami-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/099.mp3",
+    "bytes": 1750595,
+    "sha256": "3efd6aaf3110bfe3cdd73cd6c213a92c6e201fab1d34e47118207d2c9589319a",
+    "duration_ms": 108983,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ec246a33f9285c25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/nasser-qatami-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/100.mp3",
+    "bytes": 1096070,
+    "sha256": "82b10270586182e16912bb9b3aa947a5061fb94834c22ee11adf794b92f9dab1",
+    "duration_ms": 68075,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1a98ea55a4ed1e4f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/nasser-qatami-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/101.mp3",
+    "bytes": 2421419,
+    "sha256": "3ad7b139c08d5902e50af8daaab33b430884ae3fd967aabb4508b365769e380c",
+    "duration_ms": 150909,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.081,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "73c35073281c8b46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/nasser-qatami-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/102.mp3",
+    "bytes": 1672437,
+    "sha256": "cc9e326d9d57df356a8d4bc6c29ad1648f8347dd19420fad0611fe7b69e91803",
+    "duration_ms": 104098,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ddeb0f7f37aed80d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/nasser-qatami-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/103.mp3",
+    "bytes": 236325,
+    "sha256": "1a260e9e5997493bd51df7dbadc2ab8fdbb0be76bd9ee28b62d37a66f5bbbe4a",
+    "duration_ms": 14341,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f555b01ec803cc03",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/nasser-qatami-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/104.mp3",
+    "bytes": 637151,
+    "sha256": "49e11379f5c876cf919da23ed8caf0e950199f242c5a6268142a70286ccf4d12",
+    "duration_ms": 39393,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.091,
+   "flags": [
+    "poor overall fit 0.091 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "384e5bc005b863b7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/nasser-qatami-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/105.mp3",
+    "bytes": 465366,
+    "sha256": "63cb63b90715c7e762daf4fdcc2711be518e7030c9c4502084dbc98e86a4cc6d",
+    "duration_ms": 28656,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "366f8fcee0cd90bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/nasser-qatami-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/106.mp3",
+    "bytes": 338725,
+    "sha256": "f00727965f9d89fa52296143c7207cdcbade9a15101c78a35d668c598e2f1c5b",
+    "duration_ms": 20741,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ed031489a06034c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/nasser-qatami-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/107.mp3",
+    "bytes": 793466,
+    "sha256": "821d4520ba7632ca30a0df45ff8231bb8a04330f63a2114f535bbc54f1e9df44",
+    "duration_ms": 49162,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9eed647b59a1f99a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/nasser-qatami-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/108.mp3",
+    "bytes": 199548,
+    "sha256": "b5abed243615036def2809244af727ed999edb9d2ce44618ef9a5784bafb8bd4",
+    "duration_ms": 12042,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.018,
+   "flags": [],
+   "has_letters": true,
+   "hash": "67b6641337db4d55",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/nasser-qatami-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/109.mp3",
+    "bytes": 575711,
+    "sha256": "4fc05acda057e41822e1969991187a1e23d5c004a19168403bb8f0d632c3be8c",
+    "duration_ms": 35553,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.012,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6c67595728adbe2c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/nasser-qatami-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/110.mp3",
+    "bytes": 305288,
+    "sha256": "b917c57af9f55729079f528ab07e49988c3cd8e6e2801cb4ea0a2ef4d95a10f0",
+    "duration_ms": 18651,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.009,
+   "flags": [],
+   "has_letters": true,
+   "hash": "34f34e5fbb24e1df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/nasser-qatami-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/111.mp3",
+    "bytes": 430677,
+    "sha256": "4ef54557ad5915bb21804b9dbfe2eece6612ae24422a3e3a24688f6ae0be8614",
+    "duration_ms": 26488,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b46106d63a7d3cb2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/nasser-qatami-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/112.mp3",
+    "bytes": 181992,
+    "sha256": "e254e409698b5d3c22f799d2b4f4ef4a40859fd8202e4ef4869d77263e20934a",
+    "duration_ms": 10945,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.025,
+   "flags": [],
+   "has_letters": true,
+   "hash": "721d53c48a70d9c3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/nasser-qatami-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/113.mp3",
+    "bytes": 311141,
+    "sha256": "cf7e5ec9e1adfcad1fb298ba553b0b8597015bfef1622b44a1e745361d2c7ef7",
+    "duration_ms": 19017,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.13,
+   "flags": [
+    "poor overall fit 0.13 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "65dd4df249849ac2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/nasser-qatami-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/114.mp3",
+    "bytes": 658045,
+    "sha256": "cadbcbbcf46f15a7de59bdced7d085632d5488d3373db688cdd961fa43ed2115",
+    "duration_ms": 40699,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.123,
+   "flags": [
+    "poor overall fit 0.123 (reciter median 0.04)"
+   ],
+   "has_letters": true,
+   "hash": "c4be80071c9dd488",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}
