@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 (source 352278c)
+
+- abdullah-abdal-r1 1.0.0: First published: 114 surahs.
+
 ## 2026-12-21 (source 22a6e02)
 
 - badr-turki-r1 1.1.0: letter timings (beta) added for 7 surahs.

@@ -1,5 +1,5 @@
 {
- "count": 22,
+ "count": 23,
  "reciters": [
   {
    "id": "abdulaziz-turki",
@@ -23,6 +23,14 @@
    "name_ar": "عبدالهادي أحمد كناكري",
    "recordings": [
     "abdulhadi-kanakeri-r1"
+   ]
+  },
+  {
+   "id": "abdullah-abdal",
+   "name_en": "Abdullah Abdal",
+   "name_ar": "عبدالله عبدل",
+   "recordings": [
+    "abdullah-abdal-r1"
    ]
   },
   {

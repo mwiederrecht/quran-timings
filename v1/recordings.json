@@ -1,5 +1,5 @@
 {
- "count": 23,
+ "count": 24,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -54,6 +54,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/abdulhadi-kanakeri-r1.json"
+  },
+  {
+   "id": "abdullah-abdal-r1",
+   "reciter": {
+    "id": "abdullah-abdal",
+    "name_en": "Abdullah Abdal",
+    "name_ar": "عبدالله عبدل"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 51,
+   "version": "1.0.0",
+   "updated": "2026-12-22",
+   "url": "recordings/abdullah-abdal-r1.json"
   },
   {
    "id": "abdullah-ghailan-r1",

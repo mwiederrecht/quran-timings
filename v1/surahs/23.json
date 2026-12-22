@@ -1,6 +1,6 @@
 {
  "surah": 23,
- "count": 22,
+ "count": 23,
  "recordings": [
   {
    "recording": "abdulaziz-turki-r1",
@@ -39,6 +39,19 @@
    "url": "recordings/abdulhadi-kanakeri-r1/surahs/23.json",
    "audio": "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/023.mp3",
    "duration_ms": 1454602,
+   "flags": 0
+  },
+  {
+   "recording": "abdullah-abdal-r1",
+   "reciter": {
+    "id": "abdullah-abdal",
+    "name_en": "Abdullah Abdal",
+    "name_ar": "عبدالله عبدل"
+   },
+   "style": "murattal",
+   "url": "recordings/abdullah-abdal-r1/surahs/23.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdullah-abdal/r1/023.mp3",
+   "duration_ms": 1534616,
    "flags": 0
   },
   {
