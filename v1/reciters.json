@@ -1,5 +1,5 @@
 {
- "count": 26,
+ "count": 28,
  "reciters": [
   {
    "id": "abdulaziz-turki",
@@ -154,6 +154,14 @@
    ]
   },
   {
+   "id": "khalid-jalil",
+   "name_en": "Khalid Al-Jileel",
+   "name_ar": "خالد الجليل",
+   "recordings": [
+    "khalid-jalil-r1"
+   ]
+  },
+  {
    "id": "muhammad-luhaidan",
    "name_en": "Muhammad Al-Luhaidan",
    "name_ar": "محمد اللحيدان",
@@ -167,6 +175,14 @@
    "name_ar": "مختار الحاج",
    "recordings": [
     "mukhtar-haj-r1"
+   ]
+  },
+  {
+   "id": "mustafa-ismail",
+   "name_en": "Mustafa Ismail",
+   "name_ar": "مصطفى إسماعيل",
+   "recordings": [
+    "mustafa-ismail-r1"
    ]
   },
   {

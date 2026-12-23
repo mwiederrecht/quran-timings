@@ -1,0 +1,2328 @@
+{
+ "id": "khalid-jalil-r1",
+ "reciter": {
+  "id": "khalid-jalil",
+  "name_en": "Khalid Al-Jileel",
+  "name_ar": "خالد الجليل"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/",
+  "mp3quran": {
+   "reciter_id": 20,
+   "moshaf_id": 20
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": 170,
+  "name_as_published": "Khalid Al-Jileel"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 23.21
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 23.21,
+    "unexplained_per_hour": 4.5,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.009,
+    "pause_share": 0.905
+   }
+  },
+  "fit_median": 0.084,
+  "surahs_flagged": 39,
+  "boundaries_in_pause": 0.905,
+  "repeats_found": 1643
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "0d9130ea2b22c301106e8613c6a4605b0419e0c2"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-23",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-23",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "0d9130e"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/khalid-jalil-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/001.mp3",
+    "bytes": 890017,
+    "sha256": "6771fdf84083fbf1e4321ed23d2804f399ba828c45cb47745228a62d344f52f5",
+    "duration_ms": 55197,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.152,
+   "flags": [
+    "poor overall fit 0.152 (reciter median 0.08)"
+   ],
+   "has_letters": true,
+   "hash": "6dbc24914a383d09",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/khalid-jalil-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/002.mp3",
+    "bytes": 149045027,
+    "sha256": "3b95ddc91476134dc31fed702285fa6b503aa73f9f5be47d262150b0d5a82b8e",
+    "duration_ms": 6209228,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.089,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "b355ad60145c72e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/khalid-jalil-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/003.mp3",
+    "bytes": 89470274,
+    "sha256": "12a69efa01f1aed5e1fb1f44cf584a86e3ebf09ca79fc65c4e9093b61c70be12",
+    "duration_ms": 3723180,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.081,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "75d910f9ecd1768f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/khalid-jalil-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/004.mp3",
+    "bytes": 91339700,
+    "sha256": "3061f77d02374eb7bdf481836880a0ecd305b1ef7952b79005117ab6252095f4",
+    "duration_ms": 3804839,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.085,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "92aee6c0b717eb43",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/khalid-jalil-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/005.mp3",
+    "bytes": 70018787,
+    "sha256": "72b4d7f560bd16e650e50ce284910ddcde7b43cbb179781a7050c1fddb8521c8",
+    "duration_ms": 2916467,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.091,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "8de423fe4ac0b9ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/khalid-jalil-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/006.mp3",
+    "bytes": 77117598,
+    "sha256": "4f4f82f9fbdd5f97aee53917f1bd06536bebf472278399b9da138a192a670367",
+    "duration_ms": 3212251,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.082,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "021cc4a7d9af7ddb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/khalid-jalil-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/007.mp3",
+    "bytes": 84800734,
+    "sha256": "c3598645bf723dcda8d5597a5f787b591e928d05b69a7cc3f1bf3c14b8505682",
+    "duration_ms": 3532382,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.093,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "7da2ca2a64b44981",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/khalid-jalil-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/008.mp3",
+    "bytes": 32541631,
+    "sha256": "e9fc1ab150ad7b2dd98054c0b2aeaf0fc8d0147ef2a71db89bbceab2c9fd6e5f",
+    "duration_ms": 1354919,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.085,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "b85f9481f94fe934",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/khalid-jalil-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/009.mp3",
+    "bytes": 64252190,
+    "sha256": "483747c6435264ee5b5773d7537e1fdb98ac89bbdbd365fcc7b852bcfb33b81f",
+    "duration_ms": 2676193,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.09,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "a31666af0674a974",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/khalid-jalil-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/010.mp3",
+    "bytes": 26196990,
+    "sha256": "b6dbebcd7f491b8d2bbe0133335956b3b1a04a0a1c9cbd5dec192fe62af0a933",
+    "duration_ms": 1635840,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.096,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "1afc311f2bf8367c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/khalid-jalil-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/011.mp3",
+    "bytes": 47227018,
+    "sha256": "c30ee61ae25a3a6beb8de92f53885ab6ed9dabb92f38e9f3abd9e1b5eb506729",
+    "duration_ms": 1966811,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "cd03aae7d6dd949e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/khalid-jalil-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/012.mp3",
+    "bytes": 48995619,
+    "sha256": "0ea439de29fe2947fd88d34a5d98bbc90fb94da7b6d158ca69457cda8ec3a86f",
+    "duration_ms": 2040503,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.075,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "47716fb273d2a6fb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/khalid-jalil-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/013.mp3",
+    "bytes": 20740124,
+    "sha256": "5b787121292773fb2dc1b04815fca38b55f348d2348d8a326e95cea7fe5c69bc",
+    "duration_ms": 863190,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bc77cb1e6114cfbc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/khalid-jalil-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/014.mp3",
+    "bytes": 17347539,
+    "sha256": "582309838fef0f25e978ccb416860f00a1550050a92ac5493417b506a3fbf51b",
+    "duration_ms": 1083794,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.115,
+   "flags": [
+    "10 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "dd326d5a766ef9cd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/khalid-jalil-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/015.mp3",
+    "bytes": 13877642,
+    "sha256": "f3300b63f14d34b49e4a16e4c35af333f83d5d0f3db29fd65dd9a33bf65becf3",
+    "duration_ms": 866926,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.115,
+   "flags": [
+    "6 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "6a89a9a13b6fc5d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/khalid-jalil-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/016.mp3",
+    "bytes": 29096797,
+    "sha256": "81c7ed816e4973a49b11f71a6895f2e3b8d033c96b31ba4df83257dc2bc457ca",
+    "duration_ms": 1817078,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.09,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "a55e4c49e3244c77",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/khalid-jalil-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/017.mp3",
+    "bytes": 36570965,
+    "sha256": "2e1287053755964f10437924f4a4084f8e61bbb5aa61b6981dd4b2f345235010",
+    "duration_ms": 1522808,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.1,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "ecfd248ae7e8d7ce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/khalid-jalil-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/018.mp3",
+    "bytes": 43407839,
+    "sha256": "86b307e2499bdde76b0cc16d7df8ccc69e3101d0d1ef3b6d36da528289986fa6",
+    "duration_ms": 1807680,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.095,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "2aa0068ddf91f961",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/khalid-jalil-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/019.mp3",
+    "bytes": 25741205,
+    "sha256": "57ba5ea1088840b314cccf9d7759fac48574de8ecd0a72fef87b3f10ef252ab0",
+    "duration_ms": 1071569,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.087,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d16669672a3a6ae5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/khalid-jalil-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/020.mp3",
+    "bytes": 30052023,
+    "sha256": "5e1c8d684d8163e836b6f006e6e261f7487d32a29f7208dd327f73484d5206de",
+    "duration_ms": 1251187,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.092,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "97b539fe5e59150b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/khalid-jalil-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/021.mp3",
+    "bytes": 30097822,
+    "sha256": "6dfcde416cc3f4c8dad9803b4614d7e312a8d6db56f80499fd2f62c7fdbdff75",
+    "duration_ms": 1253094,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.092,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "898f33ccbb0e1682",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/khalid-jalil-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/022.mp3",
+    "bytes": 31152325,
+    "sha256": "db503b6dfb8b1b64ca5a58c75d7f2134a416f5fb8d62e33847ba7f917c5d35e3",
+    "duration_ms": 1297032,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.095,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ffa703aa567d32f2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/khalid-jalil-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/023.mp3",
+    "bytes": 27581920,
+    "sha256": "65dad0cf7ec0be4737a8187e0d74df91c03bcc11befcd895da49faa6330215a4",
+    "duration_ms": 1148264,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.089,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "602bf46122f29c69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/khalid-jalil-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/024.mp3",
+    "bytes": 30940427,
+    "sha256": "f13080f447bcf76fa47b6b8f55f98697eb3ef4c52d9eb68014eed1adb98516d7",
+    "duration_ms": 1288202,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.086,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d6daa98f3fdc03a7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/khalid-jalil-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/025.mp3",
+    "bytes": 23980779,
+    "sha256": "6883cfca9bbbe5fb5c00cbb0f0039110ec97d4680d2ad8337e5a83f5468b67e6",
+    "duration_ms": 998217,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.098,
+   "flags": [
+    "7 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "68f05a06382f7162",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/khalid-jalil-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/026.mp3",
+    "bytes": 32462631,
+    "sha256": "787dcce6eb64e372c15b6aa76cd40060cfe97e4617792ae69151d60766e99b0e",
+    "duration_ms": 1351628,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.067,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d94521f782c28a6d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/khalid-jalil-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/027.mp3",
+    "bytes": 26935137,
+    "sha256": "a196cd9df49e92e9069a049bf171fa1747e70f5ee4c11d721c4d362805061c5e",
+    "duration_ms": 1683017,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.112,
+   "flags": [
+    "16 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "5d15c9aecac575b0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/khalid-jalil-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/028.mp3",
+    "bytes": 34715845,
+    "sha256": "5df0e065ce7518646bf41edb2f6c4d371abf7198b2bafbe65bf6e8f2082ef0c8",
+    "duration_ms": 1445512,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.091,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d05fd95332277217",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/khalid-jalil-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/029.mp3",
+    "bytes": 17032418,
+    "sha256": "2cc4fd236d9dae49ab42dbf7829e8d547062b5b0800a000bb6ee850d3e03361e",
+    "duration_ms": 1063053,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.082,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "28b31b9498692963",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/khalid-jalil-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/030.mp3",
+    "bytes": 19573390,
+    "sha256": "71775570bc7ccf1f7be3676af9804eaaa4e9877c6595cf2335131b262d9a4fbf",
+    "duration_ms": 814576,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a8a8565e3c5555df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/khalid-jalil-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/031.mp3",
+    "bytes": 13272642,
+    "sha256": "2a9f83bdaee1497eb84705c99981618ae5f87be8960cdb275279e6772d0247b0",
+    "duration_ms": 552046,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.094,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "26d96a512acae087",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/khalid-jalil-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/032.mp3",
+    "bytes": 10351757,
+    "sha256": "a4d9086869b09bd68a735c6c508d7fe26e343fcbd30511e4629822ab7fd42ab0",
+    "duration_ms": 430341,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.093,
+   "flags": [],
+   "has_letters": true,
+   "hash": "23a6f3ca0784aee8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/khalid-jalil-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/033.mp3",
+    "bytes": 33410567,
+    "sha256": "01a068c567c09915112090e8730cf13f034e7026e5076020975230e20c98a715",
+    "duration_ms": 1391125,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c63e809f17add902",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/khalid-jalil-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/034.mp3",
+    "bytes": 22010289,
+    "sha256": "5b3ffb0a20e7d5689547ec42bdb66b667811052328aededa0f06bfb69c7a399b",
+    "duration_ms": 916114,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "76c5bfece5734b83",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/khalid-jalil-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/035.mp3",
+    "bytes": 19374023,
+    "sha256": "facb4b4f702c0742cb226d2d092bc3db57bbf45cc2bc78c97dffe01b8d8fe4eb",
+    "duration_ms": 806269,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.087,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7f8c32f0902cb5d7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/khalid-jalil-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/036.mp3",
+    "bytes": 19428549,
+    "sha256": "6b31697cb23ae490a0390cc0666f791eee9bed1fa394a040bee2ec94c9fff5ab",
+    "duration_ms": 808542,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.094,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ec7b38610f6a8604",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/khalid-jalil-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/037.mp3",
+    "bytes": 21560804,
+    "sha256": "8b2e7730081ebc9a27192653f073c173e788b54cbc1ae70dd6b867959d966fbc",
+    "duration_ms": 897384,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b5ca064ecb2fea7a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/khalid-jalil-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/038.mp3",
+    "bytes": 19382166,
+    "sha256": "86b96cabd246b3fffd9a03e2195b787bdfee38fc6ba6826af701cd8c8aaec3c6",
+    "duration_ms": 806609,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c077de93429582b3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/khalid-jalil-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/039.mp3",
+    "bytes": 33279527,
+    "sha256": "df93120376864dd188e56c7d36f4bc887d39684cd9a135272b7e14d3919ae6f6",
+    "duration_ms": 1385665,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.087,
+   "flags": [
+    "7 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "005b2e711c07a293",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/khalid-jalil-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/040.mp3",
+    "bytes": 30137308,
+    "sha256": "83920960ba753235a7c99bb23484701265d4dc54b9e41dceb5abcb0a47f7acbc",
+    "duration_ms": 1254740,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.082,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "3e0ad73bd21970fa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/khalid-jalil-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/041.mp3",
+    "bytes": 21917522,
+    "sha256": "c8b3ce7d2c89fe2faf64f017f3f12acb25bca1ceea532607acfd7643a7cf7647",
+    "duration_ms": 912248,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.077,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "c58aeefe9687461f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/khalid-jalil-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/042.mp3",
+    "bytes": 21659222,
+    "sha256": "490443342f290abf6a5ba8c2811ee360433915b2c91692d9d2a0c442b80f1cc3",
+    "duration_ms": 901486,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "90a79a128a5f3f01",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/khalid-jalil-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/043.mp3",
+    "bytes": 23162001,
+    "sha256": "4539d8cfa5ba22c28a1ef94a48d685164f27361357034407f5db6a0757a54403",
+    "duration_ms": 964101,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "117c0427bf440d04",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/khalid-jalil-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/044.mp3",
+    "bytes": 8717948,
+    "sha256": "951e2726667a978f6309fa9edf3a0f87afd6562a69396dc8ef9b84a202e7a5e7",
+    "duration_ms": 362266,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.087,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2a3639577b366a3e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/khalid-jalil-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/045.mp3",
+    "bytes": 12541655,
+    "sha256": "882c5c01d3fcecb54803278ed38678b236b1e39a0458d8dd6e3171629612b015",
+    "duration_ms": 521587,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b4abae105242d304",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/khalid-jalil-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/046.mp3",
+    "bytes": 15425579,
+    "sha256": "bfcfec0b69041812bdf6514769226a085473bd3f85e276362bb36048d0bb1b6d",
+    "duration_ms": 641750,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.094,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "09221ec6114acb03",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/khalid-jalil-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/047.mp3",
+    "bytes": 14317749,
+    "sha256": "847aa8175ac9fc8eb3bfc4174f8a2aea84d1a6eaef87c2ad8b036fa9ae885b78",
+    "duration_ms": 595592,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.092,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "7dbea74b3bc4c5f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/khalid-jalil-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/048.mp3",
+    "bytes": 13711514,
+    "sha256": "bea1649bd2adadebbe7b81b443c744bc1093f648238f63a5543be97aaf1dd29e",
+    "duration_ms": 570331,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.128,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "6d7b3fc04fd96440",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/khalid-jalil-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/049.mp3",
+    "bytes": 9147409,
+    "sha256": "401a292981d358b5153372c06d973168bcbd1b2d365bed593ff1c2ac52b05e89",
+    "duration_ms": 380160,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "48842cc59b8a11f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/khalid-jalil-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/050.mp3",
+    "bytes": 12507155,
+    "sha256": "6a281f94358501822756af3e8e9e0c5758f24ba39e66038987109272317db88d",
+    "duration_ms": 520150,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.068,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "b323a15768f17fbd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/khalid-jalil-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/051.mp3",
+    "bytes": 8785677,
+    "sha256": "1d83885aaa65d9dd38cb13a595bffe81b0cf54715cab84badfe3ab5b7e351451",
+    "duration_ms": 365087,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.099,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0eeddf435bf89c11",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/khalid-jalil-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/052.mp3",
+    "bytes": 8035834,
+    "sha256": "832027cb5427f65c735924042b5c1c3b26258b2c57c8aac3982c6ae700824408",
+    "duration_ms": 333845,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.105,
+   "flags": [],
+   "has_letters": true,
+   "hash": "150d9d1a6ba6805b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/khalid-jalil-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/053.mp3",
+    "bytes": 9052729,
+    "sha256": "9616cce407ed9e89b3135c483a5dc626b4597b5330774f28e409d0be35d59ad3",
+    "duration_ms": 376216,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.102,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "604857e2b4d2179f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/khalid-jalil-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/054.mp3",
+    "bytes": 9143636,
+    "sha256": "1e99a7125f8dae74437be6627584f7a5b8285cf1e75cfb8f1f2e7bf535e194bc",
+    "duration_ms": 380003,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.094,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "409c7130ba58c53d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/khalid-jalil-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/055.mp3",
+    "bytes": 11239505,
+    "sha256": "170b236a7f1df7c3a4f0e1838a430d04b90e2fe1080495eb401c4e07b4260f72",
+    "duration_ms": 467331,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1695ef9564c4ba33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/khalid-jalil-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/056.mp3",
+    "bytes": 13273289,
+    "sha256": "268158b7b0448ac33ef136f54ac7033c45a0ea9fb617d37bcc2d877260b31efb",
+    "duration_ms": 552072,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "e641ac75021d676e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/khalid-jalil-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/057.mp3",
+    "bytes": 10750610,
+    "sha256": "860fa94783fef8694ad425a6fd9411634a2a9384b91ab7392716840bce8b1a22",
+    "duration_ms": 670198,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.11,
+   "flags": [
+    "5 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "eb1573330e3711f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/khalid-jalil-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/058.mp3",
+    "bytes": 11250797,
+    "sha256": "eb08c5916adee6ab5c41882715ea54be0cf7e22c8186acc7d4c906f09f56d63e",
+    "duration_ms": 467801,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bc1f2047c1c44416",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/khalid-jalil-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/059.mp3",
+    "bytes": 11230093,
+    "sha256": "77725333aecee2b29b82024ca5e613d85e969c5097f4dc64c4bd9af4c8bcca18",
+    "duration_ms": 466939,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.096,
+   "flags": [],
+   "has_letters": true,
+   "hash": "97f2101c8c727677",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/khalid-jalil-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/060.mp3",
+    "bytes": 9905394,
+    "sha256": "89353c69f08fa535ef4556ecc0289795fc3c2ac42ee2b324055e37ef03d3a8be",
+    "duration_ms": 411742,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e2f8d26c753d276c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/khalid-jalil-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/061.mp3",
+    "bytes": 5919286,
+    "sha256": "27adbb42817320b5acad835565d563c73d340c90fef386a0b35a0286ff3ded72",
+    "duration_ms": 245656,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "505eaeec0f0f07b8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/khalid-jalil-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/062.mp3",
+    "bytes": 4996438,
+    "sha256": "a977768e72816c423dd0b7e5a54ea948cb9ed38e85acfcc14cd9b9401fda45fe",
+    "duration_ms": 207203,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.091,
+   "flags": [],
+   "has_letters": true,
+   "hash": "67ce2feba931097e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/khalid-jalil-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/063.mp3",
+    "bytes": 5173252,
+    "sha256": "b6cbd56ef565fb7e97426e6d1e6bcb94e782ab24b8cb67a67dab54c861869ae9",
+    "duration_ms": 214570,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0843ff330c491a8b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/khalid-jalil-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/064.mp3",
+    "bytes": 6395780,
+    "sha256": "7f5162565a6f832fb9b853536aa18745f5e6868b68030c9384541ecfe265034b",
+    "duration_ms": 265509,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "62b323478c66dae1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/khalid-jalil-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/065.mp3",
+    "bytes": 7657796,
+    "sha256": "43dcfd8d52dbcf3d2864b40f730000606d06483bdccda90a0d896e9762b93f01",
+    "duration_ms": 318093,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "be2c79f313f52cd6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/khalid-jalil-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/066.mp3",
+    "bytes": 6671001,
+    "sha256": "63faf9f191de9ecddc6f2cf088a4efc070f2ba9597157344e95b216c350a18e8",
+    "duration_ms": 276976,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8c1e03c4580602aa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/khalid-jalil-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/067.mp3",
+    "bytes": 8666535,
+    "sha256": "ff2d2d9b25b7645330a5a2a502c6e9c4ddb54c4213461f498f3702064a543810",
+    "duration_ms": 360124,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c1141b0e55a046a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/khalid-jalil-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/068.mp3",
+    "bytes": 7807001,
+    "sha256": "ddf08e47ee1930e79a21e6229f50081fa817264e2a618b873f28a37d9996f030",
+    "duration_ms": 324310,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cfc174d03bc1483c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/khalid-jalil-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/069.mp3",
+    "bytes": 7612034,
+    "sha256": "1b4123bfb0b554a8e99159cad976d9cdff6982760b0cf34d9bf4968f84d5b9d2",
+    "duration_ms": 316186,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "891bc281320c7cec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/khalid-jalil-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/070.mp3",
+    "bytes": 6964413,
+    "sha256": "7b9fcaaeefa6a510aefc8273a02754b5a7f0a38d6091280ed95f1129726bf29b",
+    "duration_ms": 289202,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "77a9de3b783d8222",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/khalid-jalil-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/071.mp3",
+    "bytes": 5316783,
+    "sha256": "2778ff00dd905c7355f4babff44057cb898f826fe6a86afec90c71295c1184ca",
+    "duration_ms": 220552,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "083642140d819ab3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/khalid-jalil-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/072.mp3",
+    "bytes": 6472247,
+    "sha256": "35db9127a63414ffe9c608bd732e5858143a48bafd658dea62a99e817dafc672",
+    "duration_ms": 268696,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0aa77f50428f4ce3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/khalid-jalil-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/073.mp3",
+    "bytes": 5233444,
+    "sha256": "88fc794568ff78e9812503e45776483edfe8fc73b43c24688ace3f83933403ad",
+    "duration_ms": 217078,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "51812a61d8d731bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/khalid-jalil-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/074.mp3",
+    "bytes": 7768776,
+    "sha256": "3be632283cb227b70b85324e64f28e474ea6a02a555b4dc63ad1301ff2bb47bd",
+    "duration_ms": 322717,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4a6f088868c01676",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/khalid-jalil-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/075.mp3",
+    "bytes": 5188293,
+    "sha256": "6542abc4af5b2df143da0feec1dc4b5093e992f4a514ba2115b6bab6bf8df84e",
+    "duration_ms": 215197,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.094,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cf0e08360c2de19d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/khalid-jalil-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/076.mp3",
+    "bytes": 7274730,
+    "sha256": "330ba0487560168be0c22c14cd3dd47fc4865959a59b6ba8769523b8fd182872",
+    "duration_ms": 302132,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.088,
+   "flags": [],
+   "has_letters": true,
+   "hash": "53f61628d602cd0d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/khalid-jalil-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/077.mp3",
+    "bytes": 5719313,
+    "sha256": "316d2722d2e9ac9ac6d1e160405abfa43f63b4296cce013c85ebb7b5945445e6",
+    "duration_ms": 237322,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a8064131414ac67f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/khalid-jalil-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/078.mp3",
+    "bytes": 6022741,
+    "sha256": "f93a3dcde85fadff52f38527612b4a47a432e7176d91d069918d75e79197ed8f",
+    "duration_ms": 249966,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dc04136ff7efcce8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/khalid-jalil-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/079.mp3",
+    "bytes": 6756898,
+    "sha256": "d9a42439a555fb2f76dd7da2048c5cb088235d20d9d640265d284683d6eb088c",
+    "duration_ms": 280555,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1e85b5398ba93167",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/khalid-jalil-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/080.mp3",
+    "bytes": 4908659,
+    "sha256": "8acb822cd3c85750b88a11696512e7b3962315b08edb89963835bb389fb306a6",
+    "duration_ms": 203546,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1fbcc3cbef2e073d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/khalid-jalil-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/081.mp3",
+    "bytes": 2827880,
+    "sha256": "ba15820048eb6c0361a47eb2245066cef1ab1fc5f1744c0300597881fc0307ff",
+    "duration_ms": 116846,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5d04a6da4cc578c1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/khalid-jalil-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/082.mp3",
+    "bytes": 3804010,
+    "sha256": "7f39282d0bbca5298befec7a44fe2b86d23a53a88fc9f5acf31f2a045981dd5e",
+    "duration_ms": 157518,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cf0f9eca9f14e960",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/khalid-jalil-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/083.mp3",
+    "bytes": 5642836,
+    "sha256": "8d7f55526675bc4cce6f531781567d9124f1eda9584528843a115a57a11a397c",
+    "duration_ms": 234136,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "549f83dcf9d1ab88",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/khalid-jalil-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/084.mp3",
+    "bytes": 3260464,
+    "sha256": "16948d0cbc28bd6b04f0e4ddae170431926950c3608ce8fd25ea8b8f8e24fa3c",
+    "duration_ms": 134870,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "482692dfe9f0c04d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/khalid-jalil-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/085.mp3",
+    "bytes": 3783317,
+    "sha256": "e1df06c2de6c9fe42590c144600d01a7811f3a2c07128eaa0a1bae24f3c3c58b",
+    "duration_ms": 156656,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "76ee2ec14c7e5f27",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/khalid-jalil-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/086.mp3",
+    "bytes": 1946388,
+    "sha256": "70c15a0964af5db2f75cee7538ffcc5c4123f62ff318dbbda0520aa413419069",
+    "duration_ms": 80118,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.089,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7dc81315edc8a916",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/khalid-jalil-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/087.mp3",
+    "bytes": 1941369,
+    "sha256": "f26750dc296817676e16e301e8d0d60db40f3bd6800019118172f42c1097e0fd",
+    "duration_ms": 79909,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a48e8c00017f7899",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/khalid-jalil-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/088.mp3",
+    "bytes": 2718155,
+    "sha256": "601d7e88b37c7ad5d6df9b3b85540b4389381b49328fe8287323c81df72addf4",
+    "duration_ms": 112274,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "170935af2b3024ec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/khalid-jalil-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/089.mp3",
+    "bytes": 4205238,
+    "sha256": "71b34d32c4036e19586c6cd57d43e0b3e0da3bd9ce13dd80bc6acd52a32edb1a",
+    "duration_ms": 174237,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "368841c6d162efc8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/khalid-jalil-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/090.mp3",
+    "bytes": 2354516,
+    "sha256": "1f38d36099b284ed4f1e9d4330a884fd1efab1e656147d829f310beb0d1a00bf",
+    "duration_ms": 97123,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.086,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8819a05dd32d8fc5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/khalid-jalil-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/091.mp3",
+    "bytes": 1581500,
+    "sha256": "af06f2cc21c88e9d88879d3f5f30b2e3afebe6b2d6293a7f7bf997651c42b41c",
+    "duration_ms": 64914,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.103,
+   "flags": [],
+   "has_letters": true,
+   "hash": "adc0930164090f1a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/khalid-jalil-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/092.mp3",
+    "bytes": 2145118,
+    "sha256": "38b05cc80e7afe3aa845b21f4034acb666d9ea7a1f2af01700ba817a2856a586",
+    "duration_ms": 88398,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.126,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f5a6f5ae0061a3bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/khalid-jalil-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/093.mp3",
+    "bytes": 1164590,
+    "sha256": "01ad1baaa39ad97d95377b51e4825d9837527a5344d5c648d58af6dce1c087d9",
+    "duration_ms": 47543,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.09,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2ddf84cb6484242f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/khalid-jalil-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/094.mp3",
+    "bytes": 834825,
+    "sha256": "f0079e3ea402f59209f60f7e83d2966a8fdff0d8910cd5d784ec43678d68bf75",
+    "duration_ms": 33802,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f0105705b1d0d5b8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/khalid-jalil-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/095.mp3",
+    "bytes": 937004,
+    "sha256": "7b166165f83afaa64010e3268c4324a279cce8880544ba98dcacdddcb3d02583",
+    "duration_ms": 38060,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cf0fb905e33abcb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/khalid-jalil-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/096.mp3",
+    "bytes": 1807825,
+    "sha256": "5c0677229ea50dc0bdb0bc74e5ce5e37c8383fad367f5d5fcf3442dd2eeb689c",
+    "duration_ms": 74344,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.106,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d73b08afaecd6c46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/khalid-jalil-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/097.mp3",
+    "bytes": 886862,
+    "sha256": "2e79fffe7019a97bfee4af5508b29c3c5f1c1e1b5bbc785cbaf9ea6dbeb11212",
+    "duration_ms": 35971,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "97e51abde0ba3303",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/khalid-jalil-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/098.mp3",
+    "bytes": 3082407,
+    "sha256": "4d3ec39ca3786d78a03c2adab069d614cb1af1c3efe99afa20dc38d93d36a8b0",
+    "duration_ms": 127451,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "08db6a2952bf6fc6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/khalid-jalil-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/099.mp3",
+    "bytes": 997206,
+    "sha256": "abef4f780d45c7d2af252647f90c03824d13ffec7fd679dc774f97754ddf587b",
+    "duration_ms": 40568,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.098,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8792480963565353",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/khalid-jalil-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/100.mp3",
+    "bytes": 1022285,
+    "sha256": "97a1bafcbbbae75d21b1c649bae4e5bfa5cde54076d2b67c9a90c310024f4b75",
+    "duration_ms": 41613,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.049,
+   "flags": [],
+   "has_letters": true,
+   "hash": "429a56aa4cb24327",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/khalid-jalil-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/101.mp3",
+    "bytes": 1338890,
+    "sha256": "ca8118dd1a8891f5e7e8196b3eab28f0ff9a4cd70e8182958bf2018c2b9fb73d",
+    "duration_ms": 54805,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d411e8226c8c77ae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/khalid-jalil-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/102.mp3",
+    "bytes": 811005,
+    "sha256": "29c4f2fa6572531df0b86f6ba563ead8e3f82f6f7b5b69779719aee0aa467205",
+    "duration_ms": 32810,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.011,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8de05c608f21ad02",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/khalid-jalil-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/103.mp3",
+    "bytes": 560842,
+    "sha256": "62f39f97cdcee0f447a8d23c54ffa7c9be55d7e0fafb8d6c04ec84465c8ac691",
+    "duration_ms": 22387,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.094,
+   "flags": [],
+   "has_letters": true,
+   "hash": "502b0750cb1be7c6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/khalid-jalil-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/104.mp3",
+    "bytes": 996576,
+    "sha256": "cb2a33d409a29bbf0fb1c6b9f2ee03a87c8c2edd3f59eb26def9738b85112e7c",
+    "duration_ms": 40542,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.105,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5df74642a3450e91",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/khalid-jalil-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/105.mp3",
+    "bytes": 666799,
+    "sha256": "4376dd89ddccfe21f422d407848808f8f2bcda720b190112af19c78daaa2a1be",
+    "duration_ms": 26802,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d3a1f900ccac381e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/khalid-jalil-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/106.mp3",
+    "bytes": 648602,
+    "sha256": "d6b2f9bbe44c7736609b03db0b92c41699191f3ea41555c2028274a4ee60ff6c",
+    "duration_ms": 26044,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "85c2b89e1453ae24",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/khalid-jalil-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/107.mp3",
+    "bytes": 894388,
+    "sha256": "29439cd781296553854e76b5033cf8243ca35feedf0eeebe5f42668292247f07",
+    "duration_ms": 36284,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.103,
+   "flags": [],
+   "has_letters": true,
+   "hash": "47fd3c44422c70ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/khalid-jalil-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/108.mp3",
+    "bytes": 418544,
+    "sha256": "ec6c3baf500e3365f168aab3954744eba234febcae4f4eb134fb57483b0de936",
+    "duration_ms": 16457,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8da04337301660b8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/khalid-jalil-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/109.mp3",
+    "bytes": 745181,
+    "sha256": "a60d5b036528a22b5348a0f55bdcfe892e32f2e4a127ed896b4a4b0a7496780a",
+    "duration_ms": 30067,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bb16f88955131a21",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/khalid-jalil-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/110.mp3",
+    "bytes": 698143,
+    "sha256": "49a84d0581c80631753765b0d4f19f342acb0f85903e5fe0f6c512fec9e0f3c0",
+    "duration_ms": 28108,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.114,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fe839c8b6f775862",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/khalid-jalil-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/111.mp3",
+    "bytes": 768994,
+    "sha256": "39d6896f50f2a19d0ead66b57b7828f9750bfd6af8390959ddce983b96d5c200",
+    "duration_ms": 31060,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "082f76af95a46d01",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/khalid-jalil-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/112.mp3",
+    "bytes": 508818,
+    "sha256": "db4dcb4e7f7fd3970fad1d28ed554a7bd1f640be80b59252265b0e66c3d38b73",
+    "duration_ms": 20219,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.142,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8826747cac730189",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/khalid-jalil-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/113.mp3",
+    "bytes": 646112,
+    "sha256": "4f8d45898c088310161532c3c40889bc09ef71b05afef67a47e57156c5eadfc2",
+    "duration_ms": 25940,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "49b608052261b40c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/khalid-jalil-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/114.mp3",
+    "bytes": 819140,
+    "sha256": "203e576322a382ac4d0e365825dc2375943b61b8eaf01cba61fe522ca7133a74",
+    "duration_ms": 33149,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.008,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3c9988323ae5e797",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}

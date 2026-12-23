@@ -3,6 +3,7 @@
   "12": "idrees-abkar-r1",
   "13": "zain-ahmad-r1",
   "18": "jamal-abdullah-r1",
+  "20": "khalid-jalil-r1",
   "22": "khalid-abdulkafi-r1",
   "36": "sayed-ramadan-r1",
   "38": "shirzad-taher-r1",
@@ -18,6 +19,7 @@
   "83": "fahad-kandari-r1",
   "86": "nasser-qatami-r1",
   "107": "muhammad-luhaidan-r1",
+  "125": "mustafa-ismail-r1",
   "225": "abdulrahman-oosi-r1",
   "231": "hazza-balushi-r1",
   "253": "islam-sobhi-r1",
@@ -31,8 +33,10 @@
  "qf_recitation": {},
  "qul_recitation": {
   "14": "fares-abbad-r1",
+  "88": "mustafa-ismail-r1",
   "104": "nasser-qatami-r1",
   "162": "abdullah-juhani-r1",
+  "170": "khalid-jalil-r1",
   "177": "badr-turki-r1"
  },
  "audio_base": {
@@ -54,8 +58,10 @@
   "https://cdn.mp3quran.net/audio/islam-sobhi/r1/": "islam-sobhi-r1",
   "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/": "jamal-abdullah-r1",
   "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/": "khalid-abdulkafi-r1",
+  "https://cdn.mp3quran.net/audio/khalid-jalil/r1/": "khalid-jalil-r1",
   "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/": "muhammad-luhaidan-r1",
   "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/": "mukhtar-haj-r1",
+  "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/": "mustafa-ismail-r1",
   "https://cdn.mp3quran.net/audio/nasser-qatami/r1/": "nasser-qatami-r1",
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/": "saber-abdulhakam-r1",
   "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/": "saber-abdulhakam-r2",

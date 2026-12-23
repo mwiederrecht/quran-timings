@@ -1,0 +1,2254 @@
+{
+ "id": "mustafa-ismail-r1",
+ "reciter": {
+  "id": "mustafa-ismail",
+  "name_en": "Mustafa Ismail",
+  "name_ar": "مصطفى إسماعيل"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/",
+  "mp3quran": {
+   "reciter_id": 125,
+   "moshaf_id": 125
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": 88,
+  "name_as_published": "Mustafa Ismail"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 28.74
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 28.74,
+    "unexplained_per_hour": 0.1,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0,
+    "pause_share": 1
+   }
+  },
+  "fit_median": 0.07,
+  "surahs_flagged": 2,
+  "boundaries_in_pause": 1,
+  "repeats_found": 352
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "0d9130ea2b22c301106e8613c6a4605b0419e0c2"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-23",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-23",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "0d9130e"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/mustafa-ismail-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/001.mp3",
+    "bytes": 667784,
+    "sha256": "29175e60360e29c3eb388c52f63297fe5dd56b382920dedb20474630b492011c",
+    "duration_ms": 41587,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3b4c9999b9ee8df5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/mustafa-ismail-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/002.mp3",
+    "bytes": 110457692,
+    "sha256": "30f00a40ebffdf198d03e2842b974cdb03f74436d8312278953b2d2725aac1f9",
+    "duration_ms": 6903040,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d5ba475ad2d1481c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/mustafa-ismail-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/003.mp3",
+    "bytes": 61907967,
+    "sha256": "1a89e87f584785a64119bf5c43bf5645c0db35e2809af39bad2e7252dd6ed781",
+    "duration_ms": 3868682,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "30dfc2d6b133d92b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/mustafa-ismail-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/004.mp3",
+    "bytes": 76041257,
+    "sha256": "d0622bf46218ec8a9101d27a53ba956ef8e132f8d9decee020b8ee4dcb095adf",
+    "duration_ms": 4752013,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e8f7239d856bf3f3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/mustafa-ismail-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/005.mp3",
+    "bytes": 49686008,
+    "sha256": "899c333558ae032437fdd0e79261f31b09f065db7d1fd6691408a2bacf34756e",
+    "duration_ms": 3104810,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "53159f885a2984fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/mustafa-ismail-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/006.mp3",
+    "bytes": 56649622,
+    "sha256": "7ad24c05d9e9c69cee6ca92dd0b433478f4660b9246fa960184db27756d3a591",
+    "duration_ms": 3540036,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c1fbe00412f004be",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/mustafa-ismail-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/007.mp3",
+    "bytes": 70522105,
+    "sha256": "082a7000b0aad8f8cd5aada9ae722a269a731132e564d01281f4a7d7067e32c6",
+    "duration_ms": 4407066,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "840e81dd8b50c6be",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/mustafa-ismail-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/008.mp3",
+    "bytes": 28536852,
+    "sha256": "5306c0c71efdb4a820d62377b3e9f5660649326482d92725c78b37ce77e55c7d",
+    "duration_ms": 1782988,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "32858a8c3cb85c6c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/mustafa-ismail-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/009.mp3",
+    "bytes": 50622653,
+    "sha256": "e3806078a24d3fbcac6e459c5f7edbb8d3ca79fb985791e87ccec27b8cfd06cb",
+    "duration_ms": 3163350,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4881887102a06f5e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/mustafa-ismail-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/010.mp3",
+    "bytes": 36519448,
+    "sha256": "6384f303248d12de1a4fa7d33369e205800b5c3710df22422d673120cb22a0ff",
+    "duration_ms": 2281900,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f07507cc69825de1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/mustafa-ismail-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/011.mp3",
+    "bytes": 45737954,
+    "sha256": "613f3c8a2eeb8c12b3824d50f173ff86c2ce6999e3cfd97ecdd7a2289cb38d88",
+    "duration_ms": 2858057,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "abf0f4c818553a14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/mustafa-ismail-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/012.mp3",
+    "bytes": 42701482,
+    "sha256": "02bac36c7389bed77ed4f215d32a3023cc56940c906b4a9ad3f41b70d030d087",
+    "duration_ms": 2668278,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7a239faa82775943",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/mustafa-ismail-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/013.mp3",
+    "bytes": 20637421,
+    "sha256": "958ac41d3abe1388c7917ad5da2a10624a5fb94f7cbf0e7ddcff1e80732c9ee7",
+    "duration_ms": 1289274,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9dc1f441c7d465cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/mustafa-ismail-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/014.mp3",
+    "bytes": 20821323,
+    "sha256": "0b1525761f5da128c51e9a16e320559805bd4ef204d7bfc0ab523df8e7317c6d",
+    "duration_ms": 1300767,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dceda8e63de94059",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/mustafa-ismail-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/015.mp3",
+    "bytes": 14974492,
+    "sha256": "e205348f78987bb74308565e76cc9b9ff53af7c54f60638dfc34fe23886f40fd",
+    "duration_ms": 935340,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9d362e7a2357dda0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/mustafa-ismail-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/016.mp3",
+    "bytes": 41881032,
+    "sha256": "8ce2ba0b22a63994b5da33b0eb1f2d5a5aa59b8ad076fb6f6b2398bf801fc133",
+    "duration_ms": 2616999,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1567a30c9b03b294",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/mustafa-ismail-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/017.mp3",
+    "bytes": 34431746,
+    "sha256": "d40933fe0e8853f3a6a0e35de461e8454135b04093b30a38a043ab4b0967e01c",
+    "duration_ms": 2151419,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.071,
+   "flags": [],
+   "has_letters": true,
+   "hash": "632dcb381f6d66fc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/mustafa-ismail-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/018.mp3",
+    "bytes": 37731116,
+    "sha256": "cfaedc6092489dab1049e676ab17674b790c779f0015fc1ad3ebf105cf5ff87c",
+    "duration_ms": 2357629,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0928479febfec490",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/mustafa-ismail-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/019.mp3",
+    "bytes": 23539310,
+    "sha256": "fa11e0959a41f6bac8236bd8f0872108df9ebf102ba0904ec627a8bfe85d2301",
+    "duration_ms": 1470642,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "49402670b6f4496d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/mustafa-ismail-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/020.mp3",
+    "bytes": 24813665,
+    "sha256": "18a336e3c00f1196a389181d84849069030bce8357f1440872f2e7c731d4248d",
+    "duration_ms": 1550289,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.081,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3de0994a29cbf171",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/mustafa-ismail-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/021.mp3",
+    "bytes": 21870407,
+    "sha256": "d8824a25156a7f53368ee6c0f26da87b9990a2ecea637ba78e7c83869de01f07",
+    "duration_ms": 1366335,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.049,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e9693fd49762b5b7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/mustafa-ismail-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/022.mp3",
+    "bytes": 24175446,
+    "sha256": "7ae7a3eed7902a6501fe0458e3b11a34fd140c1a8e1c6019ca299719bab8236d",
+    "duration_ms": 1510400,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4304af4864260f1f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/mustafa-ismail-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/023.mp3",
+    "bytes": 21182448,
+    "sha256": "e87a690943972586daea2e1267ff3e3f792e405bed261b31e29561070540dd0b",
+    "duration_ms": 1323337,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "03b9155f84a7d37e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/mustafa-ismail-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/024.mp3",
+    "bytes": 26275270,
+    "sha256": "2397ddcc6aefa288f7dcc53dc116ce7c646d6158479b58eaf7a7fb2073af9947",
+    "duration_ms": 1641639,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "10bfc53320461a16",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/mustafa-ismail-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/025.mp3",
+    "bytes": 19285745,
+    "sha256": "4e589b7277b43b6a5c34f4e147d06bfec5afda09e7dd6676b177fc48f0d5297e",
+    "duration_ms": 1204794,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f0143eff01e34fdb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/mustafa-ismail-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/026.mp3",
+    "bytes": 29396184,
+    "sha256": "e8e83c91d1334eb27c7a143ba7c3f65eb39772e15faeddab4ca68e8723f41e81",
+    "duration_ms": 1836696,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f4f625ee12c60399",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/mustafa-ismail-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/027.mp3",
+    "bytes": 25369973,
+    "sha256": "39e863c15fb577db86863b687ed94243b5116aa67177d6056319a7303253422e",
+    "duration_ms": 1585058,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "32b015907b939f8e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/mustafa-ismail-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/028.mp3",
+    "bytes": 31107719,
+    "sha256": "de7eb3abfd8301086245f0c3c6fd48fd6ea52afec72e33529456e80ec8eadf6b",
+    "duration_ms": 1943667,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bbbae582cf9882d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/mustafa-ismail-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/029.mp3",
+    "bytes": 21868319,
+    "sha256": "2e11942fbc72b7d823094ab15fbb24a0138743b2101cb7904b2cce87d2c26b77",
+    "duration_ms": 1366204,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "80d70569e11fb9b8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/mustafa-ismail-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/030.mp3",
+    "bytes": 16747475,
+    "sha256": "ce371630a927f29a943a3aa015de5e2a0597f9112d40041a9f9b9ff79915a97e",
+    "duration_ms": 1046152,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7549e06d88d30f93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/mustafa-ismail-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/031.mp3",
+    "bytes": 10715068,
+    "sha256": "e1c7a2d066c9a988874cc324d82ddcb855e0b2481dfe00e55c07978cf7e1cd57",
+    "duration_ms": 669127,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ce937dab207df518",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/mustafa-ismail-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/032.mp3",
+    "bytes": 7761774,
+    "sha256": "1fd72cac61fa38896ff73a294b8235d5e9dcc65c82a69fbbfeab355c4e365a4b",
+    "duration_ms": 484545,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0d008746d0cbee3a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/mustafa-ismail-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/033.mp3",
+    "bytes": 29189704,
+    "sha256": "b933246afb5cc64a0fae5ba5108d122924fd4e3eb6b3df04374a1faa1c835f60",
+    "duration_ms": 1823791,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2286f89983033026",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/mustafa-ismail-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/034.mp3",
+    "bytes": 18998181,
+    "sha256": "80b36b4ad841cdb905331f2f8ddae9cbbb87e286599928eaa92833c244db2b34",
+    "duration_ms": 1186821,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4ae084ee3633cacc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/mustafa-ismail-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/035.mp3",
+    "bytes": 17857988,
+    "sha256": "0f43b8c42bc08e14c9c273c633758926177cdb8774280fc16321a709ffc59600",
+    "duration_ms": 1115559,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.078,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ac261393736c0c44",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/mustafa-ismail-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/036.mp3",
+    "bytes": 16202036,
+    "sha256": "5d0fced45e9f748c40fdc070a4a7adf29e34ff620d357ef44b1b58b72417f74f",
+    "duration_ms": 1012062,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "38fa13f529bedeea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/mustafa-ismail-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/037.mp3",
+    "bytes": 19451675,
+    "sha256": "ea681fd53dee2704e52ee0dd8a5d20a9d417c38a9568a1f3a63208b695b91f4e",
+    "duration_ms": 1215164,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b67756fc993fd9fd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/mustafa-ismail-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/038.mp3",
+    "bytes": 15045119,
+    "sha256": "73427642bc8bf413051330f0a42281aa61b6f0cf695c22f31a7c22fd3b075d9c",
+    "duration_ms": 939755,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7a28ea22e58908aa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/mustafa-ismail-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/039.mp3",
+    "bytes": 24738021,
+    "sha256": "2c6a617f06c29c953a69b9e40f644a7b74ca262f0f6dc0482a03d5c3da218484",
+    "duration_ms": 1545561,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "eedd0d5ff2942482",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/mustafa-ismail-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/040.mp3",
+    "bytes": 27904893,
+    "sha256": "81070ea0e985eb927bf47446ec7f077c045d8f62e69b917ff88249bdfb4cc226",
+    "duration_ms": 1743491,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fab1eb2efccc7f52",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/mustafa-ismail-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/041.mp3",
+    "bytes": 19169968,
+    "sha256": "2db3532f9a45ece95025c5ea45ed3c31376d08d18c8f198a9197916daf360e82",
+    "duration_ms": 1197558,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b085c8b89de88d18",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/mustafa-ismail-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/042.mp3",
+    "bytes": 20846823,
+    "sha256": "561acb7e696cb041e1e7b5e0a3b5416e29bcb567bcf72169793c01a95cfe5433",
+    "duration_ms": 1302361,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6368e68a5afb7791",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/mustafa-ismail-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/043.mp3",
+    "bytes": 19587932,
+    "sha256": "6f25c3e83057ec37b4b1cde2c7a7f9513786bd19993c1d9c6156968a0d8586d4",
+    "duration_ms": 1223680,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9b2d6f196987e45c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/mustafa-ismail-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/044.mp3",
+    "bytes": 8658715,
+    "sha256": "14e4b591801a799bb5a9147eae773763b8311e615c9e65c99a1602f2baead9ce",
+    "duration_ms": 540604,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f918e1fd93c72022",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/mustafa-ismail-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/045.mp3",
+    "bytes": 11610763,
+    "sha256": "5cf04ac28ddbe59c4de91c07ac8f7c7165f439c44b7bf210b1fb7b17c2113d5c",
+    "duration_ms": 725107,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "601bdaa6a90cdeb3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/mustafa-ismail-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/046.mp3",
+    "bytes": 14023219,
+    "sha256": "dfb380a6c35db06435118d57b2be9a327dc50ca42ca8d71fc5c633b1537a1c36",
+    "duration_ms": 875886,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cdc31d9610e33ed4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/mustafa-ismail-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/047.mp3",
+    "bytes": 13200257,
+    "sha256": "3afba1d54701cc567f0adb15ede5edebf6a0b55904809c09ecd064b15367d37f",
+    "duration_ms": 824451,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3b9c2b5571fb4627",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/mustafa-ismail-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/048.mp3",
+    "bytes": 13846838,
+    "sha256": "8c4bf05e24dce80a111891cf851606e07cef174e9f96619fc4a44ebc822f0ee0",
+    "duration_ms": 864862,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.081,
+   "flags": [],
+   "has_letters": true,
+   "hash": "91a8b29854661ebd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/mustafa-ismail-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/049.mp3",
+    "bytes": 8410449,
+    "sha256": "baf8eb8fe56f137a75d79214d1fe7a5313d61fb35e043c74184a31058fa5c605",
+    "duration_ms": 525087,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f43c2c6648c23461",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/mustafa-ismail-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/050.mp3",
+    "bytes": 8019643,
+    "sha256": "661ea29356409cb42feb4f87aecb6eebb10b7c35416864597ad534f7b5dcf133",
+    "duration_ms": 500663,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "58bee3cc1079bfc3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/mustafa-ismail-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/051.mp3",
+    "bytes": 8447647,
+    "sha256": "5a725074dfbbb909ba452f45af0783e86ca376c1816f893a7df78dbb3ea25c89",
+    "duration_ms": 527412,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0befdc72f60c5ef2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/mustafa-ismail-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/052.mp3",
+    "bytes": 7212152,
+    "sha256": "5edd5a9121d982554f2fcb837697faafea2ca317449484fda4718a41f66e3b9b",
+    "duration_ms": 450194,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "726ddca6b20f1e99",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/mustafa-ismail-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/053.mp3",
+    "bytes": 8272099,
+    "sha256": "35d82924baf4800508dbe47af59909911c492c2fbac131e319f2915d571f77dc",
+    "duration_ms": 516441,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.12,
+   "flags": [],
+   "has_letters": true,
+   "hash": "52f4bf6d97a69abe",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/mustafa-ismail-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/054.mp3",
+    "bytes": 8481080,
+    "sha256": "89cbf3b442bf61fc06bb32bff8d992d9d7ef21ab0b7fceae46e96a96019fe1bd",
+    "duration_ms": 529502,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.098,
+   "flags": [],
+   "has_letters": true,
+   "hash": "01de054a41559322",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/mustafa-ismail-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/055.mp3",
+    "bytes": 9813118,
+    "sha256": "cdfc884123ec4413cdced23a51d541840cef8f406f494ba7f805d8683bc0e06a",
+    "duration_ms": 612754,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d55c40d6ab18c771",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/mustafa-ismail-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/056.mp3",
+    "bytes": 10097750,
+    "sha256": "7149053bd4ae3a7bb0e46029f85d9f170372a1f93017f0ee8b721aa990f34844",
+    "duration_ms": 630544,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.071,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a9114831e06ce712",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/mustafa-ismail-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/057.mp3",
+    "bytes": 13490739,
+    "sha256": "5b0ddcfcbaf6d6eec8238e6595c63c01d973972d8859270a1b129840d50936b3",
+    "duration_ms": 842606,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b1b4463b7bce9594",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/mustafa-ismail-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/058.mp3",
+    "bytes": 11395518,
+    "sha256": "17aa53d9e7d77223e2e572ffba8d82d8e2fb39390466252befc00892e66cef86",
+    "duration_ms": 711654,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f57595c8904d13d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/mustafa-ismail-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/059.mp3",
+    "bytes": 11020182,
+    "sha256": "29a569bd4ac993d9aa487688624519958880d3400c060a0aa99d28cf09550726",
+    "duration_ms": 688196,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.071,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c44fa4d7f7ed0e5c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/mustafa-ismail-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/060.mp3",
+    "bytes": 9595787,
+    "sha256": "8f0a863c3767c74797c5436bf1bccd6516ec4e0a21deb9cb3ff34ef066c25eb9",
+    "duration_ms": 599171,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d490eb216e13be5b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/mustafa-ismail-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/061.mp3",
+    "bytes": 5342205,
+    "sha256": "0da684c301b7afe60907f766b21c972f610563e890f4d303a565137fb45b9748",
+    "duration_ms": 333322,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fe77048da6f96175",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/mustafa-ismail-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/062.mp3",
+    "bytes": 4030237,
+    "sha256": "ff5aef311cd58d940d4090ace1e5b40cf32e921bbef9021a0d862cecab8c4751",
+    "duration_ms": 251324,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6c2d9c1d18984514",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/mustafa-ismail-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/063.mp3",
+    "bytes": 4622907,
+    "sha256": "86a8e227b5db83e4ac0cc49bffb46fb42c8d94a3795752d1870fb02a8809caa7",
+    "duration_ms": 288366,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1297ad5237442cf3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/mustafa-ismail-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/064.mp3",
+    "bytes": 5979183,
+    "sha256": "93eca91aba2068f3167490eb34cc1ace5888dc1cc558249bc811390d696379fa",
+    "duration_ms": 373133,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7b769c7cb685837e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/mustafa-ismail-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/065.mp3",
+    "bytes": 5698308,
+    "sha256": "ba78e773bb82bea39f37955d07a1bafa9c11d2c140949ad306ce4f33fd151ace",
+    "duration_ms": 355579,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e3afb45e087eaf00",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/mustafa-ismail-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/066.mp3",
+    "bytes": 4953925,
+    "sha256": "b651fd8ba3898b319582979f879f485481bde22b24a55f7ff5b954bee26f40d9",
+    "duration_ms": 309055,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.089,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "cb93c0988ea2654a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/mustafa-ismail-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/067.mp3",
+    "bytes": 6056079,
+    "sha256": "80a93887a9b50f7ea5c1e551b7e2eea6571567d931018e532e8095939f919732",
+    "duration_ms": 377940,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ab6153d30e4a179f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/mustafa-ismail-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/068.mp3",
+    "bytes": 5996731,
+    "sha256": "01b23db30742edd32535ed876b01d6e8e847f22c7855216499a804fa3bd5059c",
+    "duration_ms": 374230,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3d1682b0654ff664",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/mustafa-ismail-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/069.mp3",
+    "bytes": 5661112,
+    "sha256": "0dd2b75adf53e5880e4a57e5cb83358ed2540e8eee18cca066e0a5b13b249405",
+    "duration_ms": 353254,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "db4b34bb75b9118f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/mustafa-ismail-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/070.mp3",
+    "bytes": 4929267,
+    "sha256": "aa2053daf02f739d4d3355ff5ad769c8709f573e2bf2391224d3866d0e285b9b",
+    "duration_ms": 307514,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "220662bf52164c6c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/mustafa-ismail-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/071.mp3",
+    "bytes": 4895400,
+    "sha256": "f50a08095ddd3426a58dff5413da28a7bffee508700263435586b4832fc3536f",
+    "duration_ms": 305398,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2157892e5a4789a7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/mustafa-ismail-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/072.mp3",
+    "bytes": 5707083,
+    "sha256": "50e3f215d578caec5ef3393a51265312ffc791f41b3a5f2a7f8d8f34646d5c96",
+    "duration_ms": 356127,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8934f4ddc957c06c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/mustafa-ismail-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/073.mp3",
+    "bytes": 4047377,
+    "sha256": "7a66b63ca875d44f9e09809419399ca2b873e5dccb79c22be67201b030fec518",
+    "duration_ms": 252395,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.086,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4e8919caaa90549a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/mustafa-ismail-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/074.mp3",
+    "bytes": 5434588,
+    "sha256": "5c3045991da7beb2bb3e120e78094efe9489908e552caeb7f0c75ee913b2625f",
+    "duration_ms": 339096,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1d71774d1fdc7302",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/mustafa-ismail-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/075.mp3",
+    "bytes": 3629832,
+    "sha256": "f01c323e7a527a041ed6a1723b042d8c07a6d210e16fb1f272ba5ee66d10227f",
+    "duration_ms": 226299,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.089,
+   "flags": [],
+   "has_letters": true,
+   "hash": "24092b1609b896d1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/mustafa-ismail-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/076.mp3",
+    "bytes": 5643137,
+    "sha256": "edbfae6120f9075df441f608f92cf0fc90c744db00244d3f72259e5e9b0efe5c",
+    "duration_ms": 352131,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d48e82072c89142d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/mustafa-ismail-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/077.mp3",
+    "bytes": 4594902,
+    "sha256": "6d21c5c0913091c96c9a123df2f5b160f655b3a9906615b035d28250c8dac974",
+    "duration_ms": 286616,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7407dea10b705063",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/mustafa-ismail-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/078.mp3",
+    "bytes": 4310265,
+    "sha256": "fc5adb970b234c0a1cc9f850ab673f08294c7d4317fa4bb6f7a1eff457eb778c",
+    "duration_ms": 268826,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1015515727dc6f2b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/mustafa-ismail-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/079.mp3",
+    "bytes": 4451540,
+    "sha256": "ec59251a1f885f1474421d705b6ae39417cadda03b9b117e3e9945819b9f72d6",
+    "duration_ms": 277656,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.1,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3ade749d979a0eeb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/mustafa-ismail-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/080.mp3",
+    "bytes": 3528678,
+    "sha256": "b0fd026889333a6a64805a60001f51dd256be342e63813d07a66cc4fada88df7",
+    "duration_ms": 219977,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.078,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ddfdef43c6d51087",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/mustafa-ismail-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/081.mp3",
+    "bytes": 2486712,
+    "sha256": "591b5abd68e8de1cf529733aa120966377cebdf35ba8ffafd610a7be821ca315",
+    "duration_ms": 154854,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.078,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a572fa1e6adc5c15",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/mustafa-ismail-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/082.mp3",
+    "bytes": 1909512,
+    "sha256": "23f8a6b5c45d243da4ab952ef23b71146482a0c64ccf6abb8287946878fbfe98",
+    "duration_ms": 118779,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "aa5d06b36f8a187b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/mustafa-ismail-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/083.mp3",
+    "bytes": 3983849,
+    "sha256": "f90f57c81068bd1c6e78c16bcfa5a6efcb0cc3de1db4ba4ba3173c0ed0e27ba9",
+    "duration_ms": 248424,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a14c325db83566ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/mustafa-ismail-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/084.mp3",
+    "bytes": 2401034,
+    "sha256": "1911191a0a1c1f4267f7f1b4cdbf2958946c224a27672446e5926cf1fafd4be3",
+    "duration_ms": 149499,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ec8ff55151d75db6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/mustafa-ismail-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/085.mp3",
+    "bytes": 2491725,
+    "sha256": "507eb80cd9579f89fc797bd27ec3eecd7a219c270bf71ed7370183e56968f8a8",
+    "duration_ms": 155167,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "899bd85b087e5cc0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/mustafa-ismail-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/086.mp3",
+    "bytes": 1646612,
+    "sha256": "1c61ea1c2ce09f701260609b99d6fed943c5efa6d15cbc275d4b40d2b2bfd6e3",
+    "duration_ms": 102348,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.13,
+   "flags": [],
+   "has_letters": true,
+   "hash": "20b4fb2698e522df",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/mustafa-ismail-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/087.mp3",
+    "bytes": 1781610,
+    "sha256": "81d939224aad4d7b4f6393f54fb5b9fcd8d72503582473f850c9f8e0ea4d314d",
+    "duration_ms": 110785,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.124,
+   "flags": [],
+   "has_letters": true,
+   "hash": "20e2d65f4d046314",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/mustafa-ismail-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/088.mp3",
+    "bytes": 2234688,
+    "sha256": "c3595dc550ef44aff436f93a159c2f4d3b782abd4403601bb4b052f5c06ce6f2",
+    "duration_ms": 139102,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "de0a0ae4d6da0b59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/mustafa-ismail-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/089.mp3",
+    "bytes": 3409561,
+    "sha256": "9a95c808b84ed4db2fa710f7a10078f14450c9976102391f91a79f5de4829a97",
+    "duration_ms": 212532,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c2cca3a1366557d1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/mustafa-ismail-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/090.mp3",
+    "bytes": 2280238,
+    "sha256": "f3bdd65271c98827518165cdbe0dfab00b26d46edc962c30884b050e2b61917c",
+    "duration_ms": 141949,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.113,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5d85dc21497834f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/mustafa-ismail-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/091.mp3",
+    "bytes": 1706382,
+    "sha256": "bde85bc2629cbf72a7483a81e7a0252f60c7f6ceef9bbdd4cb621b7a368d63ce",
+    "duration_ms": 106083,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "50df8b6d7a81313d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/mustafa-ismail-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/092.mp3",
+    "bytes": 2067495,
+    "sha256": "71cc93b8ef91223a10a6f526742de72b7a05c5af0f87255c32a62acd9d0c79e0",
+    "duration_ms": 128653,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.136,
+   "flags": [],
+   "has_letters": true,
+   "hash": "52ed29b8649819a8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/mustafa-ismail-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/093.mp3",
+    "bytes": 1130012,
+    "sha256": "04b75e906b274188c6c2b0c7c72487a477c23f7a1eedfebe5128625ab363584f",
+    "duration_ms": 70060,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e5a8612e46fb8392",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/mustafa-ismail-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/094.mp3",
+    "bytes": 769317,
+    "sha256": "d87ad63da1a7b87cb7ccde95d00e4c080fd1236ac8988ae2d766c15250e65080",
+    "duration_ms": 47517,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.117,
+   "flags": [],
+   "has_letters": true,
+   "hash": "862abf4d8cea054a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/mustafa-ismail-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/095.mp3",
+    "bytes": 1004622,
+    "sha256": "05a32f286ab9c29c19be06d36f135c19652d96207f8d9eaeb298d915badd22a2",
+    "duration_ms": 62224,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.131,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b770a7756db03c54",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/mustafa-ismail-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/096.mp3",
+    "bytes": 1960917,
+    "sha256": "29f67dee6b0a3431ac6f52bda6071315b8baa6307e29f51c03220941a449a900",
+    "duration_ms": 121992,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.111,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f3232a9bbe31dbe5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/mustafa-ismail-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/097.mp3",
+    "bytes": 752595,
+    "sha256": "704630060e8d84cb4ffc778ba17681b8c03df21e4b406a9251a7cd2281e6f7cf",
+    "duration_ms": 46472,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.134,
+   "flags": [],
+   "has_letters": true,
+   "hash": "31051c4b16e8a467",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/mustafa-ismail-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/098.mp3",
+    "bytes": 2163633,
+    "sha256": "c39dbf4d8932aac166893c0b0a7859751367f9e2181395d5afafd774c9fe0872",
+    "duration_ms": 134661,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "338eff329059f845",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/mustafa-ismail-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/099.mp3",
+    "bytes": 1023440,
+    "sha256": "794e1a236292ea659a59a133850470489442eb695b2e980d30d3ac98e14eaa89",
+    "duration_ms": 63399,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.108,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f83e515a3f958c9c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/mustafa-ismail-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/100.mp3",
+    "bytes": 1126674,
+    "sha256": "1438dfac90ff126930536e1469efa66a053463b193c10dfad562263ec129ed6b",
+    "duration_ms": 69851,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.071,
+   "flags": [],
+   "has_letters": true,
+   "hash": "146a18134fe4485c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/mustafa-ismail-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/101.mp3",
+    "bytes": 962834,
+    "sha256": "b0e498978ec0c054bf48ef5ad913e5632c154fb30a68be66a4339a2c3ca33db3",
+    "duration_ms": 59611,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.109,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a3317459a954c07f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/mustafa-ismail-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/102.mp3",
+    "bytes": 846226,
+    "sha256": "c5ba91c04e0c3d7faa305e8ae465cf9d25e7a30976676d0f94c952ddfb40ec4f",
+    "duration_ms": 52323,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7936cdbfc04578a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/mustafa-ismail-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/103.mp3",
+    "bytes": 468383,
+    "sha256": "8add422b95b3cae465459176f41f3d09afc5967e4d3cd5a2b4b4adfa91671d35",
+    "duration_ms": 28709,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.116,
+   "flags": [],
+   "has_letters": true,
+   "hash": "61431c5ff8f17390",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/mustafa-ismail-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/104.mp3",
+    "bytes": 940265,
+    "sha256": "253a8f92bf88ab2c5694bfb9b9e88ebabd1387de1966a1d840f5ad653f8c956a",
+    "duration_ms": 58201,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a9b4b9f477770dd4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/mustafa-ismail-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/105.mp3",
+    "bytes": 684466,
+    "sha256": "3a3f217ba04c6bd48c6e1fc5a553b53193c6d1c33e52c0eb24584df7f5d2c622",
+    "duration_ms": 42214,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.137,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2bb3422283566f19",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/mustafa-ismail-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/106.mp3",
+    "bytes": 598368,
+    "sha256": "bfe2fe403456bfe4ea795d82b8e334ca615a0515c9627a4030ae5fa95ab5baf3",
+    "duration_ms": 36833,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.123,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5e78a3a64b0090d6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/mustafa-ismail-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/107.mp3",
+    "bytes": 786034,
+    "sha256": "637fa7c7d45d11a0092459dff24984f62286d88c1c4b9d2529ce7635deb2ecc4",
+    "duration_ms": 48562,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.096,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d0846319208566c8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/mustafa-ismail-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/108.mp3",
+    "bytes": 403187,
+    "sha256": "9cdc9506df48483b80800f4249170be2ad176fac16513102a11dfa6ca82b56de",
+    "duration_ms": 24634,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0035d9f73f6b65db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/mustafa-ismail-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/109.mp3",
+    "bytes": 704118,
+    "sha256": "ebe8974e69766a4f8625acf910b3e688d4102c60fa28f0740d945acc50194d46",
+    "duration_ms": 43442,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.047,
+   "flags": [],
+   "has_letters": true,
+   "hash": "acef80547fdc1e86",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/mustafa-ismail-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/110.mp3",
+    "bytes": 601294,
+    "sha256": "75a3f7d526e4665d9f4453e743e0a849ac0e94c1044e1e6d351ba142dced724a",
+    "duration_ms": 37016,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "42283e0ffacad11a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/mustafa-ismail-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/111.mp3",
+    "bytes": 671513,
+    "sha256": "3c9cf5f94ccf9e1613c8f003d0477289af9e4ab824c2f892ab68d99d79d25b51",
+    "duration_ms": 41404,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.097,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a6d42320ac7c5923",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/mustafa-ismail-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/112.mp3",
+    "bytes": 429934,
+    "sha256": "8f11888ae62cbdc60c78ddb067a8e9f0498333f660e6879fe86a0789f4e17ea7",
+    "duration_ms": 26305,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.112,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d411c814ef44f122",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/mustafa-ismail-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/113.mp3",
+    "bytes": 620104,
+    "sha256": "e752abc3741837d9c1f62539e8bdc23aec8d45de5be03b110eaec32ab7b3faf8",
+    "duration_ms": 38191,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f79108263c48a269",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/mustafa-ismail-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/114.mp3",
+    "bytes": 704946,
+    "sha256": "8f34b9a295e81f1e03cf5e41006f95dddb7ef2f6b0b8cf66dd3a2704617a8649",
+    "duration_ms": 43494,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.123,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d9ac1022ddf81777",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}

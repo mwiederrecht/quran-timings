@@ -7,13 +7,13 @@
  "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
  "updated": "2026-12-23",
- "source_commit": "36a10d1213aaca2b6fc0d776c354c335a784e279",
+ "source_commit": "0d9130ea2b22c301106e8613c6a4605b0419e0c2",
  "counts": {
-  "recordings": 27,
-  "reciters": 26,
-  "surah_files": 3013,
-  "words_timed": 2002387,
-  "audio_hours": 683.2
+  "recordings": 29,
+  "reciters": 28,
+  "surah_files": 3241,
+  "words_timed": 2157245,
+  "audio_hours": 735.1
  },
  "endpoints": {
   "recordings": "recordings.json",
@@ -122,6 +122,11 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "khalid-jalil-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-23"
+  },
+  {
    "id": "muhammad-luhaidan-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
@@ -130,6 +135,11 @@
    "id": "mukhtar-haj-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "mustafa-ismail-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-23"
   },
   {
    "id": "nasser-qatami-r1",

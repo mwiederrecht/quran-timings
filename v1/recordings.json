@@ -1,5 +1,5 @@
 {
- "count": 27,
+ "count": 29,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -326,6 +326,24 @@
    "url": "recordings/khalid-abdulkafi-r1.json"
   },
   {
+   "id": "khalid-jalil-r1",
+   "reciter": {
+    "id": "khalid-jalil",
+    "name_en": "Khalid Al-Jileel",
+    "name_ar": "خالد الجليل"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 39,
+   "version": "1.0.0",
+   "updated": "2026-12-23",
+   "url": "recordings/khalid-jalil-r1.json"
+  },
+  {
    "id": "muhammad-luhaidan-r1",
    "reciter": {
     "id": "muhammad-luhaidan",
@@ -360,6 +378,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/mukhtar-haj-r1.json"
+  },
+  {
+   "id": "mustafa-ismail-r1",
+   "reciter": {
+    "id": "mustafa-ismail",
+    "name_en": "Mustafa Ismail",
+    "name_ar": "مصطفى إسماعيل"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 2,
+   "version": "1.0.0",
+   "updated": "2026-12-23",
+   "url": "recordings/mustafa-ismail-r1.json"
   },
   {
    "id": "nasser-qatami-r1",

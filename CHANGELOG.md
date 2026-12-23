@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 (source 0d9130e)
+
+- khalid-jalil-r1 1.0.0: First published: 114 surahs.
+- mustafa-ismail-r1 1.0.0: First published: 114 surahs.
+
 ## 2026-12-23 (source 36a10d1)
 
 - abdullah-juhani-r1 1.0.0: First published: 114 surahs.
