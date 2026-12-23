@@ -1,5 +1,5 @@
 {
- "count": 24,
+ "count": 26,
  "reciters": [
   {
    "id": "abdulaziz-turki",
@@ -31,6 +31,14 @@
    "name_ar": "عبدالله عبدل",
    "recordings": [
     "abdullah-abdal-r1"
+   ]
+  },
+  {
+   "id": "abdullah-juhani",
+   "name_en": "Abdullah Al-Johany",
+   "name_ar": "عبدالله عواد الجهني",
+   "recordings": [
+    "abdullah-juhani-r1"
    ]
   },
   {
@@ -95,6 +103,14 @@
    "name_ar": "فهد الكندري",
    "recordings": [
     "fahad-kandari-r1"
+   ]
+  },
+  {
+   "id": "fares-abbad",
+   "name_en": "Fares Abbad",
+   "name_ar": "فارس عباد",
+   "recordings": [
+    "fares-abbad-r1"
    ]
   },
   {

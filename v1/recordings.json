@@ -1,5 +1,5 @@
 {
- "count": 25,
+ "count": 27,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -90,6 +90,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/abdullah-ghailan-r1.json"
+  },
+  {
+   "id": "abdullah-juhani-r1",
+   "reciter": {
+    "id": "abdullah-juhani",
+    "name_en": "Abdullah Al-Johany",
+    "name_ar": "عبدالله عواد الجهني"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 13,
+   "version": "1.0.0",
+   "updated": "2026-12-23",
+   "url": "recordings/abdullah-juhani-r1.json"
   },
   {
    "id": "abdulmohsen-harthi-r1",
@@ -198,6 +216,24 @@
    "version": "1.1.0",
    "updated": "2026-12-21",
    "url": "recordings/fahad-kandari-r1.json"
+  },
+  {
+   "id": "fares-abbad-r1",
+   "reciter": {
+    "id": "fares-abbad",
+    "name_en": "Fares Abbad",
+    "name_ar": "فارس عباد"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 7,
+   "version": "1.0.0",
+   "updated": "2026-12-23",
+   "url": "recordings/fares-abbad-r1.json"
   },
   {
    "id": "hazza-balushi-r1",

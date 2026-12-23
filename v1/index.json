@@ -6,14 +6,14 @@
  "note": "Every url in this API is relative to base_url (or to any mirror of it, e.g. https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/).",
  "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
- "updated": "2026-12-22",
- "source_commit": "362b4f14c1364d6f8b13606d760cb026086cab1b",
+ "updated": "2026-12-23",
+ "source_commit": "36a10d1213aaca2b6fc0d776c354c335a784e279",
  "counts": {
-  "recordings": 25,
-  "reciters": 24,
-  "surah_files": 2785,
-  "words_timed": 1847529,
-  "audio_hours": 639.3
+  "recordings": 27,
+  "reciters": 26,
+  "surah_files": 3013,
+  "words_timed": 2002387,
+  "audio_hours": 683.2
  },
  "endpoints": {
   "recordings": "recordings.json",
@@ -57,6 +57,11 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "abdullah-juhani-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-23"
+  },
+  {
    "id": "abdulmohsen-harthi-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
@@ -85,6 +90,11 @@
    "id": "fahad-kandari-r1",
    "version": "1.1.0",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "fares-abbad-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-23"
   },
   {
    "id": "hazza-balushi-r1",

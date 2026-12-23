@@ -1,6 +1,6 @@
 {
  "surah": 31,
- "count": 25,
+ "count": 27,
  "recordings": [
   {
    "recording": "abdulaziz-turki-r1",
@@ -65,6 +65,19 @@
    "url": "recordings/abdullah-ghailan-r1/surahs/31.json",
    "audio": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/031.mp3",
    "duration_ms": 677407,
+   "flags": 0
+  },
+  {
+   "recording": "abdullah-juhani-r1",
+   "reciter": {
+    "id": "abdullah-juhani",
+    "name_en": "Abdullah Al-Johany",
+    "name_ar": "عبدالله عواد الجهني"
+   },
+   "style": "murattal",
+   "url": "recordings/abdullah-juhani-r1/surahs/31.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdullah-juhani/r1/031.mp3",
+   "duration_ms": 474996,
    "flags": 0
   },
   {
@@ -144,6 +157,19 @@
    "audio": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/031.mp3",
    "duration_ms": 827188,
    "flags": 1
+  },
+  {
+   "recording": "fares-abbad-r1",
+   "reciter": {
+    "id": "fares-abbad",
+    "name_en": "Fares Abbad",
+    "name_ar": "فارس عباد"
+   },
+   "style": "murattal",
+   "url": "recordings/fares-abbad-r1/surahs/31.json",
+   "audio": "https://cdn.mp3quran.net/audio/fares-abbad/r1/031.mp3",
+   "duration_ms": 598309,
+   "flags": 0
   },
   {
    "recording": "hazza-balushi-r1",
