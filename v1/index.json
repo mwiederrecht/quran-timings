@@ -7,13 +7,13 @@
  "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
  "updated": "2026-12-23",
- "source_commit": "0d9130ea2b22c301106e8613c6a4605b0419e0c2",
+ "source_commit": "5740144c288d5b8209d160a800a724c6ce8f31d2",
  "counts": {
-  "recordings": 29,
-  "reciters": 28,
-  "surah_files": 3241,
-  "words_timed": 2157245,
-  "audio_hours": 735.1
+  "recordings": 30,
+  "reciters": 29,
+  "surah_files": 3355,
+  "words_timed": 2234674,
+  "audio_hours": 767.6
  },
  "endpoints": {
   "recordings": "recordings.json",
@@ -130,6 +130,11 @@
    "id": "muhammad-luhaidan-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "muhammad-ayyub-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-23"
   },
   {
    "id": "mukhtar-haj-r1",

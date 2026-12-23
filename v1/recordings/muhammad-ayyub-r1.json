@@ -1,0 +1,2266 @@
+{
+ "id": "muhammad-ayyub-r1",
+ "reciter": {
+  "id": "muhammad-ayyub",
+  "name_en": "Mohammed Ayyub",
+  "name_ar": "محمد أيوب"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/",
+  "mp3quran": {
+   "reciter_id": 109,
+   "moshaf_id": 109
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Mohammed Ayyub"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 32.45
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 32.45,
+    "unexplained_per_hour": 0,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.07,
+    "pause_share": 1
+   }
+  },
+  "fit_median": 0.034,
+  "surahs_flagged": 8,
+  "boundaries_in_pause": 1,
+  "repeats_found": 831
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "5740144c288d5b8209d160a800a724c6ce8f31d2"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-23",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-23",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "5740144"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/muhammad-ayyub-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/001.mp3",
+    "bytes": 715271,
+    "sha256": "cdb2c5ef857691ad790ab7e448f33569f240e72ba2dfa2817a26027f3edb67fa",
+    "duration_ms": 59037,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.076,
+   "flags": [
+    "poor overall fit 0.076 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "bebefcae5de5c250",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/muhammad-ayyub-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/002.mp3",
+    "bytes": 103500943,
+    "sha256": "fb071081985438d396cdda1c478c83863558b4505eb94a10a669618a4f9e8377",
+    "duration_ms": 8624509,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f55e39529dea4a71",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/muhammad-ayyub-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/003.mp3",
+    "bytes": 66699635,
+    "sha256": "521637d10c47792e81c0cd23ae10111cded28e764daa77a6d18aaa3aa6fd9b75",
+    "duration_ms": 5557734,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "86983f0022358e42",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/muhammad-ayyub-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/004.mp3",
+    "bytes": 60496389,
+    "sha256": "80eef03ef5e7295910d00f1edf632dabd4fc7621b1b75c2419b38f6d921a630e",
+    "duration_ms": 5040797,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "eeea87a0d4185acf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/muhammad-ayyub-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/005.mp3",
+    "bytes": 49004917,
+    "sha256": "5f02bd1360582c36e76e549777f82b8160deb29ad5cbd1ea118d39480c6dc7b5",
+    "duration_ms": 4083174,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "352724096c04f32a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/muhammad-ayyub-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/006.mp3",
+    "bytes": 58652562,
+    "sha256": "e82b9e2d7ffd445adf60e2070f71aed373a2493973f4747ed95017a6d2d838bf",
+    "duration_ms": 4887144,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "382e180080f38018",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/muhammad-ayyub-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/007.mp3",
+    "bytes": 61499804,
+    "sha256": "732886155cc3b0008b57165066b4583807c204776680aabc35aef238abcbc589",
+    "duration_ms": 5124415,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.032,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e8d41159b5577511",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/muhammad-ayyub-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/008.mp3",
+    "bytes": 26422580,
+    "sha256": "e4db7ae415e593571821842f1c6aa15824f5eac7645ff544fa8bb5604456039c",
+    "duration_ms": 2201313,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "93e838333d2df8a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/muhammad-ayyub-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/009.mp3",
+    "bytes": 45435126,
+    "sha256": "97cc3c8f1df0b1b56ff390e3f7c497df4d48336ca78d3a7258075c7d750525b6",
+    "duration_ms": 3785691,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "738df961383a93a6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/muhammad-ayyub-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/010.mp3",
+    "bytes": 31320536,
+    "sha256": "7231bb91191e58a8a31ac68dd5c9240ed9eae095a2b477faf9bc78d4c620ff72",
+    "duration_ms": 2609476,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4650f0185760b1ce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/muhammad-ayyub-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/011.mp3",
+    "bytes": 35015712,
+    "sha256": "7d19db4d96a901327aaf5f8070751e174a4c6d8abc8e118d14901e868c2aa942",
+    "duration_ms": 2917407,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "448313173402d623",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/muhammad-ayyub-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/012.mp3",
+    "bytes": 32501689,
+    "sha256": "c9b1f1061709fe1cb41bbb83336897a038ca1b13a80a4132d70ef681872820ad",
+    "duration_ms": 2707905,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.032,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d25069df8e013c8a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/muhammad-ayyub-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/013.mp3",
+    "bytes": 15139875,
+    "sha256": "54c34d93b2b1ae6f7a39db7337d5e08f2659b259540b53caea15c354a2fae9d9",
+    "duration_ms": 1261087,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.026,
+   "flags": [],
+   "has_letters": true,
+   "hash": "655ccc66fcf78147",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/muhammad-ayyub-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/014.mp3",
+    "bytes": 16872420,
+    "sha256": "e82e76a2af793acdfe4cdcb9e297b3b876154a6b4a6f117e857bcb1eeb99f817",
+    "duration_ms": 1405466,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d23bf9edc93a0f24",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/muhammad-ayyub-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/015.mp3",
+    "bytes": 14573436,
+    "sha256": "ff4f47cf4f19de9c1f390bcd4d589bab87380787ccbfba5967cb4616412c54cf",
+    "duration_ms": 1213884,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5c8126383b8110ac",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/muhammad-ayyub-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/016.mp3",
+    "bytes": 36836032,
+    "sha256": "256a586d4b7fa4ffac945a04ffac391cb4d25e6a757d7f293583534750c75492",
+    "duration_ms": 3069100,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "007112d24eb69a3e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/muhammad-ayyub-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/017.mp3",
+    "bytes": 23282243,
+    "sha256": "d444b0e8d4abbc2be4bf0bf23a9ee85463f8b497a46249c288007e40d4459b8d",
+    "duration_ms": 1939618,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3d55b121b761ac51",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/muhammad-ayyub-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/018.mp3",
+    "bytes": 23724548,
+    "sha256": "1cae2517a134568eb1142c3ffa442d11cb05d279eee8f4e3fbc7ba3d17b31908",
+    "duration_ms": 1976477,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d32cc01a16c3ea94",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/muhammad-ayyub-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/019.mp3",
+    "bytes": 14222663,
+    "sha256": "26bd6a5448bf62e33d4ef55f3043e615803cdb840e2df51b9b3e764d99aac938",
+    "duration_ms": 1184653,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.026,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6bb6eb29451eb4e6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/muhammad-ayyub-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/020.mp3",
+    "bytes": 21555652,
+    "sha256": "d20c23fa64e0f2b5fabb684a32637b1d19500301049c664d4bc6e87e8db8cd6a",
+    "duration_ms": 1795736,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3f238eabb5ec1847",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/muhammad-ayyub-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/021.mp3",
+    "bytes": 23415783,
+    "sha256": "1259f2cbe6ac8fa724c2381a3065178b963f2d87fb99ef039f5ef95d7d991bab",
+    "duration_ms": 1950746,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bc11a7694d1155ba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/muhammad-ayyub-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/022.mp3",
+    "bytes": 21855643,
+    "sha256": "bed2153679b54805907ffeaa3b5172e5bad039ebf11f50208337ea396d9a03ad",
+    "duration_ms": 1820735,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "09dd42a85f64c263",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/muhammad-ayyub-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/023.mp3",
+    "bytes": 18741329,
+    "sha256": "05514762bb967aeb85ffc9500425bb4bedbfa7d4e4a1c12af4c6b8fac60f04ec",
+    "duration_ms": 1561208,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.025,
+   "flags": [],
+   "has_letters": true,
+   "hash": "25560a858997e174",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/muhammad-ayyub-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/024.mp3",
+    "bytes": 25842659,
+    "sha256": "309e3cbbbd8880a3e3fc3ac7eba8b3ffe9b2c0309738935e9f74f466cb89c4eb",
+    "duration_ms": 2152986,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0ee244beae68d1ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/muhammad-ayyub-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/025.mp3",
+    "bytes": 13301066,
+    "sha256": "b7cd387449e5a76309db79d6eec9cc13c758507198c48809f9b6195c7f5d5a4f",
+    "duration_ms": 1107853,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f8117c829582dfdb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/muhammad-ayyub-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/026.mp3",
+    "bytes": 27550133,
+    "sha256": "e8ce90aecd3883ff6a55164aca112a45dc227db24db09c93a651040a5e386cdf",
+    "duration_ms": 2295275,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d4ac1604917f5f0f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/muhammad-ayyub-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/027.mp3",
+    "bytes": 21939653,
+    "sha256": "8fb39ac8d46ad47c2790e3410512bebf349b54ef6c389598c0a1b0832aa2103e",
+    "duration_ms": 1827736,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "be7e7d7ca3f8c231",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/muhammad-ayyub-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/028.mp3",
+    "bytes": 26260203,
+    "sha256": "cd8a4ca1215a990ec3c5513fd57021d536e4d7787ee13a3fd69afdfd3c4118c1",
+    "duration_ms": 2187781,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.039,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b938a0c54ad32b62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/muhammad-ayyub-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/029.mp3",
+    "bytes": 17714403,
+    "sha256": "4a9399d32b59905631a853fc2f6d3c7449e6dd6a0e7bce22365e38a87861b803",
+    "duration_ms": 1475631,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ea7998142ec8496e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/muhammad-ayyub-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/030.mp3",
+    "bytes": 14958064,
+    "sha256": "eb2578e20fb88b2ba2bed690b36c4ec086cc0525aff0b821b37b921df3c41bb1",
+    "duration_ms": 1245936,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "89e05338c7adeb1c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/muhammad-ayyub-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/031.mp3",
+    "bytes": 9292103,
+    "sha256": "233dd37183ed155d159b9731476501d1f18987dd69e994dc8f1368705008278d",
+    "duration_ms": 773773,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4e6bbd38775b1cbc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/muhammad-ayyub-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/032.mp3",
+    "bytes": 8031333,
+    "sha256": "c497fa3fb11ce48abe40c9cd1fa17bc736e3862a8b42df121a89e8f9847fa19b",
+    "duration_ms": 668709,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.04,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6fe77e0c240b4a05",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/muhammad-ayyub-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/033.mp3",
+    "bytes": 24624207,
+    "sha256": "39141c81c6fee7860d2a67fd3f09f3732f32c940326037a1bd8e9b0add866463",
+    "duration_ms": 2051448,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "74b92180aeaa99a5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/muhammad-ayyub-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/034.mp3",
+    "bytes": 16188428,
+    "sha256": "d8373d7b2d7d56123b980dad72548b00e04aec90f4efbdc6959a72714ecdca15",
+    "duration_ms": 1348467,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "807b98d37250b249",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/muhammad-ayyub-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/035.mp3",
+    "bytes": 12437140,
+    "sha256": "2724c3ac3487e1e53cc0460a19bbeeb03daedfd1959b94744507614fb6227e93",
+    "duration_ms": 1035860,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ce6536e0b6f46a02",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/muhammad-ayyub-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/036.mp3",
+    "bytes": 12791989,
+    "sha256": "bdddad249e2b25646ff7801275470fc6a6c4ef6df514e86eb529ab1511e69ae2",
+    "duration_ms": 1065430,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3044aeae464cdc57",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/muhammad-ayyub-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/037.mp3",
+    "bytes": 17448266,
+    "sha256": "9b50da414f4bf2ab310b795a991cd24a26376ea428aa427700c774b0f3702a67",
+    "duration_ms": 1453453,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "17900ea33c3c11a0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/muhammad-ayyub-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/038.mp3",
+    "bytes": 13018937,
+    "sha256": "259f953996e943eedee1f536ca2c2e57ee055d543f7ee2d18e04e4acfb2d80c8",
+    "duration_ms": 1084343,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "157f1f0d8a186e34",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/muhammad-ayyub-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/039.mp3",
+    "bytes": 18759194,
+    "sha256": "7842edda66aec35e98c95d5f8d08ef0de3d18686067af3672b54f0b7ce341493",
+    "duration_ms": 1562697,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.033,
+   "flags": [],
+   "has_letters": true,
+   "hash": "730735ff8a71429c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/muhammad-ayyub-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/040.mp3",
+    "bytes": 19953197,
+    "sha256": "64e08e4a6a0a1ab0f4982cfc39fd95df7495e0a809595fb4665c1958e86d50b8",
+    "duration_ms": 1662198,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2042bc88723ba137",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/muhammad-ayyub-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/041.mp3",
+    "bytes": 15218870,
+    "sha256": "12192593cb5462c4b65a7a547ef834148c8a7df4b25dd0e61583a5e1afea3255",
+    "duration_ms": 1267670,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "caef09ee1f18f5a5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/muhammad-ayyub-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/042.mp3",
+    "bytes": 16353317,
+    "sha256": "d519f39a867047c15a6701eab3b38d62943b36e2b0083a7c0a96b922680ba420",
+    "duration_ms": 1362207,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "78ca3f966b9e821e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/muhammad-ayyub-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/043.mp3",
+    "bytes": 15006967,
+    "sha256": "8c9248fe116cf448f2d1c373eb4c4106d9a69ece9458bb90c0dd21cdbbb8e24b",
+    "duration_ms": 1250011,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f8ddda6cc2e71881",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/muhammad-ayyub-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/044.mp3",
+    "bytes": 7096253,
+    "sha256": "3f1a5db545be1d3830b23d4791dea9843b22bff03f3f09e74672442294fec437",
+    "duration_ms": 590785,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.039,
+   "flags": [],
+   "has_letters": true,
+   "hash": "95cf8c0526d29a70",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/muhammad-ayyub-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/045.mp3",
+    "bytes": 7833220,
+    "sha256": "f14bd9af062c34b88cadf7962985b578f8582cc44885b8ac70c43765ebd6e549",
+    "duration_ms": 652199,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ee5498975754f76d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/muhammad-ayyub-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/046.mp3",
+    "bytes": 10814626,
+    "sha256": "22a2449e7dab6c00ccfdf3336a751b0dde34bfc1359184df762b1e4fb0942043",
+    "duration_ms": 900650,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "311e9939457ecdf8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/muhammad-ayyub-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/047.mp3",
+    "bytes": 9208722,
+    "sha256": "27cfd9ace0db0b84272a257f54db7380e4ca5ceeb4faf5b0192bc3cff7551575",
+    "duration_ms": 766824,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "734eea5449459730",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/muhammad-ayyub-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/048.mp3",
+    "bytes": 9093051,
+    "sha256": "c2aedb246645575f46c1f92a8acf9e3c09834bbe272eecab625c4217218dd888",
+    "duration_ms": 757185,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.033,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f104a3c63a755740",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/muhammad-ayyub-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/049.mp3",
+    "bytes": 6946729,
+    "sha256": "1d72b1257d506183779714a62679080d222f124e8f77a7d2f01367eee2ee2435",
+    "duration_ms": 578325,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e6a50c71d7457c26",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/muhammad-ayyub-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/050.mp3",
+    "bytes": 6055528,
+    "sha256": "521fa09521c1328538236be71cadb5515fa40f85a7f3b52f79733d1ce3a63a9a",
+    "duration_ms": 504059,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "89093039a219021c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/muhammad-ayyub-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/051.mp3",
+    "bytes": 6472136,
+    "sha256": "77d64eb875f034679b21b0df982e4a67d0c605e4004d780ed8c45d279786b684",
+    "duration_ms": 538776,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.019,
+   "flags": [],
+   "has_letters": true,
+   "hash": "93a6c21716a2ff46",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/muhammad-ayyub-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/052.mp3",
+    "bytes": 6440158,
+    "sha256": "d970513bc42c22359a94da73b7f517d86d5ebafe94ff3ced179d5aef56bc5af8",
+    "duration_ms": 536111,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fdc7f63a9da57720",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/muhammad-ayyub-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/053.mp3",
+    "bytes": 6363986,
+    "sha256": "fdd0d6e0b3c17c74662d676b3b32736e518393f880edbb2016ce622520a64172",
+    "duration_ms": 529763,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.075,
+   "flags": [
+    "poor overall fit 0.075 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "f6022972d83e7519",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/muhammad-ayyub-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/054.mp3",
+    "bytes": 6410694,
+    "sha256": "99bf27bda22621b4729ec221bb578116e316499343a8bddbc2c7288a2d32c102",
+    "duration_ms": 533656,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ae8e0d029c0ad881",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/muhammad-ayyub-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/055.mp3",
+    "bytes": 9157000,
+    "sha256": "c5ada00a62328b35036adf1e55a240ef6c56831dc7712af50e3a82156611b0cf",
+    "duration_ms": 762514,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.033,
+   "flags": [],
+   "has_letters": true,
+   "hash": "23a15a14b2ee553c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/muhammad-ayyub-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/056.mp3",
+    "bytes": 9399940,
+    "sha256": "1b9373022d40d94658e55b335e723c5a2d0c0aa927856da6f7f1737543f6a6b4",
+    "duration_ms": 782759,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d16f94a8c27afd04",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/muhammad-ayyub-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/057.mp3",
+    "bytes": 10880141,
+    "sha256": "aa2d272d4a75183799d3041bab0a3effb9569ddfc5d6a610d6669fe0d688a1cd",
+    "duration_ms": 906109,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ee3a582361078ec0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/muhammad-ayyub-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/058.mp3",
+    "bytes": 8041052,
+    "sha256": "320b5a912c692e558541523f507fa31df941d8b4c276649ef0cedb27a25ed677",
+    "duration_ms": 669518,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "41f456d762f7fd67",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/muhammad-ayyub-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/059.mp3",
+    "bytes": 8384611,
+    "sha256": "475779184045092b2d36b24e2aa95887b41fd32d73df5d2b8346d80dad50323b",
+    "duration_ms": 698149,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a6b7d2158fd06a67",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/muhammad-ayyub-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/060.mp3",
+    "bytes": 6690627,
+    "sha256": "489cbb4f1074e751770be34012e5fd6e36fbb00a18e8cfbc8805f88274951519",
+    "duration_ms": 556983,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.024,
+   "flags": [],
+   "has_letters": true,
+   "hash": "50b926ef03f19b31",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/muhammad-ayyub-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/061.mp3",
+    "bytes": 3901998,
+    "sha256": "31d57d0101ab4be188391f5291795a717343c8c178f023b54eae98cc883fa710",
+    "duration_ms": 324598,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.032,
+   "flags": [],
+   "has_letters": true,
+   "hash": "46ed8f067305501a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/muhammad-ayyub-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/062.mp3",
+    "bytes": 3078203,
+    "sha256": "7f65c4f9e6963cf9442e39aa364128ce5ac1856f9be52680b9e55847129b55d9",
+    "duration_ms": 255948,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.029,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bb7876d296d1a347",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/muhammad-ayyub-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/063.mp3",
+    "bytes": 3170679,
+    "sha256": "2db61d827fe86e7d1a8d508e49589b9fe6ebd8ee4bf2dc3f2d64bcd93c545748",
+    "duration_ms": 263654,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "03e18d4b253edf1c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/muhammad-ayyub-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/064.mp3",
+    "bytes": 4134596,
+    "sha256": "7abab7078d1dd4b1a045e23ffdc6a92699ca4f9c0aa84dabe751047ff26c4d37",
+    "duration_ms": 343980,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b37ade1b7b577ab1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/muhammad-ayyub-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/065.mp3",
+    "bytes": 4554642,
+    "sha256": "8dae6773a621e596848e09f41e0d14f778db51771f7629fbb7e22ab94ec784ad",
+    "duration_ms": 378984,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "666a77aaa5516928",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/muhammad-ayyub-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/066.mp3",
+    "bytes": 4339289,
+    "sha256": "471db52a0d6706f62703e8c30aab2e7232178bcaeee2f3c90f1808198585e554",
+    "duration_ms": 361038,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "334d2580921512bc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/muhammad-ayyub-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/067.mp3",
+    "bytes": 5358063,
+    "sha256": "355f1fa89c6078a74bb5475d1459117cf630f30383223104468e8d261c1089ac",
+    "duration_ms": 445936,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4c84671ee442c502",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/muhammad-ayyub-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/068.mp3",
+    "bytes": 5764320,
+    "sha256": "f40cc74e195e7e208972ff5fa158a339cbafbedfd004173c98316964bbe1867c",
+    "duration_ms": 479791,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7019a6997a3d05c0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/muhammad-ayyub-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/069.mp3",
+    "bytes": 4768429,
+    "sha256": "9736088346d389c849052ea28a08d3e3417c9867d741028066bcf2e4b7ec23ea",
+    "duration_ms": 396800,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.026,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9e511ac0faaff699",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/muhammad-ayyub-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/070.mp3",
+    "bytes": 3988205,
+    "sha256": "c03dbda4dc0a963a8c1bd1025cbc66cd6d441e3749e345a9b648bcbbf62797d5",
+    "duration_ms": 331781,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "28cd7f4c52950aef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/muhammad-ayyub-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/071.mp3",
+    "bytes": 3646517,
+    "sha256": "c953047f9e7270cfc231181e0d3619776341dad05fefffde8472594e8795abea",
+    "duration_ms": 303308,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.024,
+   "flags": [],
+   "has_letters": true,
+   "hash": "45ba4e2c3580d37e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/muhammad-ayyub-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/072.mp3",
+    "bytes": 4245874,
+    "sha256": "68afa4864dde24f5a1036ee084d4f6fe8380074035cf82bb1c1081ded3d7edbd",
+    "duration_ms": 353254,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dc4d0fcc0bd05d55",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/muhammad-ayyub-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/073.mp3",
+    "bytes": 3304843,
+    "sha256": "d2af84a1e5131a17b38a19bda046dd127626afaaf7a89d7e3a74290633096a2e",
+    "duration_ms": 274834,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "56db477936beda5e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/muhammad-ayyub-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/074.mp3",
+    "bytes": 4992251,
+    "sha256": "0aa1c46292445de9cd97a6a9c7db26ff52b57618c94c1cd9a850c424ccb65b37",
+    "duration_ms": 415451,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.025,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8ce3d74e9b39fc8f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/muhammad-ayyub-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/075.mp3",
+    "bytes": 3067859,
+    "sha256": "564c4f2fe2e21f60652a5c3cd604a2b6b5ac8c1b29e3b2d392045b301bd71bed",
+    "duration_ms": 255086,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ebefc928ea22e33e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/muhammad-ayyub-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/076.mp3",
+    "bytes": 4736768,
+    "sha256": "f617667c03438caef773a4c3038b6e5b4395c8191242cc468fca14877ed0db6a",
+    "duration_ms": 394162,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "98f41f18b582871f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/muhammad-ayyub-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/077.mp3",
+    "bytes": 4203873,
+    "sha256": "5f6003913a9bc68c64cfef5324c926c166f73143e0daf61af5fe01fa36947840",
+    "duration_ms": 349754,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f31f789c9f67d754",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/muhammad-ayyub-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/078.mp3",
+    "bytes": 3714230,
+    "sha256": "a9696923317d340a86f40b9eacac618485beb275b322de223ba7c1ed25b7e5bf",
+    "duration_ms": 308950,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9a82163d2edf9745",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/muhammad-ayyub-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/079.mp3",
+    "bytes": 3458441,
+    "sha256": "77867c3d59bf29d8325f1cdde48bf25ea97ff434950ddd582f6e4fb5046c8c38",
+    "duration_ms": 287634,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.059,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ecbaaa067ebefeeb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/muhammad-ayyub-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/080.mp3",
+    "bytes": 2935571,
+    "sha256": "3c753c66f934bb3bae1c0e3706ecd2b11bad6c66e472a00129ec25d53b72c928",
+    "duration_ms": 244062,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ba8bc3c6ef690f02",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/muhammad-ayyub-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/081.mp3",
+    "bytes": 2227446,
+    "sha256": "6f82ef718c60733ee5d0500e5ba4bf956b615e4f5f918615720308f6cd8f2621",
+    "duration_ms": 185051,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6fbc80071f2bcdc3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/muhammad-ayyub-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/082.mp3",
+    "bytes": 1692355,
+    "sha256": "a847345bc1638151eeb770d999148e0368e7ee4c5dd45627702cad5dd91b729b",
+    "duration_ms": 140460,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.021,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6abc2d342b59d173",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/muhammad-ayyub-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/083.mp3",
+    "bytes": 3776616,
+    "sha256": "e88dd09ab3def271f223e8fbd05548ca6b616c87b74f35ddec1f963f10524e40",
+    "duration_ms": 314149,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.028,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7b85fe1e3f9659b6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/muhammad-ayyub-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/084.mp3",
+    "bytes": 1998616,
+    "sha256": "addeb53edc29823a842bc6b26e741c9fbfe1156b2797e908fe183fcc9afe9f69",
+    "duration_ms": 165982,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2cb4a9a4e966e03a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/muhammad-ayyub-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/085.mp3",
+    "bytes": 2159736,
+    "sha256": "48fbb468f4e1f8d532532da7a4f2fc203dfb957425dcd949b73e5fefd8edfffe",
+    "duration_ms": 179409,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.004,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f12b930406f1447d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/muhammad-ayyub-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/086.mp3",
+    "bytes": 1190488,
+    "sha256": "f754b9f28da9495592cdfa89b1797668382a5cc90f1c463e584d9d301525c790",
+    "duration_ms": 98638,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "19173ca7227c2090",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/muhammad-ayyub-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/087.mp3",
+    "bytes": 1327787,
+    "sha256": "1f7ab2eda095ba7f45ece4dfcfc7c7195677b7b82d94c720e9db0d21831a2a09",
+    "duration_ms": 110080,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.082,
+   "flags": [
+    "poor overall fit 0.082 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "1b003e057ce91c1f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/muhammad-ayyub-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/088.mp3",
+    "bytes": 1704896,
+    "sha256": "5e46ed810bb7376e912e2b400b0d7c5e993e56483e57415cf2404fe81cf1ae1e",
+    "duration_ms": 141505,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9ef6c3bbb947da63",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/muhammad-ayyub-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/089.mp3",
+    "bytes": 2596084,
+    "sha256": "84c34c674799f6e298d68974b9aff5170c7cd20d02b489ef9f474c5afaf48a23",
+    "duration_ms": 215771,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5462c65716e63624",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/muhammad-ayyub-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/090.mp3",
+    "bytes": 1429666,
+    "sha256": "1a1ab2d82df3bb07e21c49cc4cbf21efbd5a165509aad3dd76a65eba25206dfd",
+    "duration_ms": 118570,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "62371b4c4d0a534b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/muhammad-ayyub-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/091.mp3",
+    "bytes": 1048801,
+    "sha256": "8e86eb03c760c399fb2771126e0c07dcbce6e80e8fa73fae54c13d8881de4b2a",
+    "duration_ms": 86831,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.009,
+   "flags": [],
+   "has_letters": true,
+   "hash": "039ba5885b2d233a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/muhammad-ayyub-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/092.mp3",
+    "bytes": 1402393,
+    "sha256": "aee2aa83fe0e0c7aab9b6b840cb40c5438918c6862572b79187ad57f9e790f64",
+    "duration_ms": 116297,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.084,
+   "flags": [
+    "poor overall fit 0.084 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "644481c68968b7c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/muhammad-ayyub-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/093.mp3",
+    "bytes": 854448,
+    "sha256": "2cbd8846c12ce32a3d5056a438a3378cf996bbff54b0fa20a9c475a01b5fde86",
+    "duration_ms": 70635,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.076,
+   "flags": [
+    "poor overall fit 0.076 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "e9c5040cf8811231",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/muhammad-ayyub-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/094.mp3",
+    "bytes": 584867,
+    "sha256": "71c952c5aa12e712902ac290a1b408dd08521abf700362ed9f8d6185476ef9cc",
+    "duration_ms": 48170,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.022,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6e7919b797d3e4da",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/muhammad-ayyub-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/095.mp3",
+    "bytes": 837206,
+    "sha256": "769f3b32bb02d12bebfd8e03f3f4dfbc78885f110186a129c8c51629aa3cdd91",
+    "duration_ms": 69198,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e2e6777a08084479",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/muhammad-ayyub-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/096.mp3",
+    "bytes": 1305845,
+    "sha256": "b4941ba30a6ca113d53cc90c06447b6b8debbc2a60e2082cbb40465fd8517264",
+    "duration_ms": 108251,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.081,
+   "flags": [
+    "poor overall fit 0.081 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "cb8f1e7743604794",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/muhammad-ayyub-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/097.mp3",
+    "bytes": 603046,
+    "sha256": "bdcda80a2fa12441b66a39275137da66c9cfee4852cfdec12e7b937f3da7420f",
+    "duration_ms": 49685,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.102,
+   "flags": [
+    "poor overall fit 0.102 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "0aea38036a33ea0b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/muhammad-ayyub-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/098.mp3",
+    "bytes": 1725897,
+    "sha256": "81b6c553d7eb87455d61a4e887f6291349426867b066af393e482939c31e5b94",
+    "duration_ms": 143256,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "389d4ad4145c5401",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/muhammad-ayyub-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/099.mp3",
+    "bytes": 786116,
+    "sha256": "08f7b01b5325b1c3e9f541a1f898f6e1a978bf3c65255f045bf2c45fd77a7de5",
+    "duration_ms": 64940,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5ee48d2410eae2f5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/muhammad-ayyub-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/100.mp3",
+    "bytes": 899277,
+    "sha256": "ba8a11613da6f4d1f55a01ba30db4e2fec8cf84e416d36c2f84b41b0f7ecb0a5",
+    "duration_ms": 74371,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.025,
+   "flags": [],
+   "has_letters": true,
+   "hash": "64fbc600e3255a33",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/muhammad-ayyub-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/101.mp3",
+    "bytes": 834076,
+    "sha256": "cf627e3dab24b792641362ad2f6439afa9109b844c262711ea5177f01c42440d",
+    "duration_ms": 68937,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.036,
+   "flags": [],
+   "has_letters": true,
+   "hash": "33d9d3bd42ae8de8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/muhammad-ayyub-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/102.mp3",
+    "bytes": 747246,
+    "sha256": "1fcc2c69948af7c16ec3b73aef56592a6993f13abc47ca66e51fb06178cb1c6f",
+    "duration_ms": 61701,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.018,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4c59893cd3fa40c5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/muhammad-ayyub-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/103.mp3",
+    "bytes": 364182,
+    "sha256": "45b4dc27331c8405d4710b931e34f4248b078b4c99e1eef8aff438d820508348",
+    "duration_ms": 29780,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.037,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9a3bcd81161af532",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/muhammad-ayyub-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/104.mp3",
+    "bytes": 726869,
+    "sha256": "86766ed66cc0775e89d2d570bf1e2202271cd69413ad05759af08d7333ed687f",
+    "duration_ms": 60003,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dd02dbd8cb647f1f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/muhammad-ayyub-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/105.mp3",
+    "bytes": 600851,
+    "sha256": "e07506b2c6679370a2ebc81ee9fd4f97ad175abbe6c9bef3fa2f2653d2f76e03",
+    "duration_ms": 49502,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.016,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7fef470e3d722a59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/muhammad-ayyub-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/106.mp3",
+    "bytes": 555398,
+    "sha256": "2c1530b05621e87dffe060b5b553ada486a1687ace2d13b971a2b255af2e2a6f",
+    "duration_ms": 45714,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c60413eb0505ed58",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/muhammad-ayyub-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/107.mp3",
+    "bytes": 708373,
+    "sha256": "6aa6fc4cc5a46165ced207c09a1c2d22407f6ffc950880b6cccf16f2a8ed0d57",
+    "duration_ms": 58462,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1518403e3e6457ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/muhammad-ayyub-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/108.mp3",
+    "bytes": 322331,
+    "sha256": "8d8d1a68498b295e0f96ece66a355bc4b45e358cf00f0aed65bcee3325183f3f",
+    "duration_ms": 26279,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.017,
+   "flags": [],
+   "has_letters": true,
+   "hash": "34068176f5c1979c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/muhammad-ayyub-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/109.mp3",
+    "bytes": 685178,
+    "sha256": "9dbcd99476ee059108c2cc84a7459645b6ea2a22a559706e15158726e9794fb4",
+    "duration_ms": 56529,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.009,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3134e62db01ded2a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/muhammad-ayyub-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/110.mp3",
+    "bytes": 430011,
+    "sha256": "f8552b3a1769710df4499c0b9cae1ead8e4eb54993a1d7a5557e80a102d2b6c0",
+    "duration_ms": 35265,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.021,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d218b20e640cec7c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/muhammad-ayyub-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/111.mp3",
+    "bytes": 509319,
+    "sha256": "7cd9d810186f343e3a8b36aea5e0ffda72543645917b20819eee256dbc6c7d86",
+    "duration_ms": 41874,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "83403b9528ed29b9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/muhammad-ayyub-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/112.mp3",
+    "bytes": 300550,
+    "sha256": "322db825a6051bd31d8cc11b76e84098f8baf867556fac7bbe85e1db9406add6",
+    "duration_ms": 24477,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8a76cec7c2860905",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/muhammad-ayyub-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/113.mp3",
+    "bytes": 430325,
+    "sha256": "1a9f0c1fea95812acbf156298609f8661ded7e9458965f9e7b239719c070c72f",
+    "duration_ms": 35291,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.011,
+   "flags": [],
+   "has_letters": true,
+   "hash": "876a969d936866ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/muhammad-ayyub-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/114.mp3",
+    "bytes": 634078,
+    "sha256": "0663471dc4e1ed64db09f6d35c84700db3ab17e8cfaafbac7efb9ad144601f9b",
+    "duration_ms": 52271,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.104,
+   "flags": [
+    "poor overall fit 0.104 (reciter median 0.03)"
+   ],
+   "has_letters": true,
+   "hash": "a6930da7f66a67ff",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}

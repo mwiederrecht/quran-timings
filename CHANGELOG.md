@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 (source 5740144)
+
+- muhammad-ayyub-r1 1.0.0: First published: 114 surahs.
+
 ## 2026-12-23 (source 0d9130e)
 
 - khalid-jalil-r1 1.0.0: First published: 114 surahs.

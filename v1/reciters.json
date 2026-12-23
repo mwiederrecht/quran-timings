@@ -1,5 +1,5 @@
 {
- "count": 28,
+ "count": 29,
  "reciters": [
   {
    "id": "abdulaziz-turki",
@@ -159,6 +159,14 @@
    "name_ar": "خالد الجليل",
    "recordings": [
     "khalid-jalil-r1"
+   ]
+  },
+  {
+   "id": "muhammad-ayyub",
+   "name_en": "Mohammed Ayyub",
+   "name_ar": "محمد أيوب",
+   "recordings": [
+    "muhammad-ayyub-r1"
    ]
   },
   {

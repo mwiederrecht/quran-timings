@@ -1,5 +1,5 @@
 {
- "count": 29,
+ "count": 30,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -360,6 +360,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/muhammad-luhaidan-r1.json"
+  },
+  {
+   "id": "muhammad-ayyub-r1",
+   "reciter": {
+    "id": "muhammad-ayyub",
+    "name_en": "Mohammed Ayyub",
+    "name_ar": "محمد أيوب"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 8,
+   "version": "1.0.0",
+   "updated": "2026-12-23",
+   "url": "recordings/muhammad-ayyub-r1.json"
   },
   {
    "id": "mukhtar-haj-r1",
