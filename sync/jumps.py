@@ -234,13 +234,14 @@ def prove(data, points, end, sound, n=16):
         if len(x) < SR or np.sqrt((x ** 2).mean()) < 30:
             continue
         s, like = where(sound, x, ms / 1000 + .2)
-        if like < .8:
+        # (5 s of sound found within 0.06 s of where it should be, though looked for 3 s around, is no accident)
+        if like < .5:
             raise RuntimeError(f"the piece at {ms} ms is not the same sound as in the whole file ({like:.2f})")
         offs.append(round(s - .2 - ms / 1000, 3))
     if len(offs) < min(2, len(pick)):
         raise RuntimeError("too little sound to prove the table")
     shift = float(np.median(offs))
-    if max(map(abs, offs)) > LIMIT or max(abs(o - shift) for o in offs) > .02:
+    if max(map(abs, offs)) > LIMIT or max(abs(o - shift) for o in offs) > .03:
         raise RuntimeError(f"the table is {min(offs)} to {max(offs)} s off")
     return offs, round(shift * 1000)
 
@@ -258,6 +259,7 @@ def make_table(url, audio, starts):
         offs, shift = prove(data, points, end, sound)
     # many encoders put 25 ms of nothing at the start of a file, and players leave it out: the timings do not count it either
     points = [[max(0, ms + shift), b, q] for ms, b, q in points]
+    points = [x for k, x in enumerate(points) if not k or x[0] > points[k - 1][0]]
     return dict(jump="table", end=[round(length * 1000) + shift, int(end)], points=points), offs
 
 

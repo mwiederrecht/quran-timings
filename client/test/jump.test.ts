@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { createClient, createOfflineClient, createPlayer, jumpPoint, type JumpTable, type Recording, type SurahTimings } from "../src/index.js";
+import { createClient, createOfflineClient, createPlayer, jumpPoint, wordAt, type JumpTable, type Recording, type SurahTimings } from "../src/index.js";
 import { pieceEnd, pointIndex } from "../src/jump.js";
 import { frames, withSilence } from "../src/mp3.js";
 
@@ -98,4 +98,22 @@ describe("every published jump table", () => {
       }
     }
   }, 120_000);
+});
+
+describe("the highlight follows the reciter", () => {
+  const files = (load("recordings.json").recordings as { id: string }[]).flatMap(({ id }) => readdirSync(join(V1, "recordings", id, "surahs")).filter((f) => f.endsWith(".json")).map((f) => `recordings/${id}/surahs/${f}`));
+  it("back over an ayah boundary, on every word he repeats there", () => {
+    let seen = 0;
+    for (const f of files) {
+      const t: SurahTimings = load(f);
+      for (const p of t.repeats) for (const [ayah, word, start, end] of p.words) { expect(wordAt(t, (start + end) / 2, { hold: true }), f).toMatchObject({ ayah, word, repeat: true }); seen++; }
+    }
+    expect(seen).toBeGreaterThan(1000);
+  }, 60_000);
+  it("has no false step back in the first words of an ayah", () => {
+    for (const f of files) for (const a of (load(f) as SurahTimings).ayahs) {
+      const [p, q, r] = a.words;
+      if (r && p[2] - p[1] <= 40 && r[0] === p[0] && q[0] !== p[0]) throw new Error(`${f} ayah ${a.ayah}: ${JSON.stringify(a.words.slice(0, 4))}`);
+    }
+  }, 60_000);
 });

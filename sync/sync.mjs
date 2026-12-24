@@ -105,16 +105,14 @@ function sourceOf(meta) {
  */
 let dropped = 0; // ayahs so corrected
 function dropSlivers(words, from) {
-  const s = [...words].sort((p, q) => p[1] - q[1]);
-  if (s.length < 2 || s[0][2] - s[0][1] > 40) return words;
-  for (let m = 1; 2 * m <= s.length; m++) {
-    if (!s.slice(0, m).every((w, i) => w[0] === s[m + i][0])) continue;
-    const out = s.slice(m).map((w) => [...w]);
-    out[0][1] = Math.min(out[0][1], from);
-    dropped++;
-    return out;
+  let s = [...words].sort((p, q) => p[1] - q[1]);
+  const n = s.length;
+  for (let m = 1; s[0]?.[2] - s[0]?.[1] <= 40 && 2 * m <= s.length;) {
+    if (s.slice(0, m).every((w, i) => w[0] === s[m + i][0])) { s = s.slice(m); m = 1; } else m++;
   }
-  return words;
+  if (s.length === n) return words;
+  dropped++;
+  return [[s[0][0], Math.min(s[0][1], from), s[0][2]], ...s.slice(1)];
 }
 
 // source QF shape -> v1 surah

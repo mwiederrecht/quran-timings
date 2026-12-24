@@ -172,7 +172,12 @@ class TablePlayer implements Player {
     this.drop();
     this.timings = t;
     this.table = table;
-    if (table) { this.pos = 0; this.pending = true; this.emit("loadedmetadata"); return; }
+    if (table) {
+      for (const e of this.elements) if (e.src && e.src !== this.nothing) { e.removeAttribute("src"); e.load(); }  // a whole file from before
+      this.pos = 0;
+      this.pending = true;
+      return this.emit("loadedmetadata");
+    }
     const e = this.el;
     e.src = t.audio.url;
     e.defaultPlaybackRate = e.playbackRate = this.rate;

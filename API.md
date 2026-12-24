@@ -121,10 +121,10 @@ So every surah says which kind its file is, in `jump` (in the surah file, in `ay
 {
   "recording": "hazza-balushi-r1",
   "surah": 29,
-  "audio": { "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/029.mp3", "bytes": @BYTES@, "sha256": "…", "duration_ms": @DUR@ },
+  "audio": { "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/029.mp3", "bytes": 30585892, "sha256": "…", "duration_ms": 1275246 },
   "format": "points: [ms, byte, quiet]; end: [ms, byte]; see API.md",
-  "end": @END@,
-  "points": [@P0@, @P1@, @P2@, …]
+  "end": [1275246, 30585764],
+  "points": [[0, 25696, 40], [6348, 177814, 17], [6374, 178440, 17], …]
 }
 ```
 
