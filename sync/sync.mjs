@@ -57,7 +57,8 @@ const TIM = join(snap, "data", "timings");
 
 // ------------------------------------------------------------- 2. helpers
 const RIWAYAH = { "Rewayat Hafs A'n Assem": { id: "hafs", name_en: "Hafs 'an 'Asim", name_ar: "حفص عن عاصم" } };
-const STYLE = { Murattal: "murattal", Mujawwad: "mujawwad", Muallim: "muallim" };
+const STYLE = { Murattal: "murattal", Mujawwad: "mujawwad", Muallim: "muallim",
+  "Almusshaf Al Mojawwad": "mujawwad", "Almusshaf Al Mo'lim": "muallim" };
 
 function gate(dir) {
   const c = readJSON(join(dir, "checks.json"));
@@ -94,6 +95,7 @@ function sourceOf(meta) {
     return { name: "mp3quran.net", site: "https://mp3quran.net" };
   }
   if (host.endsWith("quranicaudio.com")) return { name: "quranicaudio.com", site: "https://quranicaudio.com" };
+  if (host.endsWith("islamhouse.com")) return { name: "islamhouse.com", site: "https://islamhouse.com" };
   return { name: host, site: `https://${host}` };
 }
 
