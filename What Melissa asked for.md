@@ -13,3 +13,7 @@ Her own words, verbatim and dated. Everything else in this repository is the AI'
 ## 21 Dec 2026, 17:27 UTC (on Quran Foundation's terms; option B)
 
 "B - no accuracy numbers.  Its just OUR timings, khalas.  NO need to freak out about it."
+
+## 24 Dec 2026, 20:41 (Telegram)
+
+"We need to publish our Qur'an timings fixes and more reciters too.  Remember all the jump fixes and all hte new reciters we added"

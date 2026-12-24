@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24 (npm quran-timings 0.3.0, API v1)
+
+- New: every surah says whether a player can start its audio file in the middle by itself (`jump`: `"plain"` or `"table"`), and
+  `recordings/{id}/surahs/{n}/jump.json` gives exact places to start for the files where it cannot. The timings themselves are unchanged.
+- New in `recordings/{id}.json`: `source.audio_server`, what the publisher's server allows.
+- npm 0.3.0: `createPlayer()` starts and jumps exactly in every file; `getJumpTable()`, `jumpPoint()`. Nothing else changes.
+
 ## 2026-12-24 (source 64642e4)
 
 - muhammad-minshawi-r2 1.0.0: First published: 114 surahs.

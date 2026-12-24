@@ -13,6 +13,8 @@ Licence: timings CC BY 4.0, code MIT
   where the reciter goes back over words.
 - **Tied to the exact audio file**: each surah names the publisher's file with its size and SHA-256.
   The audio is not copied here; you play it from the publisher.
+- **Jumps that land on the ayah**: some publishers' files make a browser start seconds away from where you asked.
+  Each surah says whether its file is one of them, and those come with a table of exact places to start.
 - **A free static API**, no key, open CORS; **WebVTT / SRT / LRC subtitles** with the Arabic words;
   the **Quran Foundation `chapter_recitations` shape** for code that already reads quran.com timings.
 - **Word numbering = quran.com's** (QF word positions), so it joins onto word-by-word translations and morphology.
@@ -67,11 +69,23 @@ wordAt(t, 61_500);                    // the word at 1:01.5
 toVTT(t, { level: "ayah" });          // WebVTT, one cue per ayah
 ```
 
+Starting in the middle (an ayah list, "repeat this ayah", tap a word)? Use the package's player instead of `new Audio()`:
+
+```ts
+import { createPlayer } from "quran-timings";
+
+const player = createPlayer();                              // plays like an <audio> element
+player.open(t, await qt.getJumpTable("badr-turki-r1", 36)); // the table is null when the file does not need one
+syncAudio(player, t, highlight);                            // the same highlighter as above
+button.onclick = () => { player.jumpTo({ ayah: 58 }); player.play(); };
+```
+
 The client is typed, ESM + CommonJS, zero dependencies, and works in browsers, Node 18+, Deno, Bun and
 React Native. Full reference: [client/README.md](client/README.md).
 
 Swift, Kotlin, Dart, Python: there is nothing to install. Decode `ayahs[].words` as arrays of three
-integers and binary-search the start times against your player's position. For offline apps, ship
+integers and binary-search the start times against your player's position. To start in the middle of a surah, look at its
+`jump` first: [API.md](API.md#starting-in-the-middle-of-a-file) explains it in four steps. For offline apps, ship
 `recordings/{id}/bundle.json` (all surahs of one recording) or a zip from the
 [releases page](https://github.com/mwiederrecht/quran-timings/releases/latest).
 
@@ -87,6 +101,7 @@ Video and reels: every surah has subtitle files with the Arabic words,
 | `recordings/{id}.json` | one recording: source, licence, quality, changelog, every audio file + hash |
 | `recordings/{id}/surahs/{n}.json` | **one surah: audio file + ayah and word timings** |
 | `recordings/{id}/surahs/{n}/ayahs.json` | **ayah starts and ends only**, `[[ayah, start, end], ...]` + audio file |
+| `recordings/{id}/surahs/{n}/jump.json` | exact places to start in the audio file, for surahs whose `jump` is `"table"` |
 | `recordings/{id}/ayahs.json` | every ayah of a whole recording, one small file |
 | `surahs/{n}/ayahs.json` | one surah's ayah timings in every recording |
 | `ayah/{id}/{n}/{a}.json` | one ayah with its words |
@@ -137,12 +152,15 @@ recitations* (v1) [Data set]. https://quran.software/timings · see [CITATION.cf
 - `v1/`: the published data (the API's static files). Generated; do not edit by hand.
 - `sync/sync.mjs`: copies newly published, gate-passed recordings from the alignment repository
   into `v1/`, bumps versions and writes [CHANGELOG.md](CHANGELOG.md). `sync/config.json` lists exclusions.
+- `sync/jumps.py`: finds the audio files a player cannot jump in by itself and measures the exact places for them
+  (`sync/jumps/{id}.json`), which `sync.mjs` puts into `v1/`.
 - `scripts/build-site.mjs`: builds quran.software (hub, docs, demo, catalogue, API files) into `dist/`.
 - `scripts/release.mjs`: zips per recording (JSON + CSV) for GitHub releases.
 - `sync/publish.py`: the scheduled job (every 6 hours): sync, commit, push, build and deploy, release zips.
 - `scripts/mac-deploy.sh`: builds the site, uploads the API files to R2 (`scripts/r2-sync.mjs`) and deploys the site to Cloudflare Pages.
 - `functions/`: Cloudflare Pages Functions: the API files from R2 (`timings/v1/[[path]].ts`) and the generated endpoints (ayahs, subtitles, QF shape).
-- `client/`: the npm package `quran-timings`.
+- `client/`: the npm package `quran-timings`. `npm run build:site` there also copies it to the site's demo.
+  `client/test/browser/` plays real files in a real browser, silently, and measures where the sound starts.
 
 Part of [quran.software](https://quran.software): open tools and data for Quran apps.
 Also: [ghunna](https://ghunna.com), the tajweed library.

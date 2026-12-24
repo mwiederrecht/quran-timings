@@ -97,6 +97,26 @@ function sourceOf(meta) {
   return { name: host, site: `https://${host}` };
 }
 
+/**
+ * When the reciter goes back over the boundary of two ayahs, the aligner keeps the ayahs apart and squeezes the first reading of
+ * the next ayah's opening words into 20 ms slivers at its start. A highlight would blink on word 1, stay on word 2 and jump
+ * back to 1, though he repeats nothing there. Those slivers go; the ayah starts on its real reading (mushaftajweed.com
+ * has done the same since 19 Dec 2026).
+ */
+let dropped = 0; // ayahs so corrected
+function dropSlivers(words, from) {
+  const s = [...words].sort((p, q) => p[1] - q[1]);
+  if (s.length < 2 || s[0][2] - s[0][1] > 40) return words;
+  for (let m = 1; 2 * m <= s.length; m++) {
+    if (!s.slice(0, m).every((w, i) => w[0] === s[m + i][0])) continue;
+    const out = s.slice(m).map((w) => [...w]);
+    out[0][1] = Math.min(out[0][1], from);
+    dropped++;
+    return out;
+  }
+  return words;
+}
+
 // source QF shape -> v1 surah
 function convertSurah(qf, man, id, n, flags) {
   const a = qf.audio_file;
@@ -110,7 +130,7 @@ function convertSurah(qf, man, id, n, flags) {
       const last = words.filter((w) => w[0] === 13).pop();
       if (ph.length && last) last[2] = Math.max(last[2], ...ph.map((w) => w[2]));
     }
-    return { ayah: Number(v.verse_key.split(":")[1]), start: v.timestamp_from, end: v.timestamp_to, words };
+    return { ayah: Number(v.verse_key.split(":")[1]), start: v.timestamp_from, end: v.timestamp_to, words: dropSlivers(words, v.timestamp_from) };
   });
   const repeats = (a.repeat_passes || []).map((p) => ({
     start: p.timestamp_from, end: p.timestamp_to,
@@ -171,6 +191,12 @@ function convertLetters(L, s) {
   return { letters_version: L.version || "beta", ayahs };
 }
 
+/** What sync/jumps.py found out about this very audio file: {jump: "plain" | "table", end, points} or null (not checked). */
+function jumpOf(J, s) {
+  const j = J[s.surah];
+  return j && j.sha256 === s.audio.sha256 ? j : null;
+}
+
 // ------------------------------------------------------------- 3. walk the source
 const prevIndex = readJSON(join(V1, "index.json"), { recordings: [] });
 const changes = [];
@@ -196,23 +222,26 @@ for (const slug of slugs.sort()) {
   const prev = readJSON(join(V1, "recordings", `${id}.json`));
   const prevHashes = Object.fromEntries((prev?.surahs || []).map((s) => [s.surah, s]));
   const files = readdirSync(join(dir, "qf")).filter((f) => /^\d{3}\.json$/.test(f)).sort();
+  const jumps = readJSON(join(ROOT, "sync", "jumps", `${id}.json`), {});
   const surahs = [];
-  let changed = [], added = [];
+  let changed = [], added = [], slivers = [];
   let words = 0;
   for (const f of files) {
     const n = Number(f.slice(0, 3));
     const qf = readJSON(join(dir, "qf", f));
     const c = g.surahs[String(n)] || {};
     const flags = [...new Set((c.flag || []).concat(qf.audio_file.flag ? [qf.audio_file.flag] : []))];
+    const before = dropped;
     const s = convertSurah(qf, man.files[f.replace(".json", ".mp3")], id, n, flags);
     const body = JSON.stringify({ ...s, version: undefined });
     const hash = sha(body).slice(0, 16);
     const p = prevHashes[n];
-    if (!p) added.push(n); else if (p.hash !== hash) changed.push(n);
+    if (!p) added.push(n); else if (p.hash !== hash) (dropped > before ? slivers : changed).push(n);
     const nWords = s.ayahs.reduce((a, v) => a + new Set(v.words.map((w) => w[0])).size, 0);
     words += nWords;
     const letters = convertLetters(readJSON(join(dir, "letters", f)), s);
-    surahs.push({ s, hash, n, nWords, fit: c.fit_median ?? null, letters });
+    // (not part of the hash: it says nothing about the timings)
+    surahs.push({ s, hash, n, nWords, fit: c.fit_median ?? null, letters, jump: jumpOf(jumps, s) });
   }
   if (!surahs.length) { skipped[slug] = "no surahs"; continue; }
 
@@ -221,6 +250,8 @@ for (const slug of slugs.sort()) {
   const style = STYLE[meta.style] || meta.style.toLowerCase();
   const src = sourceOf(meta);
   const qfId = meta.qf_match ? Number(meta.qf_match.split(":")[0]) : null;
+  // what the publisher's server allows, once every file has been asked
+  const asked = surahs.every((x) => x.jump) && { byte_ranges: surahs.every((x) => x.jump.byte_ranges !== false), cross_origin: surahs.every((x) => x.jump.cross_origin !== false) };
   const qulId = meta.qul_match ? Number(meta.qul_match.split(":")[0]) : null;
   const record = {
     id,
@@ -235,6 +266,7 @@ for (const slug of slugs.sort()) {
       qf_recitation_id: qfId,
       qul_recitation_id: qulId,
       name_as_published: meta.name_en.replace(/\s*\(.*\)\s*$/, ""),
+      ...(asked ? { audio_server: asked } : {}),
     },
     licence: {
       timings: "CC-BY-4.0",
@@ -269,6 +301,7 @@ for (const slug of slugs.sort()) {
       words: x.nWords,
       fit_median: x.fit,
       flags: x.s.flags,
+      ...(x.jump?.jump ? { jump: x.jump.jump } : {}),
       ...(x.letters ? { has_letters: true } : {}),
       hash: x.hash,
       version: prevHashes[x.n] && prevHashes[x.n].hash === x.hash && (!x.letters || prevHashes[x.n].has_letters)
@@ -283,16 +316,18 @@ for (const slug of slugs.sort()) {
   if (!prev) {
     record.version = "1.0.0";
     note = `First published: ${surahs.length} surahs.`;
-  } else if (added.length || changed.length || lettersNew.length) {
+  } else if (added.length || changed.length || slivers.length || lettersNew.length) {
     record.version = bump(prev.version, "minor");
     note = [added.length && `${added.length} surahs added (${added.join(", ")})`,
             changed.length && `${changed.length} surahs re-aligned (${changed.join(", ")})`,
+            slivers.length && `${slivers.length} surahs corrected: no false step back in the first words of an ayah after a repeat (${slivers.join(", ")})`,
             lettersNew.length && `letter timings (beta) added for ${lettersNew.length} surahs`].filter(Boolean).join("; ") + ".";
   } else {
     const strip = (r) => JSON.stringify({ ...r, version: 0, updated: 0, changelog: 0, method: { ...r.method, source_commit: 0 } });
     if (strip({ ...record, surahs: record.surahs.map((s) => ({ ...s, version: s.version || prevHashes[s.surah]?.version })) }) !== strip(prev)) {
       record.version = bump(prev.version, "patch");
-      note = "Metadata updated.";
+      const j = record.surahs.filter((s) => s.jump && s.jump !== prevHashes[s.surah]?.jump), t = j.filter((s) => s.jump === "table").length;
+      note = j.length ? `jumps checked in ${j.length} surahs${t ? `, ${t} with a jump table` : ""}; timings unchanged.` : "Metadata updated.";
     }
   }
   if (note) {
@@ -312,11 +347,17 @@ for (const id of removed) changes.push(`${id}: withdrawn from the library (${ski
 if (!DRY) {
   rmSync(join(V1, "recordings"), { recursive: true, force: true });
   rmSync(join(V1, "surahs"), { recursive: true, force: true });
+  const audioOf = (t) => ({ url: t.audio.url, bytes: t.audio.bytes, sha256: t.audio.sha256, duration_ms: t.audio.duration_ms });
+  const jumpField = (x) => (x.jump?.jump ? { jump: x.jump.jump } : {});
   for (const { record, surahs } of recordings) {
     writePretty(join(V1, "recordings", `${record.id}.json`), record);
     for (const x of surahs) {
       const v = record.surahs.find((s) => s.surah === x.n).version;
-      writeJSON(join(V1, "recordings", record.id, "surahs", `${x.n}.json`), { ...x.s, version: v });
+      writeJSON(join(V1, "recordings", record.id, "surahs", `${x.n}.json`), { ...x.s, ...jumpField(x), version: v });
+      if (x.jump?.jump === "table") {
+        writeJSON(join(V1, "recordings", record.id, "surahs", String(x.n), "jump.json"),
+          { recording: record.id, surah: x.n, audio: audioOf(x.s), format: "points: [ms, byte, quiet]; end: [ms, byte]; see API.md", end: x.jump.end, points: x.jump.points });
+      }
       if (x.letters) {
         writeJSON(join(V1, "recordings", record.id, "surahs", String(x.n), "letters.json"),
           { recording: record.id, surah: x.n, version: v, letters_version: x.letters.letters_version, beta: true,
@@ -328,16 +369,15 @@ if (!DRY) {
   }
   // ayah-level files: small, for players that only need ayah starts and ends
   const ayahRows = (t) => t.ayahs.map((a) => [a.ayah, a.start, a.end]);
-  const audioOf = (t) => ({ url: t.audio.url, bytes: t.audio.bytes, sha256: t.audio.sha256, duration_ms: t.audio.duration_ms });
   const bySurah = {};
   for (const { record, surahs } of recordings) {
     const all = [];
     for (const x of surahs) {
       const v = record.surahs.find((s) => s.surah === x.n).version;
-      const row = { surah: x.n, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s) };
+      const row = { surah: x.n, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s), ...jumpField(x) };
       writeJSON(join(V1, "recordings", record.id, "surahs", String(x.n), "ayahs.json"), { recording: record.id, ...row });
       all.push(row);
-      (bySurah[x.n] ||= []).push({ recording: record.id, reciter: record.reciter, style: record.style, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s) });
+      (bySurah[x.n] ||= []).push({ recording: record.id, reciter: record.reciter, style: record.style, version: v, audio: audioOf(x.s), preamble: x.s.preamble, ayahs: ayahRows(x.s), ...jumpField(x) });
     }
     writeJSON(join(V1, "recordings", record.id, "ayahs.json"), { recording: record.id, reciter: record.reciter, version: record.version, format: "ayahs: [ayah, start_ms, end_ms]", surahs: all });
   }
@@ -401,6 +441,7 @@ if (!DRY) {
       recording_ayahs: "recordings/{id}/ayahs.json",
       surah_ayahs_all_recordings: "surahs/{n}/ayahs.json",
       ...(recs.some((r) => r.has_letters) ? { letters: "recordings/{id}/surahs/{n}/letters.json (beta)" } : {}),
+      ...(recordings.some((x) => x.surahs.some((s) => s.jump?.jump === "table")) ? { jump_table: "recordings/{id}/surahs/{n}/jump.json (surahs whose jump is \"table\")" } : {}),
       exports: "export/{id}/{n}/{words.vtt|ayahs.vtt|words.srt|ayahs.srt|lyrics.lrc|qf.json|tanzil.txt}",
       bundle: "recordings/{id}/bundle.json",
       who_covers_surah: "surahs/{n}.json",

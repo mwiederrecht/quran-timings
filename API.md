@@ -22,6 +22,7 @@ mirror; the generated endpoints (marked *generated* below) are on quran.software
 | One recording: metadata, quality, changelog, every surah's audio file and hash | `recordings/{id}.json` | |
 | **One surah: audio file + ayah and word timings** | `recordings/{id}/surahs/{n}.json` | |
 | **Ayah starts and ends only** for one surah (small): `[[ayah, start, end], ...]` + the audio file | `recordings/{id}/surahs/{n}/ayahs.json` | |
+| Exact places to start in one surah's audio file, where a player cannot jump by itself ([why](#starting-in-the-middle-of-a-file)) | `recordings/{id}/surahs/{n}/jump.json` | only if `jump` is `"table"` |
 | Every ayah of a whole recording in one file (~150 kB, ~40 kB gzipped) | `recordings/{id}/ayahs.json` | |
 | One surah's ayah timings in every recording that has it | `surahs/{n}/ayahs.json` | |
 | One ayah with its words | `ayah/{id}/{n}/{a}.json` | generated |
@@ -68,7 +69,8 @@ Bulk downloads (a zip per recording with JSON and CSV, and one zip with everythi
   ],
   "repeats": [],
   "flags": [],
-  "machine_aligned": true
+  "machine_aligned": true,
+  "jump": "plain"
 }
 ```
 
@@ -94,6 +96,77 @@ Bulk downloads (a zip per recording with JSON and CSV, and one zip with everythi
 - `flags`: why the automatic checks say a person should listen to this surah (for example
   "3 stretch(es) of speech not in the text"). Empty when nothing was flagged. Flagged surahs
   are still usable; the flag says where to look.
+- `jump`: `"plain"` if any player can start this audio file in the middle by itself, `"table"` if it
+  needs help to land in the right place. See the next section. Missing: not checked yet.
+
+## Starting in the middle of a file
+
+If you only ever play a surah from its beginning, skip this section.
+
+To start at 13:05, a player has to know which byte of the mp3 that is. If the file has one constant
+bitrate, that is simple arithmetic and every player gets it right. But some publishers' files change
+bitrate on the way, or were joined from parts. There most browsers guess, and the sound can start
+seconds away from the ayah **while the player's clock says it is in the right place**, so the wrong words
+light up. The timings are right; the jump is wrong.
+
+So every surah says which kind its file is, in `jump` (in the surah file, in `ayahs.json`, and in the
+`surahs` list of `recordings/{id}.json`):
+
+- **`"plain"`**: set your player's position to the time you want. Nothing else to do.
+- **`"table"`**: fetch `recordings/{id}/surahs/{n}/jump.json` and start from one of its places.
+
+`GET recordings/hazza-balushi-r1/surahs/29/jump.json`
+
+```json
+{
+  "recording": "hazza-balushi-r1",
+  "surah": 29,
+  "audio": { "url": "https://cdn.mp3quran.net/audio/hazza-balushi/r1/029.mp3", "bytes": @BYTES@, "sha256": "…", "duration_ms": @DUR@ },
+  "format": "points: [ms, byte, quiet]; end: [ms, byte]; see API.md",
+  "end": @END@,
+  "points": [@P0@, @P1@, @P2@, …]
+}
+```
+
+- `points` is `[ms, byte, quiet]`, in time order: **the audio from `byte` on starts at `ms`**. Each `byte`
+  (counted from 0, in `audio.url`) is the first byte of an mp3 frame, so the rest of the file from there is itself a
+  playable mp3. There is a place 150 to 200 ms before every ayah (so that its first letter is not cut), and never
+  more than 8 seconds between two places.
+- `quiet` is how many decibels the sound at that place lies under the reciter's usual loudness; 18 or more is
+  silence. You need it only if you play a file in pieces: end a piece at a quiet place and the join is not heard.
+- `end` is where the audio ends: `[ms, byte]`, the byte after the last one.
+
+**In JavaScript in a browser**, the npm package does all of this: `createPlayer()`, see
+[its README](https://github.com/mwiederrecht/quran-timings/tree/main/client#starting-in-the-middle).
+
+**In any other language**, to start at time `T` (ms):
+
+1. Find the last point with `ms <= T`. For an ayah, take `T = start - 150`: the point just before it is there.
+2. Ask `audio.url` for the bytes from there on: header `Range: bytes={byte}-`. The answer must be
+   `206 Partial Content`; check that the total in `Content-Range` equals `audio.bytes`.
+3. Give those bytes to your player as an mp3 of its own (as a stream, or a temporary file).
+4. Your place in the surah is now `point.ms + the player's position`. Use that to look up the word.
+   To jump again, start again at 1; do not let the player seek inside what you gave it.
+
+```python
+import bisect, requests
+
+def open_at(jump, t_ms):
+    """(ms where the sound starts, an mp3 stream from there on)"""
+    p = jump["points"][max(0, bisect.bisect_right([x[0] for x in jump["points"]], t_ms) - 1)]
+    r = requests.get(jump["audio"]["url"], headers={"Range": f"bytes={p[1]}-"}, stream=True)
+    if r.status_code != 206 or r.headers["Content-Range"].split("/")[1] != str(jump["audio"]["bytes"]):
+        raise RuntimeError("not the file these timings were made on")
+    return p[0], r.raw
+```
+
+If your app has the whole file on the device, the same bytes work: start reading at `byte`. If you decode the whole file
+to PCM anyway (ffmpeg, a video editor), you do not need the table: count samples from the start of the file.
+
+**What the publisher's server allows** is in `source.audio_server` of `recordings/{id}.json`:
+`byte_ranges` (it gives parts of a file) and `cross_origin` (a web page may read the bytes, not only play them).
+The table is of use only where `byte_ranges` is true, and in a web page only where both are. Both are true for every recording
+in the library so far; they are listed because servers differ and can change.
 
 ## Ayah starts only
 
@@ -236,6 +309,8 @@ by this licence: it belongs to its publisher, and you play it from the publisher
 - `source`: who publishes the audio, the folder the files come from, and cross-references:
   `mp3quran.reciter_id` / `moshaf_id`, `qf_recitation_id`, `qul_recitation_id`.
 - `licence`: the timings' licence and credit line, and a note that the audio is not ours.
+  `source.audio_server`: `{byte_ranges, cross_origin}`, what the audio's server allows
+  ([why it matters](#starting-in-the-middle-of-a-file)).
 - `coverage`: which surahs this recording has.
 - `quality`: the automatic quality gate's thresholds and this recording's measured values,
   the median fit, how many surahs are flagged, and the share of ayah ends that fall in a pause.
@@ -244,7 +319,7 @@ by this licence: it belongs to its publisher, and you play it from the publisher
   raise the minor version; metadata changes raise the patch; the major version follows the
   API (v1). Each surah file carries the version in which it last changed.
 - `surahs[]`: per surah, the audio file (url, bytes, sha256, duration), ayah and word counts,
-  median fit, flags, a content hash, and its version.
+  median fit, flags, `jump`, a content hash, and its version.
 
 ## Finding a recording you already play
 

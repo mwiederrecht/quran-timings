@@ -57,6 +57,11 @@ footer p{max-width:none}
 .demo select{font:inherit;padding:.45rem .5rem;border:1px solid #b9bec9;border-radius:6px;background:#fff;min-width:12rem;max-width:100%}
 .demo .controls{display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-end}
 .demo audio{width:100%;margin-top:1rem}
+.demo audio[hidden],.demo .bar[hidden]{display:none}
+.demo .bar{display:flex;gap:.8rem;align-items:center;margin-top:1rem;min-height:54px}
+.demo .bar button{font:inherit;font-weight:600;min-width:5.5rem;min-height:44px;padding:.4rem 1rem;border:1px solid #b9bec9;border-radius:6px;background:#fff;color:inherit;cursor:pointer}
+.demo .bar input{flex:1;min-width:0;height:44px}
+.demo .bar span{font-family:var(--mono);font-size:.85rem;color:var(--soft);white-space:nowrap}
 .demo .text{min-height:8rem;margin-top:.8rem;padding:.4rem .2rem}
 .demo .w{border-radius:6px;padding:0 .08em;cursor:pointer;transition:background-color .08s}
 .demo .w.on{background:var(--hl)}

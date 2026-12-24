@@ -23,6 +23,9 @@ syncAudio(audio, t, (word, prev) => {
 audio.play();
 ```
 
+This plays a surah from its beginning. To start in the middle (an ayah list, "repeat this ayah", tap a
+word), use [`createPlayer()`](#starting-in-the-middle) instead of `new Audio()`.
+
 Zero dependencies. ESM + CommonJS + TypeScript types. Browsers, Node 18+, Deno, Bun, React Native
 (anything with `fetch`). The package holds no data: it fetches from
 `https://quran.software/timings/v1/` (or any mirror you give it).
@@ -41,6 +44,7 @@ await qt.getAyahTimings("badr-turki-r1", 2, 255);   // one ayah with its words
 await qt.getAyahTimings("badr-turki-r1", 36);       // ayah starts/ends only: { audio, ayahs: [[ayah, start, end], ...] }
 await qt.getRecordingAyahs("badr-turki-r1");        // every ayah of the recording, one small file
 await qt.getSurahAyahsAllRecordings(36);            // Ya-Sin's ayah timings in every recording
+await qt.getJumpTable("hazza-balushi-r1", 29);      // exact places to start in the audio file; null when not needed
 await qt.getSurahCoverage(18);                // which recordings have Al-Kahf
 await qt.lookup({ mp3quranMoshaf: 254 });     // -> "badr-turki-r1" (or { audioUrl })
 ```
@@ -74,6 +78,56 @@ await offline.getSurahTimings("badr-turki-r1", 112);
 `syncAudio(audio, t, onChange, { offsetMs?, hold?, repeats? })` calls `onChange(word, previous)` each
 time the current word changes; smooth (requestAnimationFrame while playing), and it follows seeks.
 Returns `stop()`. Works with any object that has `currentTime`, `paused` and `addEventListener`.
+
+## Starting in the middle
+
+Some publishers' mp3 files change bitrate on the way. Told to start such a file at 13:05, a browser may land seconds
+away, while `audio.currentTime` says 13:05 and the wrong words light up. `createPlayer()` starts in the right place in every
+file: where a plain jump is right it is a plain `<audio>` element, and for the others it uses the library's table of exact places.
+
+```ts
+import { createClient, createPlayer, syncAudio } from "quran-timings";
+
+const qt = createClient();
+const player = createPlayer();                            // one is enough for the whole page
+let stop = () => {};
+
+async function show(id: string, n: number) {
+  const t = await qt.getSurahTimings(id, n);
+  player.open(t, await qt.getJumpTable(id, n));           // null when this file needs no table
+  stop();
+  stop = syncAudio(player, t, (word) => highlight(word)); // as with an <audio> element
+}
+
+ayahButton.onclick = () => { player.jumpTo({ ayah: 5 }); player.play(); };
+```
+
+| | |
+|---|---|
+| `open(t, table)` | take a surah. Downloads no audio yet when there is a table; stops what was playing |
+| `jumpTo({ ayah, word? })`, `jumpTo(ms)` | go there; goes on playing if it was. Starts 150 ms before an ayah and 50 ms before a word, so that the first letter is not cut; `{ leadMs }` changes that. Resolves to `true` when it is there, `false` when a newer jump replaced it |
+| `play()`, `pause()` | as in `<audio>`. The first `play()` must come straight from a tap or click, not after an `await`: `jumpTo()` and then `play()`, as above |
+| `currentTime` (seconds; set it to jump), `duration`, `paused`, `ended`, `seeking`, `playbackRate`, `volume`, `muted` | as in `<audio>` |
+| `addEventListener("play" \| "pause" \| "timeupdate" \| "waiting" \| "seeked" \| "ended" \| "error" …)` | as in `<audio>`, but your function gets no event object: read the player |
+| `error` | why it stopped, after an `"error"` event. `play()` or `jumpTo()` tries again |
+| `usesTable` | is this surah played through its table? |
+| `close()` | stop and free the memory |
+
+It has no controls of its own: draw your own button and slider. To repeat an ayah, jump when its end has passed:
+
+```ts
+const [, end] = span(t, { ayah: 5 })!;
+player.addEventListener("timeupdate", () => { if (player.currentTime * 1000 >= end) player.jumpTo({ ayah: 5 }); });
+```
+
+How it plays a file with a table: it asks the publisher's server for the bytes from the right place on, in pieces that end where
+the reciter is silent, and plays them one after the other; the sound itself is not changed. If your site has a Content Security Policy, allow
+`media-src blob:` and the publisher in `connect-src` (now `https://cdn.mp3quran.net`).
+If the publisher ever changes the file, it stops with an error rather than play the wrong ayah.
+
+Not in a browser (React Native, a server, your own audio engine)? `jumpPoint(table, ms)` gives `{ ms, byte }`: where to start reading
+the file, and the time of the sound there. The steps are in the
+[API reference](https://quran.software/timings/api/#starting-in-the-middle-of-a-file).
 
 ## Exports
 
