@@ -297,7 +297,8 @@ Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC 
 ```
 
 The same line is in `index.json` and each recording's `licence.credit`. The audio is not covered
-by this licence: it belongs to its publisher, and you play it from the publisher under their terms.
+by this licence: it belongs to its reciter and publisher, whose terms apply. `audio.url` is the publisher's own file or,
+where `source.name` is `mushaftajweed.com`, our own unchanged copy.
 
 ## A recording
 
@@ -312,7 +313,7 @@ by this licence: it belongs to its publisher, and you play it from the publisher
 - `licence`: the timings' licence and credit line, and a note that the audio is not ours.
   `source.audio_server`: `{byte_ranges, cross_origin}`, what the audio's server allows
   ([why it matters](#starting-in-the-middle-of-a-file)).
-- `coverage`: which surahs this recording has.
+- `coverage`: which surahs this recording has, and a `note` when something is missing for a reason worth saying.
 - `quality`: the automatic quality gate's thresholds and this recording's measured values,
   the median fit, how many surahs are flagged, and the share of ayah ends that fall in a pause.
 - `method`: aligner, acoustic model, word numbering, the commit of the alignment run.

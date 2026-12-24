@@ -125,7 +125,7 @@ export interface Recording {
     audio_server?: { byte_ranges: boolean; cross_origin: boolean };
   };
   licence: { timings: string; credit: string; audio: string };
-  coverage: { surahs: number[]; count: number; complete: boolean };
+  coverage: { surahs: number[]; count: number; complete: boolean; note?: string };
   stats: { words_timed: number; audio_hours: number };
   quality: {
     machine_aligned: true;

@@ -9,6 +9,11 @@
 - New in `recordings/{id}.json`: `source.audio_server`, what the publisher's server allows.
 - npm 0.3.0: `createPlayer()` starts and jumps exactly in every file; `getJumpTable()`, `jumpPoint()`. Everything from 0.2.0 works as before.
 
+## 2026-12-24 (source ecda0e7)
+
+- muhammad-abd-al-kareem 1.0.0: First published: 113 surahs.
+- muhammad-minshawi-r2 1.0.1: Metadata updated.
+
 ## 2026-12-24 (source 64642e4)
 
 - muhammad-minshawi-r2 1.0.0: First published: 114 surahs.

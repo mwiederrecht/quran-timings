@@ -151,7 +151,7 @@ ${body}
 ${rtl
     ? `<p>أدوات وبيانات مفتوحة لبرامج القرآن الكريم، من إعداد <a href="https://www.melissawiederrecht.com">ميليسا فيدرخت</a>. الشيفرة برخصة MIT، والبيانات برخصة CC BY 4.0. التلاوات ملك ناشريها ولا نعيد استضافتها.</p>
 <p><a href="https://github.com/mwiederrecht">GitHub</a> · <a href="/timings/#licence">الرخصة والمصادر</a> · لا نستخدم ملفات تعريف الارتباط ولا أدوات تتبّع.</p>`
-    : `<p>Open tools and data for Quran software, by <a href="https://www.melissawiederrecht.com">Melissa Wiederrecht</a>. Code MIT, data CC BY 4.0. Recordings belong to their publishers and are never rehosted here.</p>
+    : `<p>Open tools and data for Quran software, by <a href="https://www.melissawiederrecht.com">Melissa Wiederrecht</a>. Code MIT, data CC BY 4.0. Recordings belong to their publishers and are not part of the data.</p>
 <p><a href="https://github.com/mwiederrecht">GitHub</a> · <a href="/timings/#licence">Licence and credits</a> · <a href="/timings/#privacy">Privacy</a>: no cookies, no analytics, no trackers.</p>`}
 </div></footer>
 </body>
@@ -349,7 +349,7 @@ button.onclick = () =&gt; { player.jumpTo({ ayah: 5 }); player.play(); };</code>
 
 <h2 id="licence">Licence, credits and how to cite</h2>
 <p><strong>Timings: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> Use them in free or paid apps, change them, redistribute them; credit "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0" (in your app's credits, or a video's description). If you have a website, we'd be grateful for a link to <a href="https://quran.software">quran.software</a>: it's how other developers find these tools. Code (npm client, scripts): MIT.</p>
-<p><strong>Audio is not ours and is not included.</strong> Each recording belongs to its publisher (${sources.map(esc).join(", ")}). We link to the publisher's own files and never copy them; when you play or download audio, you do so from the publisher under their terms. Reciters' names are shown to say whose recitation it is, not to suggest that they endorse this library.</p>
+<p><strong>Audio is not ours and is not included.</strong> Each recording belongs to its reciter and publisher. Every surah file gives the address of the exact audio it was timed on: the publisher's own file, or, for a recording marked mushaftajweed.com, our own unchanged copy (${sources.map(esc).join(", ")}). When you play or download audio, the publisher's terms apply. Reciters' names are shown to say whose recitation it is, not to suggest that they endorse this library.</p>
 <p><strong>Quran text</strong> in the demo and subtitles: <a href="https://tanzil.net">Tanzil Project</a> Uthmani text, CC BY 3.0, used verbatim (<a href="/timings/text/quran-uthmani.txt">file with its notice</a>). Word numbering: Quran Foundation (quran.com) word positions. Fonts: Amiri Quran and Cairo (SIL Open Font License), served from this site.</p>
 <p>Cite as:</p>
 <pre><code>Wiederrecht, M. (2026). Quran Timings Library: word-level timings for
@@ -377,7 +377,7 @@ const rows = recs.slice().sort((a, b) => a.reciter.name_en.localeCompare(b.recit
 <td><strong>${esc(r.reciter.name_en)}</strong><br><span class="ar" lang="ar">${esc(r.reciter.name_ar)}</span></td>
 <td><code>${esc(r.id)}</code><br><span class="small muted">${esc(R.riwayah.name_en)}, ${esc(r.style)}</span></td>
 <td><a href="${esc(R.source.site)}">${esc(R.source.name)}</a>${R.source.mp3quran ? `<br><span class="small muted">moshaf ${R.source.mp3quran.moshaf_id ?? "?"}</span>` : ""}</td>
-<td>${r.surahs}${r.complete ? "" : ' <span class="small muted">(partial)</span>'}</td>
+<td>${r.surahs}${r.complete ? "" : ' <span class="small muted">(partial)</span>'}${R.coverage.note ? `<br><span class="small">${esc(R.coverage.note)}</span>` : ""}</td>
 <td>${r.surahs_flagged}<br><span class="small muted">${Math.round(q.boundaries_in_pause * 100)}% ayah ends in a pause</span></td>
 <td>${esc(r.version)}<br><span class="small muted">${esc(r.updated)}</span></td>
 <td><a href="/timings/v1/recordings/${esc(r.id)}.json">metadata</a><br><a href="/timings/v1/recordings/${esc(r.id)}/bundle.json">all surahs</a><br><a href="/timings/?r=${esc(r.id)}&amp;s=1#demo">listen</a></td>

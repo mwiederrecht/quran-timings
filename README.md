@@ -11,8 +11,8 @@ Licence: timings CC BY 4.0, code MIT
   See [`v1/recordings.json`](v1/recordings.json) for the current list.
 - **Every word, every ayah**, as `[word, start_ms, end_ms]`, plus the isti'adha and basmala, and the places
   where the reciter goes back over words.
-- **Tied to the exact audio file**: each surah names the publisher's file with its size and SHA-256.
-  The audio is not copied here; you play it from the publisher.
+- **Tied to the exact audio file**: each surah names the audio file with its size and SHA-256.
+  The audio is not in this repository; you play it from the address given.
 - **Jumps that land on the ayah**: some publishers' files make a browser start seconds away from where you asked.
   Each surah says whether its file is one of them, and those come with a table of exact places to start.
 - **A free static API**, no key, open CORS; **WebVTT / SRT / LRC subtitles** with the Arabic words;
@@ -137,8 +137,9 @@ a person listening.** If a word lights at the wrong time, please
   If your app or project has a website, please also link to [quran.software](https://quran.software): it is how
   other developers find these tools.
 - **Code** (client, scripts, functions): [MIT](LICENSE).
-- **Audio is not included and is not ours.** Each recording belongs to its publisher (currently
-  [mp3quran.net](https://mp3quran.net)); this library links to the publisher's own files. Reciters'
+- **Audio is not included and is not ours.** Each recording belongs to its reciter and publisher. This library
+  links to the exact file each surah was timed on: the publisher's own file at
+  [mp3quran.net](https://mp3quran.net), or, where `source.name` is `mushaftajweed.com`, our own unchanged copy. Reciters'
   names say whose recitation it is; they do not imply endorsement.
 - **Quran text** (demo and subtitles only): [Tanzil Project](https://tanzil.net) Uthmani text, CC BY 3.0,
   verbatim, in [`site/timings/text/quran-uthmani.txt`](site/timings/text/quran-uthmani.txt) with its notice.

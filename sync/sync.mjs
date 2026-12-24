@@ -96,6 +96,8 @@ function sourceOf(meta) {
   }
   if (host.endsWith("quranicaudio.com")) return { name: "quranicaudio.com", site: "https://quranicaudio.com" };
   if (host.endsWith("islamhouse.com")) return { name: "islamhouse.com", site: "https://islamhouse.com" };
+  // our own unchanged copy, for a recording we time from our own files
+  if (host === "audio.mushaftajweed.com") return { name: "mushaftajweed.com", site: "https://mushaftajweed.com", own: true };
   return { name: host, site: `https://${host}` };
 }
 
@@ -271,9 +273,9 @@ for (const slug of slugs.sort()) {
     licence: {
       timings: "CC-BY-4.0",
       credit: CREDIT,
-      audio: `Not included. The recording belongs to its publisher; play or download it from ${src.name} under that site's own terms.`,
+      audio: src.own ? "Not included. The recording belongs to its reciter and publisher; the address is our own unchanged copy of the files at audio.mushaftajweed.com." : `Not included. The recording belongs to its publisher; play or download it from ${src.name} under that site's own terms.`,
     },
-    coverage: { surahs: surahs.map((x) => x.n), count: surahs.length, complete: surahs.length === 114 },
+    coverage: { surahs: surahs.map((x) => x.n), count: surahs.length, complete: surahs.length === 114, ...(CFG.notes?.[slug] ? { note: CFG.notes[slug] } : {}) },
     stats: { words_timed: words, audio_hours: g.measured.audio_hours },
     quality: {
       machine_aligned: true,
@@ -285,7 +287,7 @@ for (const slug of slugs.sort()) {
       repeats_found: g.summary.repeats_fixed_total ?? null,
     },
     method: {
-      aligner: "our own forced aligner (quran-align-anything 0.3.0)",
+      aligner: `our own forced aligner (${g.summary.aligner || "quran-align-anything 0.3.0"})`,
       model: "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
       word_numbering: "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
       source_commit: srcCommit,
@@ -385,7 +387,7 @@ if (!DRY) {
 
   const summary = (r) => ({
     id: r.id, reciter: r.reciter, riwayah: r.riwayah.id, style: r.style, source: r.source.name,
-    surahs: r.coverage.count, complete: r.coverage.complete, words_timed: r.stats.words_timed,
+    surahs: r.coverage.count, complete: r.coverage.complete, ...(r.coverage.note ? { note: r.coverage.note } : {}), words_timed: r.stats.words_timed,
     surahs_flagged: r.quality.surahs_flagged, version: r.version, updated: r.updated,
     url: `recordings/${r.id}.json`,
   });
@@ -459,4 +461,5 @@ if (!DRY) {
 }
 rmSync(snap, { recursive: true, force: true });
 for (const [k, v] of Object.entries(skipped)) console.error(`skip ${k}: ${v}`);
+if (DRY) for (const c of changes) console.error(`change ${c}`);
 console.log(JSON.stringify({ recordings: recordings.length, changes: changes.length, removed, source: srcCommit.slice(0, 7) }));
