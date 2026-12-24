@@ -7,8 +7,11 @@
     "pause_share_min": 0.8
   },
   "exclude": {
-    "badr-al-turki": "Same recording as badr-turki-r1, but timed on a Way2Quran mirror whose files have damaged frames; badr-turki-r1 (mp3quran.net) and qul177-badr-al-turki (quranicaudio.com) replace it.",
-    "muhammad-abd-al-kareem": "Timed on our own hosted copy (audio.mushaftajweed.com). The library only links to files on the publisher's own site."
+    "badr-al-turki": "Same recording as badr-turki-r1, but timed on a Way2Quran mirror whose files have damaged frames; badr-turki-r1 (mp3quran.net) and qul177-badr-al-turki (quranicaudio.com) replace it."
+  },
+  "notes": {
+    "_about": "a plain sentence shown with a recording (coverage.note, the summary list, the reciters page)",
+    "muhammad-abd-al-kareem": "Surah 36 (Ya-Sin) is missing: our copy of that file is cut off, so it is not published. The other 113 surahs are here."
   },
   "exclude_hosts": {
     "_why": "Quran Foundation's developer terms (dated 2026-11-20, api-docs.quran.foundation/legal/developer-terms) count recordings on these hosts as QF Content even when fetched directly, and restrict derived materials, public redistribution and use to develop ML models; quranicaudio.com/about says personal, non-commercial use only. Timings made on these files stay out of the public library until Melissa decides (or QF agrees).",
@@ -61,6 +64,7 @@
     "saleh-sahood": "Saleh Al-Sahood",
     "sayed-ramadan": "Sayed Ramadan",
     "shirzad-taher": "Shirzad Abdulrahman Taher",
+    "muhammad-abd-al-kareem": "Muhammad Abd Al-Kareem",
     "zain-ahmad": "Alzain Muhammad Ahmad",
     "husary": "Mahmoud Khalil Al-Husary",
     "alafasy": "Mishary Rashid Alafasy",
@@ -82,6 +86,7 @@
     "khalifa-tunaiji": "Khalifa Al-Tunaiji"
   },
   "reciter_ids": {
+    "muhammad-abd-al-kareem": "muhammad-abd-al-kareem",
     "muhammad-al-luhaidan": "muhammad-luhaidan",
     "qul177-badr-al-turki": "badr-turki",
     "qf13-saad-alghamdi": "saad-alghamdi",
