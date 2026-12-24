@@ -69,7 +69,13 @@ def main():
         res = run(["node", "sync/sync.mjs"] + (["--dry-run"] if dry else []))
         summary = json.loads(res.stdout.strip().splitlines()[-1])
         log(f"sync: {summary}")
-        if dry or (not summary["changes"] and not summary["removed"] and not force):
+        # A failed upload must not wait for the next new recording: compare with what is live, not only with the last sync.
+        try:
+            behind = json.load(urllib.request.urlopen(LIVE + f"?t={int(time.time())}", timeout=30)).get("counts", {}).get("recordings", 0) != summary["recordings"]
+        except Exception as e:
+            log(f"live check before publishing: {e}")
+            behind = False
+        if dry or (not summary["changes"] and not summary["removed"] and not behind and not force):
             return
 
         tok = gh_token()
