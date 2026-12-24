@@ -27,7 +27,9 @@ const NPM = "https://www.npmjs.com/package/quran-timings";
 const read = (p) => readFileSync(join(ROOT, p), "utf8");
 const json = (p) => JSON.parse(read(p));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const write = (p, s) => { const f = join(DIST, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, s); };
+// code blocks and tables can scroll sideways: a Tab stop with a name lets the arrow keys scroll them
+const reach = (h) => { let n = 0; return h.replace(/<pre><code>/g, () => `<pre tabindex="0" role="group" aria-label="Code example ${++n}"><code>`).replace(/<div class="tablewrap">/g, '<div class="tablewrap" tabindex="0" role="group" aria-label="Table">').replace(/<th scope="col"><\/th>/g, "<td></td>"); };
+const write = (p, s) => { const f = join(DIST, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, reach(s)); };
 const fmt = (n) => n.toLocaleString("en-US");
 
 rmSync(DIST, { recursive: true, force: true });
@@ -301,11 +303,12 @@ write("timings/index.html", page({
 <div><label for="d-surah">Surah</label><select id="d-surah">${surahOptions}</select></div>
 </div>
 <audio id="d-audio" controls preload="none"></audio>
-<div id="d-bar" class="bar" hidden><button id="d-play" type="button">Play</button><input id="d-pos" type="range" min="0" step="1" value="0" aria-label="Position in the surah"><span id="d-clock"></span></div>
-<div id="d-text" class="text quran" lang="ar" aria-live="off"></div>
-<p id="d-now" class="now" aria-live="polite"></p>
+<div id="d-bar" class="bar" hidden><button id="d-play" type="button">Play</button><input id="d-pos" type="range" min="0" step="1" value="0" aria-label="Position in the surah"><span id="d-clock" aria-hidden="true"></span></div>
+<div id="d-text" class="text quran" lang="ar" dir="rtl" role="group" aria-label="نص السورة" aria-describedby="d-keys"></div>
+<p id="d-now" class="now"></p>
+<p id="d-say" class="vh" role="status"></p>
 <p id="d-dl" class="small"></p>
-<p class="small muted">The audio streams from the publisher (${sources.map(esc).join(", ")}) only when you press play. Quran text: <a href="https://tanzil.net">Tanzil</a> Uthmani. Click any word to jump to it.</p>
+<p class="small muted">The audio streams from the publisher (${sources.map(esc).join(", ")}) only when you press play. Quran text: <a href="https://tanzil.net">Tanzil</a> Uthmani. Click any word to jump to it. <span id="d-keys">With the keyboard: Tab to the text, the arrow keys move from word to word, Enter plays from there.</span></p>
 </div>
 
 <h2 id="start">Start in 2 minutes</h2>

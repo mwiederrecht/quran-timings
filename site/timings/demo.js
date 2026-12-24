@@ -4,8 +4,8 @@
 import { createPlayer } from "./quran-timings.js";
 const API = "/timings/v1/";
 const $ = (s) => document.querySelector(s);
-const recSel = $("#d-rec"), surSel = $("#d-surah"), native = $("#d-audio"), bar = $("#d-bar"), btn = $("#d-play"), pos = $("#d-pos"), clock = $("#d-clock"), box = $("#d-text"), now = $("#d-now"), dl = $("#d-dl");
-let audio = native, player = null, T = null, list = [], spans = new Map(), cur = null, textP = null, raf = 0;
+const recSel = $("#d-rec"), surSel = $("#d-surah"), native = $("#d-audio"), bar = $("#d-bar"), btn = $("#d-play"), pos = $("#d-pos"), clock = $("#d-clock"), box = $("#d-text"), now = $("#d-now"), say = $("#d-say"), dl = $("#d-dl");
+let audio = native, player = null, T = null, list = [], spans = new Map(), cur = null, textP = null, raf = 0, loads = 0;
 
 const getJSON = (p) => fetch(API + p).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
 const loadText = () => (textP ||= fetch("/timings/text/quran-uthmani.txt").then((r) => r.text()).then(parseTanzil));
@@ -47,7 +47,7 @@ function show(x) {
   cur = k;
   if (k) {
     const el = spans.get(k);
-    if (el) { el.classList.add("on"); if (!audio.paused) el.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+    if (el) { el.classList.add("on"); if (!audio.paused) el.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
     now.textContent = `${T.surah}:${k}  ·  ${(x.s / 1000).toFixed(2)} s → ${(x.e / 1000).toFixed(2)} s`;
   }
 }
@@ -68,7 +68,7 @@ function usePlayer(t, table) {
     player = createPlayer();
     listen(player);
     for (const e of ["play", "pause", "timeupdate", "seeked", "ended", "loadedmetadata"]) player.addEventListener(e, showBar);
-    player.addEventListener("error", () => { now.textContent = "The audio could not be loaded. Press play to try again."; });
+    player.addEventListener("error", () => { say.textContent = now.textContent = "The audio could not be loaded. Press play to try again."; });
   }
   native.removeAttribute("src");
   audio = player;
@@ -93,6 +93,7 @@ async function load() {
       words.forEach((wt, i) => {
         const s = document.createElement("span");
         s.className = "w"; s.textContent = wt; s.dataset.k = `${a.ayah}:${i + 1}`;
+        s.setAttribute("role", "button"); s.tabIndex = spans.size ? -1 : 0; // one Tab stop for the text; the arrow keys go from word to word
         spans.set(s.dataset.k, s);
         frag.append(s, " ");
       });
@@ -104,20 +105,38 @@ async function load() {
     dl.innerHTML = `Download this surah: <a href="${API}recordings/${id}/surahs/${n}.json">JSON</a> · <a href="${ex}/words.vtt">words.vtt</a> · <a href="${ex}/ayahs.vtt">ayahs.vtt</a> · <a href="${ex}/words.srt">words.srt</a> · <a href="${ex}/lyrics.lrc">lyrics.lrc</a> · <a href="${ex}/qf.json">QF shape</a>` +
       (t.flags.length ? `<br><span class="muted">Automatic checks flagged this surah: ${t.flags.join("; ")}.</span>` : "");
     now.textContent = "Press play, or click a word.";
+    if (loads++) say.textContent = `${surSel.selectedOptions[0].text}, ${recSel.selectedOptions[0].text}: ready.`;
     history.replaceState(null, "", `?r=${id}&s=${n}#demo`);
   } catch (e) {
-    box.textContent = "This surah is not in this recording. Pick another.";
+    box.textContent = ""; const no = document.createElement("span"); no.lang = "en"; no.dir = "ltr"; no.textContent = say.textContent = "This surah is not in this recording. Pick another."; box.append(no);
     T = null;
   }
   box.removeAttribute("aria-busy");
 }
 
-box.addEventListener("click", (e) => {
+const playWord = (e) => {
   const k = e.target.dataset?.k;
   if (!k || !T) return;
   const [a, w] = k.split(":").map(Number);
   const seg = T.ayahs.find((v) => v.ayah === a)?.words.find((x) => x[0] === w);
   if (seg) { audio.currentTime = seg[1] / 1000; audio.play().catch(() => {}); }
+};
+box.addEventListener("click", playWord);
+box.addEventListener("focusin", (e) => { // the word that has the focus is the Tab stop
+  if (!e.target.dataset?.k) return;
+  for (const o of box.querySelectorAll("[tabindex=\"0\"]")) o.tabIndex = -1;
+  e.target.tabIndex = 0;
+});
+box.addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.altKey || e.metaKey || !e.target.dataset?.k) return;
+  if (e.key === "Enter" || e.key === " ") { e.preventDefault(); playWord(e); return; }
+  const all = [...spans.values()], i = all.indexOf(e.target);
+  // the text runs from right to left: the left arrow is the next word
+  const to = { ArrowLeft: i + 1, ArrowDown: i + 1, ArrowRight: i - 1, ArrowUp: i - 1, Home: 0, End: all.length - 1 }[e.key];
+  if (to === undefined) return;
+  e.preventDefault();
+  const next = all[to];
+  if (next) next.focus();
 });
 function listen(a) {
   a.addEventListener("play", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });

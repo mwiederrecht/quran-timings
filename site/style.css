@@ -66,8 +66,14 @@ footer p{max-width:none}
 .demo .text{min-height:8rem;margin-top:.8rem;padding:.4rem .2rem}
 .demo .w{border-radius:6px;padding:0 .08em;cursor:pointer;transition:background-color .08s}
 .demo .w.on{background:var(--hl)}
+.demo .w:focus-visible{outline:3px solid var(--accent);outline-offset:0}
+@media (forced-colors:active){.demo .w.on{outline:2px solid Highlight}}
 .demo .aya{color:var(--soft);font-size:.8em;margin:0 .25em}
 .demo .now{font-family:var(--mono);font-size:.85rem;color:var(--soft);margin-top:.5rem;min-height:1.4em}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
+.skip{position:absolute;inset-inline-start:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
+.skip:not(:focus){width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media (max-width:40rem){.quran{font-size:1.6rem}main{padding-top:1.5rem}}
+:not(pre)>code,.small,td a{overflow-wrap:anywhere}
+@media (max-width:40rem){.demo .controls>div,.demo select{width:100%}.demo .bar{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
