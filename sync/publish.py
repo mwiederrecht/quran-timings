@@ -58,6 +58,11 @@ def gh_token():
     return run(["gh", "auth", "token", "--user", "mwiederrecht"]).stdout.strip()
 
 
+def live_request():
+    # Cloudflare refuses Python's own user agent (403)
+    return urllib.request.Request(LIVE + f"?t={int(time.time())}", headers={"User-Agent": "quran-timings-publisher"})
+
+
 def main():
     force, dry = "--force" in sys.argv, "--dry-run" in sys.argv
     if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 3 * 3600:
@@ -71,7 +76,7 @@ def main():
         log(f"sync: {summary}")
         # A failed upload must not wait for the next new recording: compare with what is live, not only with the last sync.
         try:
-            behind = json.load(urllib.request.urlopen(LIVE + f"?t={int(time.time())}", timeout=30)).get("counts", {}).get("recordings", 0) != summary["recordings"]
+            behind = json.load(urllib.request.urlopen(live_request(), timeout=30)).get("counts", {}).get("recordings", 0) != summary["recordings"]
         except Exception as e:
             log(f"live check before publishing: {e}")
             behind = False
@@ -118,7 +123,7 @@ def main():
         # verify live
         for _ in range(14):  # the API's edge copy lives up to 5 minutes
             try:
-                live = json.load(urllib.request.urlopen(LIVE + f"?t={int(time.time())}", timeout=30))
+                live = json.load(urllib.request.urlopen(live_request(), timeout=30))
                 if live.get("source_commit", "")[:7] == summary["source"]:
                     log(f"live OK: {live['counts']}")
                     break
