@@ -1,5 +1,5 @@
 {
- "count": 32,
+ "count": 33,
  "reciters": [
   {
    "id": "abdulbari-thubaiti",
@@ -183,6 +183,14 @@
    "name_ar": "محمد جبريل",
    "recordings": [
     "muhammad-jibreel-r1"
+   ]
+  },
+  {
+   "id": "muhammad-minshawi",
+   "name_en": "Mohammed Siddiq Al-Minshawi",
+   "name_ar": "محمد صديق المنشاوي",
+   "recordings": [
+    "muhammad-minshawi-r2"
    ]
   },
   {

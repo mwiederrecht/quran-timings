@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 (source 64642e4)
+
+- muhammad-minshawi-r2 1.0.0: First published: 114 surahs.
+
 ## 2026-12-24 (source 81be288)
 
 - abdulbari-thubaiti-r1 1.0.0: First published: 114 surahs.

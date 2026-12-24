@@ -1,6 +1,6 @@
 {
  "surah": 104,
- "count": 33,
+ "count": 34,
  "recordings": [
   {
    "recording": "abdulaziz-turki-r1",
@@ -299,6 +299,19 @@
    "url": "recordings/muhammad-jibreel-r1/surahs/104.json",
    "audio": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/104.mp3",
    "duration_ms": 44878,
+   "flags": 0
+  },
+  {
+   "recording": "muhammad-minshawi-r2",
+   "reciter": {
+    "id": "muhammad-minshawi",
+    "name_en": "Mohammed Siddiq Al-Minshawi",
+    "name_ar": "محمد صديق المنشاوي"
+   },
+   "style": "almusshaf al mojawwad",
+   "url": "recordings/muhammad-minshawi-r2/surahs/104.json",
+   "audio": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r2/104.mp3",
+   "duration_ms": 85656,
    "flags": 0
   },
   {

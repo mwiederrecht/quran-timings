@@ -1,5 +1,5 @@
 {
- "count": 33,
+ "count": 34,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -414,6 +414,24 @@
    "version": "1.0.0",
    "updated": "2026-12-24",
    "url": "recordings/muhammad-jibreel-r1.json"
+  },
+  {
+   "id": "muhammad-minshawi-r2",
+   "reciter": {
+    "id": "muhammad-minshawi",
+    "name_en": "Mohammed Siddiq Al-Minshawi",
+    "name_ar": "محمد صديق المنشاوي"
+   },
+   "riwayah": "hafs",
+   "style": "almusshaf al mojawwad",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 94,
+   "version": "1.0.0",
+   "updated": "2026-12-24",
+   "url": "recordings/muhammad-minshawi-r2.json"
   },
   {
    "id": "mukhtar-haj-r1",

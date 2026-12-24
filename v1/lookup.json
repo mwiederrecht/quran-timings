@@ -23,6 +23,7 @@
   "107": "muhammad-luhaidan-r1",
   "109": "muhammad-ayyub-r1",
   "111": "muhammad-jibreel-r1",
+  "113": "muhammad-minshawi-r2",
   "125": "mustafa-ismail-r1",
   "225": "abdulrahman-oosi-r1",
   "231": "hazza-balushi-r1",
@@ -36,6 +37,7 @@
  },
  "qf_recitation": {},
  "qul_recitation": {
+  "9": "muhammad-minshawi-r2",
   "14": "fares-abbad-r1",
   "43": "salah-budair-r1",
   "88": "mustafa-ismail-r1",
@@ -69,6 +71,7 @@
   "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/": "muhammad-luhaidan-r1",
   "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/": "muhammad-ayyub-r1",
   "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/": "muhammad-jibreel-r1",
+  "https://cdn.mp3quran.net/audio/muhammad-minshawi/r2/": "muhammad-minshawi-r2",
   "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/": "mukhtar-haj-r1",
   "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/": "mustafa-ismail-r1",
   "https://cdn.mp3quran.net/audio/nasser-qatami/r1/": "nasser-qatami-r1",
