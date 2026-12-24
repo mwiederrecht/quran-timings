@@ -1,0 +1,2274 @@
+{
+ "id": "salah-budair-r1",
+ "reciter": {
+  "id": "salah-budair",
+  "name_en": "Salah Albudair",
+  "name_ar": "صلاح البدير"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/salah-budair/r1/",
+  "mp3quran": {
+   "reciter_id": 43,
+   "moshaf_id": 43
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": 43,
+  "name_as_published": "Salah Albudair"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 21.6
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 21.6,
+    "unexplained_per_hour": 0.9,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.009,
+    "pause_share": 0.928
+   }
+  },
+  "fit_median": 0.064,
+  "surahs_flagged": 11,
+  "boundaries_in_pause": 0.928,
+  "repeats_found": 969
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "81be2884a439f6cccd04fd1e7d380a528606ef91"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-24",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-24",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "81be288"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/salah-budair-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/001.mp3",
+    "bytes": 2222041,
+    "sha256": "5708578e8e92eacf058974516a6729734fe6e91c39cd37400f65464bc9994287",
+    "duration_ms": 54960,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1c7b42eb16b2e45d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/salah-budair-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/002.mp3",
+    "bytes": 242518559,
+    "sha256": "50f00ea8a9bcf27f032200cee25d5fd2a1898d01937447a439ffc810156e284d",
+    "duration_ms": 6062376,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "52fd1168c981db5d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/salah-budair-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/003.mp3",
+    "bytes": 146074055,
+    "sha256": "8def110fa3b4a5609caab12641eaaaab9a06b5f4ff1c6ab08af3d2676233d316",
+    "duration_ms": 3651264,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.079,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "de51025b69078773",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/salah-budair-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/004.mp3",
+    "bytes": 146730681,
+    "sha256": "3912181d7f562e69c03e89225fa42b2e3d80b45985c79f75b81577a5ecff2b2b",
+    "duration_ms": 3667680,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.063,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d86a73cd3adcedfa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/salah-budair-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/005.mp3",
+    "bytes": 107694222,
+    "sha256": "7a1d164686a8c2e4754af6ca400a9c1372d0fdf1418436c02385997de075eda9",
+    "duration_ms": 2691768,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "25ddd63a67a25b5c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/salah-budair-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/006.mp3",
+    "bytes": 118647841,
+    "sha256": "729bb90427b9b5b8841255d4a0898ae02c0de016a59a7e5a03dc28bb550a9373",
+    "duration_ms": 2965608,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a35c84bdfcb29525",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/salah-budair-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/007.mp3",
+    "bytes": 126926882,
+    "sha256": "705e7101baed8afbcbe27d6cec8cb6be44560ca7b8a09e0391954c2f12cfceec",
+    "duration_ms": 3172584,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.084,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d3735b4a0fad5f86",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/salah-budair-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/008.mp3",
+    "bytes": 51480452,
+    "sha256": "e5a5c959d129f0d3091909071ea9634da098c400c8da9ea99cf1650ee032ccc6",
+    "duration_ms": 1286424,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0ee586fa3ef10e25",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/salah-budair-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/009.mp3",
+    "bytes": 101787328,
+    "sha256": "93c6b1ea4fe0d52e4ee28aa714545bc4c94572278de8a676826a5ddbf9926795",
+    "duration_ms": 2544096,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.082,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "a69f1b6a93b1a295",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/salah-budair-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/010.mp3",
+    "bytes": 66900947,
+    "sha256": "7dc8c804327964768aafca3ddba161cf338fdc8ed19f02655c9b804bb4a0d941",
+    "duration_ms": 1671936,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.076,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "a0f3ba4782f6b4e1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/salah-budair-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/011.mp3",
+    "bytes": 75583145,
+    "sha256": "799f4cf0768293e4f43f142d57f6e8feab8457cfc30ccc63f523156749cd5af6",
+    "duration_ms": 1888992,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.068,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "d143b6a8ab1b589c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/salah-budair-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/012.mp3",
+    "bytes": 69995952,
+    "sha256": "6935068b9a09310a7a65fb7ee997840bcfb106754ab19b48f07886731b95188e",
+    "duration_ms": 1749312,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.083,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "0051b1688d21ab1c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/salah-budair-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/013.mp3",
+    "bytes": 33820317,
+    "sha256": "b0bafd11e0a2123ea15659553e53ff3a05d3784270c08443312a2e543f4e0125",
+    "duration_ms": 844920,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9a5c5f0a2d6f3646",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/salah-budair-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/014.mp3",
+    "bytes": 33947961,
+    "sha256": "6160ec959a9cc67298bef4435367e6c4b27ca3dc5fcc5489848420cb754614cb",
+    "duration_ms": 848112,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c56bf9b9c990ed3c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/salah-budair-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/015.mp3",
+    "bytes": 27628321,
+    "sha256": "988bef22835673cfc0a48193f51ebd18ddd289ed46c803db858a0557ba0c0361",
+    "duration_ms": 690120,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "99b756f24e8b95af",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/salah-budair-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/016.mp3",
+    "bytes": 71195958,
+    "sha256": "ca334bc2bffa87f3395e54d597b6a2cc8bed30a0eb9d4203bad2496a233980a0",
+    "duration_ms": 1779312,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bfc176ae358713f9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/salah-budair-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/017.mp3",
+    "bytes": 60642691,
+    "sha256": "6da0880b699efd55b73842a8d4ef3500ca533de040cf5dfb28256f2e3b58ee56",
+    "duration_ms": 1515480,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1fa7589477d6c7eb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/salah-budair-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/018.mp3",
+    "bytes": 58415514,
+    "sha256": "296893243ac45189e3aa244c3df7ae6498a46302551b16f6088133b86ec1e131",
+    "duration_ms": 1459800,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fb0f17affbb45207",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/salah-budair-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/019.mp3",
+    "bytes": 42059987,
+    "sha256": "cd915018b7e69304bc3919702009f1ff050cf5abdf00bf3411eab49567ebb107",
+    "duration_ms": 1050912,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "52a3f71c3530e31c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/salah-budair-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/020.mp3",
+    "bytes": 51146345,
+    "sha256": "e550b5d38b71f8d49b1f487a367b9d41832659221a39e9af04c8972ea0c50689",
+    "duration_ms": 1278072,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.064,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "4de2c23d4129d364",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/salah-budair-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/021.mp3",
+    "bytes": 46236966,
+    "sha256": "d559fa67f38ae0d25c397ab4485524a5b0595258c830ec26cdb1d56fd3f49c8c",
+    "duration_ms": 1155336,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e6a60068ea705587",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/salah-budair-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/022.mp3",
+    "bytes": 50211375,
+    "sha256": "7b34ab70fe97fb86b3dea9a7023dfd01e5022b3b1d4a45e14a35e8e98e813cda",
+    "duration_ms": 1254696,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "96129d8ca5e3b097",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/salah-budair-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/023.mp3",
+    "bytes": 44062704,
+    "sha256": "e424b7a7d02c8ddf70b5f13dbf7fa64d2d2269719b1ceb95eba02d54eef4445b",
+    "duration_ms": 1100976,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8ce68e9e6bd2a62e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/salah-budair-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/024.mp3",
+    "bytes": 49551089,
+    "sha256": "e8aa98003af127bb4461d89cb9261d132c5e80061dc0f8f996c6cfb0c44fdb80",
+    "duration_ms": 1238184,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f7617f2d69ef462d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/salah-budair-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/025.mp3",
+    "bytes": 35072129,
+    "sha256": "5d48920fb6b081a440b17a16ca0b0220ad623fe061908f8971fbb0d9efac2079",
+    "duration_ms": 876216,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3b60d8988ca18756",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/salah-budair-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/026.mp3",
+    "bytes": 52566242,
+    "sha256": "6947f5950147616ee85828bc295cc369837d566f02a1b6a79e068f7a31e87bd0",
+    "duration_ms": 1313568,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "eeadc0581e9f8d0f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/salah-budair-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/027.mp3",
+    "bytes": 47749878,
+    "sha256": "347137086c9912a2968b583793846fe06e0a4edef8fcae12638ef86d585d6b4a",
+    "duration_ms": 1193160,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3cdab1f843b173c7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/salah-budair-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/028.mp3",
+    "bytes": 57054238,
+    "sha256": "b975db466805a0ef02363f41f225226bf1e2e1885f71b302c20924be5cb20473",
+    "duration_ms": 1425768,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "238f29a4707c6feb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/salah-budair-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/029.mp3",
+    "bytes": 37315686,
+    "sha256": "1ac7d3d0c3717128856a58017d1d8e33ed0e4c5b31dbfa19ad205bde7b42c2fb",
+    "duration_ms": 932304,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "797a848dfbba6194",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/salah-budair-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/030.mp3",
+    "bytes": 31541240,
+    "sha256": "731ad5b0c87304d8d21e86d49f0c888fed64bd064fda27a7335441fd9af7853f",
+    "duration_ms": 787944,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "eee9f8eef7230ac7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/salah-budair-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/031.mp3",
+    "bytes": 19948311,
+    "sha256": "953a2cc44583bcac2b1566dbb4067ce1293469a1fbccc6494fe37d9fcdf9b1b5",
+    "duration_ms": 498120,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.081,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fab78182a12bd975",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/salah-budair-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/032.mp3",
+    "bytes": 14411045,
+    "sha256": "62799df6d87ace9df6f1602adb48add0ed9340ad9a6202f597f415bffbd9f216",
+    "duration_ms": 359688,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7c4890252a97bc16",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/salah-budair-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/033.mp3",
+    "bytes": 51863491,
+    "sha256": "3b92f2524434ff8c429c061f480eba51de8de8f27f39a10567162a9df1ebcbbf",
+    "duration_ms": 1296000,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "84e441724f329ecf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/salah-budair-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/034.mp3",
+    "bytes": 32807504,
+    "sha256": "6e3301b26467a3eae05f7913a2d0067adc0a860b011f76229945b88360902735",
+    "duration_ms": 819600,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4602e497885b5cae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/salah-budair-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/035.mp3",
+    "bytes": 31177399,
+    "sha256": "102b68cee0ca8238b52f56d50567f20e4b243dcc01b3cae6616001b0344896cd",
+    "duration_ms": 778848,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "60bde24ca99e0513",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/salah-budair-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/036.mp3",
+    "bytes": 33671507,
+    "sha256": "ac3596ddb19c6633d6f973e2e29f892f5d4547b7a6c5c46b962c120bfbd15df7",
+    "duration_ms": 841200,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.071,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "7ac98223e75bb796",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/salah-budair-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/037.mp3",
+    "bytes": 34710254,
+    "sha256": "d1a8868e046c67a8085a82dbd60804af338deb488c4088adf219cdb1261206ac",
+    "duration_ms": 867168,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d7d61124de7f7bce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/salah-budair-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/038.mp3",
+    "bytes": 29429232,
+    "sha256": "66916408fe3ca03e31edb1b4495e9226c5c133507a3cd20a84dad7c343f42a05",
+    "duration_ms": 735144,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "34c8e7e42d07f050",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/salah-budair-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/039.mp3",
+    "bytes": 48103197,
+    "sha256": "5c4af71a9120e65cff9539c512d816b3ca4ab32e05fb3c1dd25ca829c6540787",
+    "duration_ms": 1201992,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.068,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "8d298b4a491a3af7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/salah-budair-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/040.mp3",
+    "bytes": 47307355,
+    "sha256": "9163062b117165e4a224ce74b1ba67e8a7b80258fb691865d7270b2bfbe97ede",
+    "duration_ms": 1182096,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "df196c3368439034",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/salah-budair-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/041.mp3",
+    "bytes": 32155648,
+    "sha256": "4abe0397f18c8f69f1d7436ec095a9b389cdff3202873828751dfff3ab79f260",
+    "duration_ms": 803304,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "55395430500740db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/salah-budair-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/042.mp3",
+    "bytes": 30627538,
+    "sha256": "8794931e592a7e7002fd32293e1594b4bc832410ac5221d5b5027f66cb3ec492",
+    "duration_ms": 765100,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bf9829ee7012d621",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/salah-budair-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/043.mp3",
+    "bytes": 35045253,
+    "sha256": "efc155aff10939b90b6c6d37e3f3d56e8e4f33eafe4722a6d01129a1aae2c708",
+    "duration_ms": 875544,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a3e809fdcbaba5cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/salah-budair-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/044.mp3",
+    "bytes": 15146363,
+    "sha256": "953e1291d9626034e23bb338273fb9271df0fe3f9006975ef173fb36188aec27",
+    "duration_ms": 378072,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e93cafd475d7eff4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/salah-budair-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/045.mp3",
+    "bytes": 20184450,
+    "sha256": "2e64fb2e31089513812185229126d192dce13c2357cfd973dcf08d8aa0423a40",
+    "duration_ms": 504024,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.045,
+   "flags": [],
+   "has_letters": true,
+   "hash": "85c7fd61d1d508e2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/salah-budair-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/046.mp3",
+    "bytes": 24808776,
+    "sha256": "7234f24d83b5553817f21c36729ff41b2344a75ff292225c4c5546c6488826b2",
+    "duration_ms": 619632,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "43b63a9f8285033d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/salah-budair-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/047.mp3",
+    "bytes": 21117557,
+    "sha256": "2317d66f0a9794d38e7978c32345a39f37f1e140097b3dbe20f2748479d77404",
+    "duration_ms": 527352,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.081,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a6428e18777a29f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/salah-budair-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/048.mp3",
+    "bytes": 22463517,
+    "sha256": "e1b82ea761e65b1da42ce0b91bdd544edeee09d94072996d7531ee8dd3e4fd16",
+    "duration_ms": 561000,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5d6c5343d0e1b1e5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/salah-budair-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/049.mp3",
+    "bytes": 15379650,
+    "sha256": "039f56fabdac9dc9f7024e7aea404e2da2163c1bb8c62b4c1debfbb1ecce0765",
+    "duration_ms": 383904,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1a5326dd6d42edd5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/salah-budair-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/050.mp3",
+    "bytes": 17447472,
+    "sha256": "bbdfe424b9cfec8a939217fb9098e137e2f7252e371c8188718a3fb40ec22325",
+    "duration_ms": 435600,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0eefe6e94b554eb3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/salah-budair-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/051.mp3",
+    "bytes": 15953742,
+    "sha256": "521f61347f8ed5458a487370dd225e9d4a8734dc5294f37dff123dd8a45eef67",
+    "duration_ms": 398256,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "54aca1f510f1d245",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/salah-budair-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/052.mp3",
+    "bytes": 13324278,
+    "sha256": "3467772b8fe965d99c881dbefd209ba20b330733bf9d8ef682e10a936d9008d5",
+    "duration_ms": 332520,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.122,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6f69cd2b48d3bb44",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/salah-budair-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/053.mp3",
+    "bytes": 13427958,
+    "sha256": "0359d9a4f9daebd3b64eb011253f06b0913154ee0875984cef9815189be3aa93",
+    "duration_ms": 335112,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.172,
+   "flags": [
+    "1 stretch(es) of speech not in the text",
+    "poor overall fit 0.172 (reciter median 0.06)",
+    "1 stretch(es) of speech not in the text; poor overall fit 0.172 (reciter median 0.06)"
+   ],
+   "has_letters": true,
+   "hash": "c503e963febf6245",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/salah-budair-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/054.mp3",
+    "bytes": 12230875,
+    "sha256": "3d2e9988627c38f43645f1fd05671ea61cf24bad800a754eee326816af5c0ce1",
+    "duration_ms": 305184,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.121,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d99d5b78b471c332",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/salah-budair-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/055.mp3",
+    "bytes": 20397608,
+    "sha256": "80b6d2fe12c2154251b67514bc7269242c64eb052fef7079be7e544f5abc3793",
+    "duration_ms": 509352,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f78f66d0b861e3b6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/salah-budair-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/056.mp3",
+    "bytes": 18439202,
+    "sha256": "d5549cd96db8253d47895ce3ede8d5c3f74f1bedafe1cbdf93c0d19b3fc644ce",
+    "duration_ms": 460392,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "67694b5dc4812478",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/salah-budair-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/057.mp3",
+    "bytes": 22871517,
+    "sha256": "40af4cea2a5e67bf0a8f0ddbc989846bac2d3395cadbd017b941f26ca8648541",
+    "duration_ms": 571200,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3513d91711a725f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/salah-budair-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/058.mp3",
+    "bytes": 18799215,
+    "sha256": "d01c93020e96eacca3999b953ddecdfd8d33bd34ffd2a198163a5e82fed47943",
+    "duration_ms": 469392,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dd4538147590425f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/salah-budair-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/059.mp3",
+    "bytes": 17273760,
+    "sha256": "490658674a0103ccd39c900a1aeac3164897a2e77438f9d1d88a9443a8c13ff7",
+    "duration_ms": 431256,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "88096266611d0107",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/salah-budair-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/060.mp3",
+    "bytes": 13235062,
+    "sha256": "a8ffcd22dbb8277293bde6318af2fa21a88bcfa904bc119d1254a9343233afc0",
+    "duration_ms": 330288,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "093a97417b621d7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/salah-budair-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/061.mp3",
+    "bytes": 8750871,
+    "sha256": "59e63218b44ca6de967a4af3c5e13ee4223842da33bf96c7b13cb04c901deb55",
+    "duration_ms": 218184,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0e54399d3e2261f0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/salah-budair-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/062.mp3",
+    "bytes": 7722717,
+    "sha256": "d29d086ed28a8347070965a00204e608e9f6e8cb30e72a14a7e9cfde8096344d",
+    "duration_ms": 192480,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "31a8f3f5b7dfa3f8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/salah-budair-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/063.mp3",
+    "bytes": 8060654,
+    "sha256": "386064a65c287edc39b0f5c60d59a7bf964de42309fafe0d9dabbc63a8304474",
+    "duration_ms": 200928,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6291a7344da38bf8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/salah-budair-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/064.mp3",
+    "bytes": 9616812,
+    "sha256": "09a271d50a2224efc7cebacb7260021999bacd37a3cebc7d17b0c2b2a6a18678",
+    "duration_ms": 239832,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "44a3e32c923ac2e9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/salah-budair-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/065.mp3",
+    "bytes": 12074400,
+    "sha256": "9eb866673b386d2411dd4f026b4c9a098070fa9be370a3d6c4565e66326bfbe6",
+    "duration_ms": 301272,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f3d4d93c139bd039",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/salah-budair-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/066.mp3",
+    "bytes": 11164327,
+    "sha256": "4b64d800543829d4d4f166ed311295a38d00eaf4b453f1523973e8798dee292d",
+    "duration_ms": 278520,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "edc780712ad45299",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/salah-budair-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/067.mp3",
+    "bytes": 13408794,
+    "sha256": "7515bad446d2687d8d5172a6cb8dd7710a73702c05992b2f1084f7d0769eb50f",
+    "duration_ms": 334632,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "26013481a7681369",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/salah-budair-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/068.mp3",
+    "bytes": 11823834,
+    "sha256": "cb0c69d6ed7ee1cbf1110837771fed2f26050a81c58eb6868dffbc1ff55298da",
+    "duration_ms": 295008,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "15720ec63999d389",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/salah-budair-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/069.mp3",
+    "bytes": 12274085,
+    "sha256": "120d134761e67cc8e7426e3bb3a075641bf19695c8e078126ca10eccfa04094c",
+    "duration_ms": 306264,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f91359cbb6966366",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/salah-budair-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/070.mp3",
+    "bytes": 9618731,
+    "sha256": "c55a6a31a373f2e9c0b4f0a6e54be9df2d3b3ad663831a1ab6788aee2ca0bb30",
+    "duration_ms": 239880,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "32e2f5ede8dfc547",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/salah-budair-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/071.mp3",
+    "bytes": 8671183,
+    "sha256": "e26b21fae3746e2b5a97321a92164d97fe9274fd8269e2cfd8ca8f05ff665950",
+    "duration_ms": 216192,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "be647dd3cd550df0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/salah-budair-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/072.mp3",
+    "bytes": 11348632,
+    "sha256": "f75229eba045b81f091bfe2cff35062824f0de8370151aee7bc84c472c606bdb",
+    "duration_ms": 283128,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b03206b3ca74d905",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/salah-budair-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/073.mp3",
+    "bytes": 8832500,
+    "sha256": "d950a9cdf90d4cdbd8c880989ff0f96e07035512302c46ba51e5cf75da53e3d8",
+    "duration_ms": 220224,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "97beb3d1a683b7d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/salah-budair-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/074.mp3",
+    "bytes": 10207212,
+    "sha256": "23728ef022ef7c02a5e7752daafd600150ff887133fabbc2991f065045a842c3",
+    "duration_ms": 254592,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "221f579177029e9f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/salah-budair-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/075.mp3",
+    "bytes": 7575849,
+    "sha256": "e3135c17e345450d1222018228823ecc613d05333e8f024659ef12869bf023f5",
+    "duration_ms": 188808,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1461252ec31f14f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/salah-budair-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/076.mp3",
+    "bytes": 11947674,
+    "sha256": "912cf7c11077e81e36f5178cf2f46cefa3f700df038019b38975a9c140b1fe4d",
+    "duration_ms": 298104,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "de24cc64cc8f7609",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/salah-budair-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/077.mp3",
+    "bytes": 8610732,
+    "sha256": "f63c250af1f9ff8d321eaaaea186c5177fc7768401d5462aa808c5f406a7a950",
+    "duration_ms": 214680,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c2faa7919f0282e7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/salah-budair-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/078.mp3",
+    "bytes": 9155041,
+    "sha256": "1f1c50bd7c529e4eabda019a51622554a3c3f703cc4fada30a057a5a8b446d7f",
+    "duration_ms": 228288,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.084,
+   "flags": [],
+   "has_letters": true,
+   "hash": "67b3b856a7bd0742",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/salah-budair-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/079.mp3",
+    "bytes": 8355373,
+    "sha256": "daeb2dcfd2fb932b3c6c6ecbfef4cd9901321ec59ddf7a027f58ce16732dc477",
+    "duration_ms": 208296,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.089,
+   "flags": [],
+   "has_letters": true,
+   "hash": "50df434f6b64ac13",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/salah-budair-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/080.mp3",
+    "bytes": 6199190,
+    "sha256": "d1a2a6718bf4fdec94b997343adbaabaea74527be8ce779fb4c5e4b4dbf046ee",
+    "duration_ms": 154392,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.091,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7dda701c0e1ec8cf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/salah-budair-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/081.mp3",
+    "bytes": 5055860,
+    "sha256": "92d088313eb4b5ec787af66ac7b797448966c3bf7985791a05b7fa6feff1ac21",
+    "duration_ms": 125808,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.102,
+   "flags": [],
+   "has_letters": true,
+   "hash": "10d856095dc62a03",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/salah-budair-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/082.mp3",
+    "bytes": 3971047,
+    "sha256": "ea538e7b51309c1a4d9d838378fe9e9273616e73d94d19eb793c6110ad16193b",
+    "duration_ms": 98688,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.044,
+   "flags": [],
+   "has_letters": true,
+   "hash": "97b8587a2aadb6f7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/salah-budair-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/083.mp3",
+    "bytes": 7295541,
+    "sha256": "ef774d4108dd197aeda36260db77f94609f7426891be9287cdf9c641c30801bb",
+    "duration_ms": 181800,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "20ef018173db9e24",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/salah-budair-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/084.mp3",
+    "bytes": 4958897,
+    "sha256": "7bb64ae50b4fb7cca6de55ae1d00d0617dda73c2a66817dd2eb61e0f676bd693",
+    "duration_ms": 123384,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5808b8cbe5bb90a8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/salah-budair-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/085.mp3",
+    "bytes": 5158563,
+    "sha256": "72810a2799b0140c1e8a46ad9831e1713517c260563ba7d85a87bbfbf386f47e",
+    "duration_ms": 128376,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e23f2600857dff01",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/salah-budair-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/086.mp3",
+    "bytes": 3024484,
+    "sha256": "cc503d3c4a4a4f61ee86f70f2c2901f58b5aea453d92dc1ecb0453c1e9f7f5bd",
+    "duration_ms": 75024,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cc3ddd7b24f700bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/salah-budair-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/087.mp3",
+    "bytes": 3228001,
+    "sha256": "8e272ce1584e8f26232fc5f001de38ad129e2a7747e47725a7cfb88e707547f9",
+    "duration_ms": 80112,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.112,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7fc41a7c013b7b2e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/salah-budair-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/088.mp3",
+    "bytes": 4675690,
+    "sha256": "17e6dfdb108483239e3662b0956748a4de8fee12a53580cb981a2ecb6403cce9",
+    "duration_ms": 116304,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "09d45d75384deb8f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/salah-budair-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/089.mp3",
+    "bytes": 6626394,
+    "sha256": "b52946edab822700fd0be0139a1b78ee20310c2c8c6eb2b9b5ab22bb13a71303",
+    "duration_ms": 165072,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.051,
+   "flags": [],
+   "has_letters": true,
+   "hash": "47f2907c933b9fdb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/salah-budair-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/090.mp3",
+    "bytes": 3869275,
+    "sha256": "864b7a13b20b503982878500c5817359043d4d50c703e85409b9eaebb323c03b",
+    "duration_ms": 96144,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0d7f22e0901ca7f5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/salah-budair-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/091.mp3",
+    "bytes": 2378395,
+    "sha256": "84a29f3ffbddb6174582fa0a0c3e0a874c0747389fb2fdc9c80008d71b2ea289",
+    "duration_ms": 58872,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.006,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4a736a896f3f3d5d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/salah-budair-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/092.mp3",
+    "bytes": 3182875,
+    "sha256": "3fc551e21b840ef377ddf8254d8ad44dfa4f1b173ad66652a4f81bc18ffa78fc",
+    "duration_ms": 78984,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.096,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9e357f3e1f5507f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/salah-budair-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/093.mp3",
+    "bytes": 1952159,
+    "sha256": "7b2a1664147641379267b3b4780b7494c6e370d471fe846d6882fa5c934cd62d",
+    "duration_ms": 48216,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.104,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a3ce27c8685422d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/salah-budair-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/094.mp3",
+    "bytes": 1310884,
+    "sha256": "46d2daccaf77abd2473c62be51453565f5e01889d50568b75a77b852d626ce4a",
+    "duration_ms": 32184,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.085,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a5abd9abede0d5ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/salah-budair-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/095.mp3",
+    "bytes": 1667992,
+    "sha256": "e4699a41b88a60dc4ad87b4a7c12e9a0f0b993a382869943e9a942fd0b153a7b",
+    "duration_ms": 41112,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.023,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2414edf108926ac5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/salah-budair-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/096.mp3",
+    "bytes": 3070555,
+    "sha256": "eb9a22e4261887c10d4d843b35ba5f080c5bf4256faff8dbc3db8bc9cfe9def4",
+    "duration_ms": 76176,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.104,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f5b4ef2dc8f279c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/salah-budair-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/097.mp3",
+    "bytes": 1388645,
+    "sha256": "7841dee075be023b85ae598403814017d45779f19ab6702f9362e771304f4366",
+    "duration_ms": 34128,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bfc364df55bd22c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/salah-budair-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/098.mp3",
+    "bytes": 3464170,
+    "sha256": "48ee829d983c927b9166ffb199034a44bae4c8c750e03963357abb3f96d7fbb4",
+    "duration_ms": 86016,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6550ef9855d8ca90",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/salah-budair-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/099.mp3",
+    "bytes": 1743848,
+    "sha256": "deac14147539fac6f5bac066ef4cf0a7f988c63bea41ec9bcc405c3287d30d94",
+    "duration_ms": 43008,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.057,
+   "flags": [],
+   "has_letters": true,
+   "hash": "59022a008a3b7982",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/salah-budair-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/100.mp3",
+    "bytes": 1922409,
+    "sha256": "1a045baf4458c96dee4aa4a2831b253d160270f277c3138dbab801a91688273d",
+    "duration_ms": 47472,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.003,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2bb12190a2a37dd8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/salah-budair-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/101.mp3",
+    "bytes": 1716010,
+    "sha256": "1c64762b2be24989228ecadee881750a0977f2ccd730659b997a135c92de26d3",
+    "duration_ms": 42312,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.052,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2490574f9d363cec",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/salah-budair-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/102.mp3",
+    "bytes": 1537447,
+    "sha256": "fae05d288f6ea04ad62d4f318ba8dbcbac7d942b404f5befcaa6c053d4e39ec2",
+    "duration_ms": 37848,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.01,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fe9ac40b0f6994e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/salah-budair-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/103.mp3",
+    "bytes": 807833,
+    "sha256": "78411b87f351a4b71e6ca316c3d3a5367bf4cccb2f8f94537d9b3af120f02520",
+    "duration_ms": 19608,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c82855314971ed18",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/salah-budair-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/104.mp3",
+    "bytes": 1636324,
+    "sha256": "697ea1cbf3d2ea3abb06ea1e76eb55487099552b3de7758d8fb1585d4cf2142b",
+    "duration_ms": 40320,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b289f91ffbcd272f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/salah-budair-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/105.mp3",
+    "bytes": 1251357,
+    "sha256": "fe73bcd16c5c94b0c2165b2d10af890a20fb9e513eca604bd4710e9cf2be2357",
+    "duration_ms": 30696,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.022,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4d678423581496d2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/salah-budair-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/106.mp3",
+    "bytes": 1067031,
+    "sha256": "b08fbd9c3b61c03bc3a75416829912c82558fee2e97ae05716b535d54b7ed6da",
+    "duration_ms": 26088,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "37186859f5183280",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/salah-budair-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/107.mp3",
+    "bytes": 1419367,
+    "sha256": "a54d0ead0c73d585c1a034a4be55445a6712598eab9eda7eaa150ce7cce8ad60",
+    "duration_ms": 34896,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dc3abf9a9bde91bf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/salah-budair-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/108.mp3",
+    "bytes": 753130,
+    "sha256": "f662310d25842ae88353532a7cd0bc87ff306414ad6b202d65c9aaa142406d00",
+    "duration_ms": 18240,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.125,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6898336e29c811c7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/salah-budair-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/109.mp3",
+    "bytes": 1156332,
+    "sha256": "f5e2d2d4192b82c495996bdde6dbb7a2229c9d0817e409fdf89d5f4389c821c3",
+    "duration_ms": 28320,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.022,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e5e0c52059e7abc6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/salah-budair-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/110.mp3",
+    "bytes": 1107354,
+    "sha256": "0ab2dd0c3cb8c500dc5b7ef5523582fa882f387446cd33de58a10e18dd2b8a6d",
+    "duration_ms": 27096,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.02,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3a73ff869aecce93",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/salah-budair-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/111.mp3",
+    "bytes": 1241761,
+    "sha256": "3ff527e745cb423888ebfd4100f3a2cb8e9c921fc0c7cfac5630a1008bc9d865",
+    "duration_ms": 30456,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d423ea43ab5294c6",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/salah-budair-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/112.mp3",
+    "bytes": 725285,
+    "sha256": "67d50a7df9a0bc99705d0d89395cccc6d6ba26bf17e87699e9dc7663243c64aa",
+    "duration_ms": 17544,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.035,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0e21de5789ae69d9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/salah-budair-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/113.mp3",
+    "bytes": 1267679,
+    "sha256": "7a5ebd02f8653443f73baba50e7e457604b180a835576e7df9c04ee967a8a86e",
+    "duration_ms": 31104,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fe54f67679fe6d62",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/salah-budair-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/114.mp3",
+    "bytes": 1437592,
+    "sha256": "22484f92efb6fdb21a6f9dfd27d8e415ed40fb10bb74f669286f90499d2be0ad",
+    "duration_ms": 35352,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.021,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f0be6ada92fb6cc2",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}

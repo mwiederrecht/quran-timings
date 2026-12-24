@@ -1,6 +1,14 @@
 {
- "count": 29,
+ "count": 32,
  "reciters": [
+  {
+   "id": "abdulbari-thubaiti",
+   "name_en": "Abdelbari Al-Toubayti",
+   "name_ar": "عبدالبارئ الثبيتي",
+   "recordings": [
+    "abdulbari-thubaiti-r1"
+   ]
+  },
   {
    "id": "abdulaziz-turki",
    "name_en": "Abdulaziz Alturki",
@@ -170,6 +178,14 @@
    ]
   },
   {
+   "id": "muhammad-jibreel",
+   "name_en": "Mohammed Jibreel",
+   "name_ar": "محمد جبريل",
+   "recordings": [
+    "muhammad-jibreel-r1"
+   ]
+  },
+  {
    "id": "muhammad-luhaidan",
    "name_en": "Muhammad Al-Luhaidan",
    "name_ar": "محمد اللحيدان",
@@ -208,6 +224,14 @@
    "recordings": [
     "saber-abdulhakam-r1",
     "saber-abdulhakam-r2"
+   ]
+  },
+  {
+   "id": "salah-budair",
+   "name_en": "Salah Albudair",
+   "name_ar": "صلاح البدير",
+   "recordings": [
+    "salah-budair-r1"
    ]
   },
   {

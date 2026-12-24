@@ -1,0 +1,2270 @@
+{
+ "id": "muhammad-jibreel-r1",
+ "reciter": {
+  "id": "muhammad-jibreel",
+  "name_en": "Mohammed Jibreel",
+  "name_ar": "محمد جبريل"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mp3quran.net",
+  "site": "https://mp3quran.net",
+  "audio_base": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/",
+  "mp3quran": {
+   "reciter_id": 111,
+   "moshaf_id": 111
+  },
+  "qf_recitation_id": null,
+  "qul_recitation_id": 169,
+  "name_as_published": "Mohammed Jibreel"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its publisher; play or download it from mp3quran.net under that site's own terms."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 114,
+  "complete": true
+ },
+ "stats": {
+  "words_timed": 77429,
+  "audio_hours": 26.48
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 26.48,
+    "unexplained_per_hour": 8.9,
+    "structural_surah_share": 0.009,
+    "poor_fit_surah_share": 0.018,
+    "pause_share": 0.997
+   }
+  },
+  "fit_median": 0.068,
+  "surahs_flagged": 9,
+  "boundaries_in_pause": 0.997,
+  "repeats_found": 595
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "81be2884a439f6cccd04fd1e7d380a528606ef91"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-24",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-24",
+   "changes": "First published: 114 surahs.",
+   "source_commit": "81be288"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/muhammad-jibreel-r1/surahs/1.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/001.mp3",
+    "bytes": 746717,
+    "sha256": "b75d556f49cd81d5456dd4a986053aac60110953f265b9075774ad1ef9da3b70",
+    "duration_ms": 46106,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.086,
+   "flags": [],
+   "has_letters": true,
+   "hash": "aafde62828548cbb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/muhammad-jibreel-r1/surahs/2.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/002.mp3",
+    "bytes": 123980339,
+    "sha256": "ceee0d15ee8d6d32126cf553309b1a38bb8d5ca809545693ef5002916e342b64",
+    "duration_ms": 7748206,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.081,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "c66b5773b04d9ebf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/muhammad-jibreel-r1/surahs/3.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/003.mp3",
+    "bytes": 66236351,
+    "sha256": "e5c37414fbf8150e300a35306f617de608631ab61dc192bec527a23f9b930319",
+    "duration_ms": 4139207,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "dba1c3cda16ea828",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/muhammad-jibreel-r1/surahs/4.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/004.mp3",
+    "bytes": 68950160,
+    "sha256": "84e53929a41e7f1da99f626a5e9689b68e2241c899362cc0e3c649c0290baa5e",
+    "duration_ms": 4308820,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fae75a3c5561e8f2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/muhammad-jibreel-r1/surahs/5.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/005.mp3",
+    "bytes": 51691376,
+    "sha256": "ea6895d8ab5409f95f42516c0c908b6225470b626c44546ccec18c7b61807812",
+    "duration_ms": 3230145,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cf7a25e7b036f68f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/muhammad-jibreel-r1/surahs/6.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/006.mp3",
+    "bytes": 60539568,
+    "sha256": "d0e3599b32acf06091c02923b93dcd140426a033053e7a56cd99e556b73e5979",
+    "duration_ms": 3783158,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.073,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "c6f89159d657caab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/muhammad-jibreel-r1/surahs/7.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/007.mp3",
+    "bytes": 63511674,
+    "sha256": "9f70ab1a79e847db64f6a9a04e15f6c2beaa4c4ca7fd62005464a90acde944fa",
+    "duration_ms": 3968914,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.09,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "29fb62ec5aaf3ff2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/muhammad-jibreel-r1/surahs/8.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/008.mp3",
+    "bytes": 7638267,
+    "sha256": "6c7c67f96c49bd61bc4e70be41013e1920ffcec1e171305a6d27cc6aea24352a",
+    "duration_ms": 1907304,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "43d752a5fa1c9817",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/muhammad-jibreel-r1/surahs/9.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/009.mp3",
+    "bytes": 48963772,
+    "sha256": "687d43bac8aa242b8ed9aefadacf2152e9b983b42a0219d5569698c3712b3c24",
+    "duration_ms": 3059670,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.13,
+   "flags": [
+    "215 stretch(es) of speech not in the text",
+    "45 verse(s) too short for their text (missing audio?)",
+    "215 stretch(es) of speech not in the text; 45 verse(s) too short for their text (missing audio?)"
+   ],
+   "has_letters": true,
+   "hash": "0604636209c2e587",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/muhammad-jibreel-r1/surahs/10.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/010.mp3",
+    "bytes": 35942664,
+    "sha256": "69c0bcfd08735aa2639dd365e2e8182fcddb47eaa9a92d9ddacd7af74ff56a4b",
+    "duration_ms": 2245851,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.1,
+   "flags": [
+    "14 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "1c2127e423a9f337",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/muhammad-jibreel-r1/surahs/11.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/011.mp3",
+    "bytes": 34797048,
+    "sha256": "3a11635411f919f3b1862b5fbe970a86b1c91c187b01a31858c6f9a658b48ab9",
+    "duration_ms": 2174250,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "291bb44ee8a04f01",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/muhammad-jibreel-r1/surahs/12.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/012.mp3",
+    "bytes": 32742352,
+    "sha256": "09b68fd79a0f799716703ac672d8ec0b44bb4bfeb419bf485a5ea7e8b917134a",
+    "duration_ms": 2045832,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "205de4739adc7936",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/muhammad-jibreel-r1/surahs/13.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/013.mp3",
+    "bytes": 17167943,
+    "sha256": "6c58c14b823e5ef2b1b1d3297e4fd753035618194ac8bc915e0149754b26da1e",
+    "duration_ms": 1072431,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9c84fdcc2eb1d130",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/muhammad-jibreel-r1/surahs/14.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/014.mp3",
+    "bytes": 16024407,
+    "sha256": "42f55df160f4153ff474f400d710dcbdb689f04b4bbe4bb6f8f9589cd12caca9",
+    "duration_ms": 1000960,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.069,
+   "flags": [],
+   "has_letters": true,
+   "hash": "aad9baf6e7c2eb14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/muhammad-jibreel-r1/surahs/15.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/015.mp3",
+    "bytes": 11443992,
+    "sha256": "fd47d8e12bcc59490293953eb9f8f4ad8eca735e1338a9e22e898270cde3c63c",
+    "duration_ms": 714684,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.046,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c34431bf23d62baa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/muhammad-jibreel-r1/surahs/16.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/016.mp3",
+    "bytes": 33296151,
+    "sha256": "82b8ac8c369bc56f4cc506641d6d2d14c2fa88aa059bd0997daf3b6711060d24",
+    "duration_ms": 2080444,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.053,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "83b4fe4d67e929bd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/muhammad-jibreel-r1/surahs/17.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/017.mp3",
+    "bytes": 27934989,
+    "sha256": "a8b34b381fd48682b1c4756e0d5cebd0e7a6af676743690b8a4c1f9e826f6730",
+    "duration_ms": 1745371,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c36963628385c4f4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/muhammad-jibreel-r1/surahs/18.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/018.mp3",
+    "bytes": 28281059,
+    "sha256": "9171f5e0a15d1d9d4552369cc75c9539622efc10cf02fb64cc450d6d7f8667e8",
+    "duration_ms": 1767001,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d283c3fa8888ab34",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/muhammad-jibreel-r1/surahs/19.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/019.mp3",
+    "bytes": 16636715,
+    "sha256": "2872b766f08b44faa9131eddc103583eb927f837be9e7f4d320b4459e938cd9a",
+    "duration_ms": 1039229,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c8be26b5bd966720",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/muhammad-jibreel-r1/surahs/20.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/020.mp3",
+    "bytes": 22956256,
+    "sha256": "616490675b66dd8fd7bfc153311168f06cb191faca0b54893c97d01db0b33748",
+    "duration_ms": 1434201,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "413d00606aa8a3c2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/muhammad-jibreel-r1/surahs/21.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/021.mp3",
+    "bytes": 19726277,
+    "sha256": "ab552f844b87a149b38c1d0920f8a3e9935916d245f09b647fa7e29f15b7333f",
+    "duration_ms": 1232327,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b7840e3a19c9524d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/muhammad-jibreel-r1/surahs/22.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/022.mp3",
+    "bytes": 5826542,
+    "sha256": "b404e4b96ed5589ac90e28d6d7e0ad6a3bc4e811ecbddc9c4cc2dc538ffb0f3d",
+    "duration_ms": 1456091,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ec81a51ff0686650",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/muhammad-jibreel-r1/surahs/23.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/023.mp3",
+    "bytes": 5462395,
+    "sha256": "ef8f37a1af02bcb46f86e97731a7d13e7285d7a9df02474cf87774810fd35a2f",
+    "duration_ms": 1365055,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e9df4da482796478",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/muhammad-jibreel-r1/surahs/24.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/024.mp3",
+    "bytes": 7146352,
+    "sha256": "287328a04eafe1b1c59c435ed1c97b3349a7d253fee884d0d20bc6f4baf05af2",
+    "duration_ms": 1786044,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "583c242e22a15368",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/muhammad-jibreel-r1/surahs/25.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/025.mp3",
+    "bytes": 4706934,
+    "sha256": "0e7c201df10abd49be982a1436c0992ee1cdc74d81d8b1ce9ef02c5194eed229",
+    "duration_ms": 1176189,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8c1050e0d82c9c54",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/muhammad-jibreel-r1/surahs/26.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/026.mp3",
+    "bytes": 5999472,
+    "sha256": "e8ae2c5b5aaaaccd3bbf81c704ba7cb3ed3827e206bad76631b1a548011843fc",
+    "duration_ms": 1499324,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "156021eab122f53a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/muhammad-jibreel-r1/surahs/27.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/027.mp3",
+    "bytes": 23044448,
+    "sha256": "0a8e6a3646d622dad5c7286d38bf0329a45eb45158512f8de85fea6876d489e8",
+    "duration_ms": 1439713,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.065,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d6d7d131d7d1f9c4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/muhammad-jibreel-r1/surahs/28.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/028.mp3",
+    "bytes": 28581574,
+    "sha256": "dae23a7367afae36d5f0e2caf676c1423edb59e4065d69e21c7ae1c0f9590167",
+    "duration_ms": 1785783,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e8791706ea0e0393",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/muhammad-jibreel-r1/surahs/29.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/029.mp3",
+    "bytes": 19785629,
+    "sha256": "99348eb2ca2dcc450fea64e9e37a1375dd54147a42339914e0749e358fa7bff8",
+    "duration_ms": 1236036,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.055,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4892d73138ffdc04",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/muhammad-jibreel-r1/surahs/30.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/030.mp3",
+    "bytes": 16199949,
+    "sha256": "23692adf1951271af9a30d7c26f1ab6cb0c3034a33b5517c831c15ca4ffccf89",
+    "duration_ms": 1011931,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.09,
+   "flags": [],
+   "has_letters": true,
+   "hash": "557d1e610b257936",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/muhammad-jibreel-r1/surahs/31.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/031.mp3",
+    "bytes": 10809528,
+    "sha256": "7c2c387606ff697a561afd1e29430b9fb1b194310d133305581c38b4d69ebe99",
+    "duration_ms": 675030,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d0bb598534f9d203",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/muhammad-jibreel-r1/surahs/32.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/032.mp3",
+    "bytes": 7673168,
+    "sha256": "0c186304a8f38a0b3957e70bbaacb674375b0785bdebb36db53f79ad38542312",
+    "duration_ms": 479007,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.076,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7d3f9d5bfe714d2e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/muhammad-jibreel-r1/surahs/33.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/033.mp3",
+    "bytes": 27762373,
+    "sha256": "73d8ac95b7b1da883f3adfbec9107a8c76e830cc61d3a63debc2ffc8eb752826",
+    "duration_ms": 1734583,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0a2703ccef54ee59",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/muhammad-jibreel-r1/surahs/34.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/034.mp3",
+    "bytes": 17219348,
+    "sha256": "83c243b6deb0a39f7a036977dfcf93ffdd0fbe6c4dfe61f3a1eccccd84fc5b81",
+    "duration_ms": 1075644,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ebbbb307e51f9ed1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/muhammad-jibreel-r1/surahs/35.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/035.mp3",
+    "bytes": 16021477,
+    "sha256": "0a9bf9c1ff21ccee28951835b2de84159bda752d772c91099e39f47b75ebf31d",
+    "duration_ms": 1000777,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.071,
+   "flags": [],
+   "has_letters": true,
+   "hash": "30ce3d72cdc342b5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 36,
+   "url": "recordings/muhammad-jibreel-r1/surahs/36.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/036.mp3",
+    "bytes": 14742106,
+    "sha256": "ec61fa3d09d53afaecde17c3ee4803325ac474891b5a84e64812de9d2166d918",
+    "duration_ms": 920816,
+    "format": "mp3"
+   },
+   "ayahs": 83,
+   "words": 725,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f6fe20b178f912b9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/muhammad-jibreel-r1/surahs/37.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/037.mp3",
+    "bytes": 18140538,
+    "sha256": "5d1b5909a260ff662ffbb91f2ffb52216e6984fbe39c43ccb46d7bda647083db",
+    "duration_ms": 1133218,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.06,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4ceefcf3359387f7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/muhammad-jibreel-r1/surahs/38.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/038.mp3",
+    "bytes": 15935791,
+    "sha256": "81a9b221fb2f737ae86b1687d6440f6a75e2926c3c067bc1fda1abde2e4d45f6",
+    "duration_ms": 995422,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0dbe94dbf6a118a1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/muhammad-jibreel-r1/surahs/39.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/039.mp3",
+    "bytes": 24613887,
+    "sha256": "92d30098ae32ba54ff20e21893bccf57d1c699c11b3995434f6058c0d3ec857e",
+    "duration_ms": 1537802,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "43437810f67f65dd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/muhammad-jibreel-r1/surahs/40.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/040.mp3",
+    "bytes": 26076741,
+    "sha256": "a7dd13535a5b688b331863a83e572d9dfc5453d4894b6a90cf783201344797d3",
+    "duration_ms": 1629231,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "59b92ab3cd49a7d5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/muhammad-jibreel-r1/surahs/41.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/041.mp3",
+    "bytes": 17528225,
+    "sha256": "a9965f73e1a0e25f2c7d18fe9c82210208de4c833ea2dbceb6ef8b5baeb1aa0b",
+    "duration_ms": 1094949,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.087,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2b52609b4164477b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/muhammad-jibreel-r1/surahs/42.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/042.mp3",
+    "bytes": 17306709,
+    "sha256": "48d46275ecc1146b5764e799a49c16e0a9921853a2304c676cbe1fe671de3aa4",
+    "duration_ms": 1081104,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "91381a4bac216f68",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/muhammad-jibreel-r1/surahs/43.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/043.mp3",
+    "bytes": 16784680,
+    "sha256": "225387420c2eff5f4d05ee16cb6958b5cca90547830494142541fff6625ccb7c",
+    "duration_ms": 1048477,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.058,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ad35b5a2c553d53b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/muhammad-jibreel-r1/surahs/44.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/044.mp3",
+    "bytes": 7080502,
+    "sha256": "62efaf509e7c16e3abd0d7a0e43cd5d001aa33ef047eb8e0b9cbd707220f768e",
+    "duration_ms": 441966,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4bb6786551828404",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/muhammad-jibreel-r1/surahs/45.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/045.mp3",
+    "bytes": 9883305,
+    "sha256": "2b55f774e4a7b451acbf393fb610f1f7ad7c761a367a3eedeaf891430b06eee0",
+    "duration_ms": 617143,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8c7455efce653716",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/muhammad-jibreel-r1/surahs/46.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/046.mp3",
+    "bytes": 13153000,
+    "sha256": "6660de7ac596012fc5d3ffccdb87e8e332894555e85f7108dfe5c185f0c50a05",
+    "duration_ms": 821499,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.059,
+   "flags": [],
+   "has_letters": true,
+   "hash": "04c62254cb726a66",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/muhammad-jibreel-r1/surahs/47.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/047.mp3",
+    "bytes": 12115207,
+    "sha256": "a4217e4b8bdaf898b726425af8d75f183b72391be7061a6ec32fc77f15649731",
+    "duration_ms": 756637,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.086,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e484921b7e569bf5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/muhammad-jibreel-r1/surahs/48.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/048.mp3",
+    "bytes": 13746920,
+    "sha256": "a296ad83ad70f3e672d00546ab7ed2a811735f279243ea1ab5f287197fe992d4",
+    "duration_ms": 858619,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.08,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fb179036bbdf8ecb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/muhammad-jibreel-r1/surahs/49.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/049.mp3",
+    "bytes": 7209202,
+    "sha256": "a6c076ca52ba40012daba9742a87d1173b76a72aff9feac679a26b877507e024",
+    "duration_ms": 450011,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "4709635ba272748e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/muhammad-jibreel-r1/surahs/50.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/050.mp3",
+    "bytes": 8282522,
+    "sha256": "1c056ed426cd730b87be14096fde3d50e5d4bac70117fdf55c806ebb48e2cb11",
+    "duration_ms": 517094,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "8ee6dac43d184093",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/muhammad-jibreel-r1/surahs/51.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/051.mp3",
+    "bytes": 6495328,
+    "sha256": "a1c4cd082caf37f04c014e8be377557694141d6ad2d4b184ca2404f021defb99",
+    "duration_ms": 405394,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.068,
+   "flags": [],
+   "has_letters": true,
+   "hash": "80ef61f0ed30b173",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/muhammad-jibreel-r1/surahs/52.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/052.mp3",
+    "bytes": 5736314,
+    "sha256": "a263c729f86a942f95afc966a8be2b50377cced3110df401fa0d88d72370c445",
+    "duration_ms": 357956,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ff1e3f734cb1179b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/muhammad-jibreel-r1/surahs/53.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/053.mp3",
+    "bytes": 7733323,
+    "sha256": "dee2585b586dcacb86e65ffc959ecd63c6863ae79504a429b8a9138be197e1a4",
+    "duration_ms": 482769,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.108,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3ea117b1b7c0f867",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/muhammad-jibreel-r1/surahs/54.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/054.mp3",
+    "bytes": 7486727,
+    "sha256": "ee18571512e46fed149b7a18923d67cf47de13c221a56aace65805e340e6bf4b",
+    "duration_ms": 467357,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.1,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9a17461f6aca160a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/muhammad-jibreel-r1/surahs/55.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/055.mp3",
+    "bytes": 7991204,
+    "sha256": "741a63cd2d4df465bfedc47272aec2b4a1aa16537faa92178f2376018a56a447",
+    "duration_ms": 498887,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.041,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3d79208e2b72ea2e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/muhammad-jibreel-r1/surahs/56.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/056.mp3",
+    "bytes": 7856621,
+    "sha256": "f26e7c5035899f3485ddb80e94c9bfa44e85a2d012d7183c36666d076c6be385",
+    "duration_ms": 490475,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e2ddb22dc2775c49",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/muhammad-jibreel-r1/surahs/57.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/057.mp3",
+    "bytes": 11252957,
+    "sha256": "9a032690fc9999b3997f6a42667967ef8fc77ebbd673da3715aabd82e242c9e7",
+    "duration_ms": 702746,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.102,
+   "flags": [],
+   "has_letters": true,
+   "hash": "12a27cb1be7b172a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/muhammad-jibreel-r1/surahs/58.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/058.mp3",
+    "bytes": 8437166,
+    "sha256": "0ba4a42791252af40883862fbbbe3493bc8a6d89bc5f5253d59c491e7f0ad392",
+    "duration_ms": 526759,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.07,
+   "flags": [],
+   "has_letters": true,
+   "hash": "5cb40084dead67eb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/muhammad-jibreel-r1/surahs/59.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/059.mp3",
+    "bytes": 8964213,
+    "sha256": "8557c3de7373edf186b14c6472ac551216527c8105130e2ea38df3dca28412bd",
+    "duration_ms": 559700,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "fa5293cbbcee7f4e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/muhammad-jibreel-r1/surahs/60.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/060.mp3",
+    "bytes": 7694035,
+    "sha256": "7286779e18ca4951ca8b3f12e9eb48df273dddfb5d0c26eb0df080e900d66934",
+    "duration_ms": 480314,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.072,
+   "flags": [],
+   "has_letters": true,
+   "hash": "579143f0cf065991",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/muhammad-jibreel-r1/surahs/61.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/061.mp3",
+    "bytes": 4687237,
+    "sha256": "89a6b2e812948d216c919faf7c5d41ad756bdd3ec31545125763c094576e14a4",
+    "duration_ms": 292389,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.066,
+   "flags": [],
+   "has_letters": true,
+   "hash": "878515cd10a2e8b7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/muhammad-jibreel-r1/surahs/62.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/062.mp3",
+    "bytes": 3177150,
+    "sha256": "fcad93d63d627e85a9332fd465046f2de27b31af77a8ee8a4fe7389fa4afb8f0",
+    "duration_ms": 198008,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.054,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7c33f68cb28c0353",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/muhammad-jibreel-r1/surahs/63.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/063.mp3",
+    "bytes": 3612246,
+    "sha256": "5223ab1e0a48546d5d24b6d35f9fcb056cfd580832329f90130301dc6908716a",
+    "duration_ms": 225202,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d08a708c9d930e3b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/muhammad-jibreel-r1/surahs/64.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/064.mp3",
+    "bytes": 4274711,
+    "sha256": "4ed41a0a58401481f334cd5d6a4c8eded97e772d75ba469a934a6e9352bbb47b",
+    "duration_ms": 266606,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.064,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "has_letters": true,
+   "hash": "aff4f4edff37716e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/muhammad-jibreel-r1/surahs/65.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/065.mp3",
+    "bytes": 5584595,
+    "sha256": "deea5afc77ef4083d150a6e1a2e578a9d36415a4746ed76ba13eb276095b24b2",
+    "duration_ms": 348474,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.059,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6a187d15fc8c689a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/muhammad-jibreel-r1/surahs/66.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/066.mp3",
+    "bytes": 5385646,
+    "sha256": "bc49865415b764f8a999e1023f2f137f4afa7b33e857fbd20d3d9375e5a46451",
+    "duration_ms": 336039,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1bb013ede6c7eca8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/muhammad-jibreel-r1/surahs/67.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/067.mp3",
+    "bytes": 5920634,
+    "sha256": "11e40f98e1d28dc6a555a362993462466ec387e19c46fc977252b7199dc55ed6",
+    "duration_ms": 369476,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b11eb20362629ed0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/muhammad-jibreel-r1/surahs/68.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/068.mp3",
+    "bytes": 6316442,
+    "sha256": "99b371354ede7795912e01864c54386c0f6d1712efa7014f89525517b7f8a24f",
+    "duration_ms": 394214,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0c3d4a424f22c1a2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/muhammad-jibreel-r1/surahs/69.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/069.mp3",
+    "bytes": 5530678,
+    "sha256": "aa1f9bf5ca0d98cebdc07b817efed60a1129a48aa7a2327e23a18fe7a5bfec35",
+    "duration_ms": 345104,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.059,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cdae5add212b435a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/muhammad-jibreel-r1/surahs/70.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/070.mp3",
+    "bytes": 4537189,
+    "sha256": "aef4a869e7911844d5a83e02686a9be92daf464a032f350d62a668c8751c6186",
+    "duration_ms": 283011,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "87063ae4a748fe66",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/muhammad-jibreel-r1/surahs/71.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/071.mp3",
+    "bytes": 4649620,
+    "sha256": "df7d70e0479440d8f9fbdef174ac0faacac319bfd37859a65a0e2e8fa30400bf",
+    "duration_ms": 290038,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.075,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1c6e1c05a0159913",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/muhammad-jibreel-r1/surahs/72.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/072.mp3",
+    "bytes": 4775426,
+    "sha256": "c1d03453fb34889cd84dcb2aae1ac2816f9b1b4a56a7802d574d2caf0b45f2e8",
+    "duration_ms": 297900,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "b2c8aa3f7dc276dc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/muhammad-jibreel-r1/surahs/73.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/073.mp3",
+    "bytes": 3636487,
+    "sha256": "df013f492035c9ae0f42b59096b9d657e7534e33ebbff60cf6c25fc3b31238f3",
+    "duration_ms": 226717,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.064,
+   "flags": [],
+   "has_letters": true,
+   "hash": "45b9e9d8f67ce617",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/muhammad-jibreel-r1/surahs/74.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/074.mp3",
+    "bytes": 4739064,
+    "sha256": "c72842b6d1ef1b7fbe9cb011bf30bf026696f861f5bdd87e33edbc6e82202dc0",
+    "duration_ms": 295628,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "574ab643bc54b2b3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/muhammad-jibreel-r1/surahs/75.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/075.mp3",
+    "bytes": 3060540,
+    "sha256": "54122c867b9a9ba0f4f35fdb6995dd2fb69b4208b74517c43de8dccf8441b28e",
+    "duration_ms": 190720,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "33c9b6cdb9b4a0ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/muhammad-jibreel-r1/surahs/76.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/076.mp3",
+    "bytes": 4940102,
+    "sha256": "41a96011f515a9ddcd575dfa307c46868f4c3ea09432a996626a675f8b4bc26b",
+    "duration_ms": 308193,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.062,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7d1b62d932e6d1ba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/muhammad-jibreel-r1/surahs/77.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/077.mp3",
+    "bytes": 3770652,
+    "sha256": "78ea5750b5f02683eb8522c325548b6b6dec2852a4ba4722ae46c71fa2d6fcd6",
+    "duration_ms": 235102,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.056,
+   "flags": [],
+   "has_letters": true,
+   "hash": "7f32004622dff9fd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/muhammad-jibreel-r1/surahs/78.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/078.mp3",
+    "bytes": 4148069,
+    "sha256": "5641c6b90de67f551399e0564e8696e5498f0f45351760c52f006b776b86d5f6",
+    "duration_ms": 258691,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.026,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e52f84992d9278fe",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/muhammad-jibreel-r1/surahs/79.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/079.mp3",
+    "bytes": 3834600,
+    "sha256": "bbb36710e7bc2f3da13a819493e48b22de84892241f2e238bc55baaaf3ca4be0",
+    "duration_ms": 239099,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.091,
+   "flags": [],
+   "has_letters": true,
+   "hash": "196ec652c223e543",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/muhammad-jibreel-r1/surahs/80.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/080.mp3",
+    "bytes": 2969006,
+    "sha256": "259d9a03b21c7df64d017661a9647ff1f4a5226fa03d908842287c766c0b284b",
+    "duration_ms": 184999,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ca5d112d30b005d8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/muhammad-jibreel-r1/surahs/81.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/081.mp3",
+    "bytes": 2093800,
+    "sha256": "14d36f988770e24b07ecf308fd2db6fb5b34f104edd792c6b8852b92f25cebe1",
+    "duration_ms": 130299,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.077,
+   "flags": [],
+   "has_letters": true,
+   "hash": "d9ed47e325cb9973",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/muhammad-jibreel-r1/surahs/82.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/082.mp3",
+    "bytes": 1659958,
+    "sha256": "c24cbe5d27309b9fd633a1f370d709f41e4cdc10fa50c15251284e39fd83ac4b",
+    "duration_ms": 103184,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.049,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bc386bb8a52635b5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/muhammad-jibreel-r1/surahs/83.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/083.mp3",
+    "bytes": 3524892,
+    "sha256": "1b0ddcedffc99fb9b7df60705e330a2c0560945975c7a6b79dc34c809332ef42",
+    "duration_ms": 219742,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.067,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9ef916d2ba9f300a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/muhammad-jibreel-r1/surahs/84.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/084.mp3",
+    "bytes": 2164435,
+    "sha256": "7466a4f19cba9533acfea988d513697ea15f6abdc01ebbeff177d95be020da72",
+    "duration_ms": 134714,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.038,
+   "flags": [],
+   "has_letters": true,
+   "hash": "94de3ae614373839",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/muhammad-jibreel-r1/surahs/85.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/085.mp3",
+    "bytes": 2243011,
+    "sha256": "1b745a1232927fafa09e80e4ecb99ee043df9b842a42d0091c7dd1c419b941f6",
+    "duration_ms": 139624,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.048,
+   "flags": [],
+   "has_letters": true,
+   "hash": "be92d7802d120f6b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/muhammad-jibreel-r1/surahs/86.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/086.mp3",
+    "bytes": 1385777,
+    "sha256": "6ef888fa98a934ad90e7e187d06df8f6173d72868ad2b555e9931ba34fbea543",
+    "duration_ms": 86047,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.108,
+   "flags": [],
+   "has_letters": true,
+   "hash": "1fccbf4f28c7aa0a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/muhammad-jibreel-r1/surahs/87.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/087.mp3",
+    "bytes": 1479818,
+    "sha256": "6d269ec19a08152290cebcc2b7f4ff118dab59dd3316e4090082308bb3ef7e6e",
+    "duration_ms": 91925,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.122,
+   "flags": [],
+   "has_letters": true,
+   "hash": "64fd4656a2a2f2ff",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/muhammad-jibreel-r1/surahs/88.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/088.mp3",
+    "bytes": 1841353,
+    "sha256": "d40ee63765bb61047e5f18fc3f6978f3ca27f74624076a6fda073adef0816527",
+    "duration_ms": 114521,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3dffbee687c9ba31",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/muhammad-jibreel-r1/surahs/89.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/089.mp3",
+    "bytes": 2821049,
+    "sha256": "b02ad1bff51bbe20266dd4cecee04cbdbee3c6abad92cbfc61636bd84feb572a",
+    "duration_ms": 175752,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.074,
+   "flags": [],
+   "has_letters": true,
+   "hash": "9046f03596f0b117",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/muhammad-jibreel-r1/surahs/90.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/090.mp3",
+    "bytes": 1597682,
+    "sha256": "a05b3de17eca0130acc9cbcf3bcb6ddd1800459cda82a4cf2a2de078133f3f7b",
+    "duration_ms": 99291,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "ca016229a750c868",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/muhammad-jibreel-r1/surahs/91.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/091.mp3",
+    "bytes": 1239909,
+    "sha256": "dddda94a8a55c1a184fb2c2cba4cd1e6c26a4e9a3cc51978ed726c054c8f7286",
+    "duration_ms": 76931,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.031,
+   "flags": [],
+   "has_letters": true,
+   "hash": "86ad9e7bf0ea385e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/muhammad-jibreel-r1/surahs/92.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/092.mp3",
+    "bytes": 1539586,
+    "sha256": "f80cbc1b00bd5676b16736baedeec522438eab1b2a0d6d0c9584542dc51451f6",
+    "duration_ms": 95660,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.095,
+   "flags": [],
+   "has_letters": true,
+   "hash": "a3a6364af3a0d5a3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/muhammad-jibreel-r1/surahs/93.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/093.mp3",
+    "bytes": 918499,
+    "sha256": "079c87feecb4bc3f883956bfdc350d3fe60fb37309acae182b3827a2c60da738",
+    "duration_ms": 56842,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.082,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bf1623ab7c43b44c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/muhammad-jibreel-r1/surahs/94.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/094.mp3",
+    "bytes": 565741,
+    "sha256": "4e349b80421e746c784463e2af4df26deae994e959b7d4f730640429840f8f29",
+    "duration_ms": 34795,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.143,
+   "flags": [
+    "poor overall fit 0.143 (reciter median 0.07)"
+   ],
+   "has_letters": true,
+   "hash": "2460aa44d86430ab",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/muhammad-jibreel-r1/surahs/95.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/095.mp3",
+    "bytes": 822368,
+    "sha256": "043d1ef64fdcc3fe7550f68d4d33c4ee6642aec08532282b6b11686c6ac87b58",
+    "duration_ms": 50834,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.034,
+   "flags": [],
+   "has_letters": true,
+   "hash": "3369b2cbf775c970",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/muhammad-jibreel-r1/surahs/96.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/096.mp3",
+    "bytes": 1381180,
+    "sha256": "b4a22410330a0a39c2db31bc017875cbbc278667457cc074cf1fd2644bc4b37d",
+    "duration_ms": 85760,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.09,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cb3b70b754ddcd32",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/muhammad-jibreel-r1/surahs/97.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/097.mp3",
+    "bytes": 618404,
+    "sha256": "558b564124a3049a95c8ff450d9d8ee1654049a632d78b0a48ff42eebf50cf14",
+    "duration_ms": 38087,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.133,
+   "flags": [],
+   "has_letters": true,
+   "hash": "e3ad16183b9c8584",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/muhammad-jibreel-r1/surahs/98.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/098.mp3",
+    "bytes": 1878969,
+    "sha256": "77410eefda3c8733e2090d1c84bc86a7e955f95b6ee0ce1b39f719b258c849fa",
+    "duration_ms": 116872,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.061,
+   "flags": [],
+   "has_letters": true,
+   "hash": "38fb06ebd40542b3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/muhammad-jibreel-r1/surahs/99.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/099.mp3",
+    "bytes": 823622,
+    "sha256": "f08ae9c1b9a7dd185cba67861343f138f758a3a32d6165bef9b4ade76e7bde57",
+    "duration_ms": 50913,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "61261e4ac146e9ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/muhammad-jibreel-r1/surahs/100.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/100.mp3",
+    "bytes": 883390,
+    "sha256": "cecb7bd6c07693ceda11f8d11380809f230daf08daab1c6e2ff6b30263f982de",
+    "duration_ms": 54648,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.05,
+   "flags": [],
+   "has_letters": true,
+   "hash": "c9f15dd295e7c13d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/muhammad-jibreel-r1/surahs/101.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/101.mp3",
+    "bytes": 821114,
+    "sha256": "2fe021a51e2636e13dbe138d857759b75b9c1b1f75c7b515cb48d5ac17672fcf",
+    "duration_ms": 50756,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.081,
+   "flags": [],
+   "has_letters": true,
+   "hash": "41baf49f66691073",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/muhammad-jibreel-r1/surahs/102.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/102.mp3",
+    "bytes": 702832,
+    "sha256": "20906393ad4b4ee291d558791d4410a901e553045b9706fa5b5bbea086feb288",
+    "duration_ms": 43363,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.053,
+   "flags": [],
+   "has_letters": true,
+   "hash": "f728605c1e230fb2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/muhammad-jibreel-r1/surahs/103.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/103.mp3",
+    "bytes": 419037,
+    "sha256": "609b82c3bbd52e68d2b8b9648ee2f2057140777383d529dd0a39917d11408e4c",
+    "duration_ms": 25626,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.12,
+   "flags": [],
+   "has_letters": true,
+   "hash": "195d9c8ad5c8f54c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/muhammad-jibreel-r1/surahs/104.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/104.mp3",
+    "bytes": 727073,
+    "sha256": "3e048f68ecd48779ad519353cc7ac29c9a118a2b0423987ddacfc9f0a4e19845",
+    "duration_ms": 44878,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.033,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0f4d35d5bb13a39e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/muhammad-jibreel-r1/surahs/105.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/105.mp3",
+    "bytes": 546933,
+    "sha256": "03f913bc4c7acd4a6569fc486fd9edd2592d0797d65b1e895ecabbd052d5bdca",
+    "duration_ms": 33620,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.063,
+   "flags": [],
+   "has_letters": true,
+   "hash": "cb9c7ca082effa1b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/muhammad-jibreel-r1/surahs/106.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/106.mp3",
+    "bytes": 486329,
+    "sha256": "d27d6ae4ca1c1174f451a2ef3e0affcb642c28bd231569db6a0d8148d5e9cc17",
+    "duration_ms": 29832,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.145,
+   "flags": [
+    "poor overall fit 0.145 (reciter median 0.07)"
+   ],
+   "has_letters": true,
+   "hash": "7dbaae3063cdeda3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/muhammad-jibreel-r1/surahs/107.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/107.mp3",
+    "bytes": 664797,
+    "sha256": "db76d02248e07bd561ec2b1342fc3bcb4e4b2bfd7e42923dd3f92ea8d90a347b",
+    "duration_ms": 40986,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.022,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2e6b5b13b4fc7118",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/muhammad-jibreel-r1/surahs/108.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/108.mp3",
+    "bytes": 302427,
+    "sha256": "6ea1e93c1003890418b345e00e7de3a75aa69b695e18d1d0399a4329a733e990",
+    "duration_ms": 18338,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.083,
+   "flags": [],
+   "has_letters": true,
+   "hash": "bb5c2a8daccef8bf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/muhammad-jibreel-r1/surahs/109.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/109.mp3",
+    "bytes": 524363,
+    "sha256": "4b6d261ec1d1a2e6f038000d6f453d6f8047929379a536bba6d8da6e2491c106",
+    "duration_ms": 32209,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.042,
+   "flags": [],
+   "has_letters": true,
+   "hash": "2aca00589a3534b4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/muhammad-jibreel-r1/surahs/110.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/110.mp3",
+    "bytes": 469611,
+    "sha256": "726fe2834f3cb1859dd2ed4c9d0bf3bc63ac40ca72ec4118213a4c0f656f627d",
+    "duration_ms": 28787,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.043,
+   "flags": [],
+   "has_letters": true,
+   "hash": "032485c379c2af69",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/muhammad-jibreel-r1/surahs/111.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/111.mp3",
+    "bytes": 489673,
+    "sha256": "3bc4f5f8ae8f1afaa500fdf7ff8c029a656746423b5a43a21c4d5191310c6bbf",
+    "duration_ms": 30041,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.03,
+   "flags": [],
+   "has_letters": true,
+   "hash": "194909406ae48159",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/muhammad-jibreel-r1/surahs/112.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/112.mp3",
+    "bytes": 317473,
+    "sha256": "95d72c9608828eed10da7ab1b7022a5891d4aa0dd86b53d3020fad3fe1496d37",
+    "duration_ms": 19278,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.027,
+   "flags": [],
+   "has_letters": true,
+   "hash": "0308e97792dede9d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/muhammad-jibreel-r1/surahs/113.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/113.mp3",
+    "bytes": 462087,
+    "sha256": "ed6e05551b1bd7fca17ed4dc0db4c57eff4c120d3aca7782646002bc7fad1295",
+    "duration_ms": 28317,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.079,
+   "flags": [],
+   "has_letters": true,
+   "hash": "76dca039de19ca81",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/muhammad-jibreel-r1/surahs/114.json",
+   "audio": {
+    "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/114.mp3",
+    "bytes": 530215,
+    "sha256": "d24e9ea52ec9a6c5facfd0d490d8fb839df6d1c0a72004afeeb6cdd9249bac77",
+    "duration_ms": 32575,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.073,
+   "flags": [],
+   "has_letters": true,
+   "hash": "6d83512cfbe92ba8",
+   "version": "1.0.0"
+  }
+ ],
+ "has_letters": true
+}

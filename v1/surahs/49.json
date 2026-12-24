@@ -1,6 +1,6 @@
 {
  "surah": 49,
- "count": 29,
+ "count": 32,
  "recordings": [
   {
    "recording": "abdulaziz-turki-r1",
@@ -27,6 +27,19 @@
    "audio": "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/049.mp3",
    "duration_ms": 663798,
    "flags": 1
+  },
+  {
+   "recording": "abdulbari-thubaiti-r1",
+   "reciter": {
+    "id": "abdulbari-thubaiti",
+    "name_en": "Abdelbari Al-Toubayti",
+    "name_ar": "عبدالبارئ الثبيتي"
+   },
+   "style": "murattal",
+   "url": "recordings/abdulbari-thubaiti-r1/surahs/49.json",
+   "audio": "https://cdn.mp3quran.net/audio/abdulbari-thubaiti/r1/049.mp3",
+   "duration_ms": 337058,
+   "flags": 0
   },
   {
    "recording": "abdulhadi-kanakeri-r1",
@@ -263,6 +276,19 @@
    "flags": 0
   },
   {
+   "recording": "muhammad-jibreel-r1",
+   "reciter": {
+    "id": "muhammad-jibreel",
+    "name_en": "Mohammed Jibreel",
+    "name_ar": "محمد جبريل"
+   },
+   "style": "murattal",
+   "url": "recordings/muhammad-jibreel-r1/surahs/49.json",
+   "audio": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/049.mp3",
+   "duration_ms": 450011,
+   "flags": 0
+  },
+  {
    "recording": "mukhtar-haj-r1",
    "reciter": {
     "id": "mukhtar-haj",
@@ -325,6 +351,19 @@
    "url": "recordings/saber-abdulhakam-r2/surahs/49.json",
    "audio": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r2/049.mp3",
    "duration_ms": 618240,
+   "flags": 0
+  },
+  {
+   "recording": "salah-budair-r1",
+   "reciter": {
+    "id": "salah-budair",
+    "name_en": "Salah Albudair",
+    "name_ar": "صلاح البدير"
+   },
+   "style": "murattal",
+   "url": "recordings/salah-budair-r1/surahs/49.json",
+   "audio": "https://cdn.mp3quran.net/audio/salah-budair/r1/049.mp3",
+   "duration_ms": 383904,
    "flags": 0
   },
   {

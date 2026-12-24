@@ -6,14 +6,14 @@
  "note": "Every url in this API is relative to base_url (or to any mirror of it, e.g. https://cdn.jsdelivr.net/gh/mwiederrecht/quran-timings@main/v1/).",
  "licence": "Timings CC BY 4.0. Audio not included; it belongs to its publishers.",
  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
- "updated": "2026-12-23",
- "source_commit": "5740144c288d5b8209d160a800a724c6ce8f31d2",
+ "updated": "2026-12-24",
+ "source_commit": "81be2884a439f6cccd04fd1e7d380a528606ef91",
  "counts": {
-  "recordings": 30,
-  "reciters": 29,
-  "surah_files": 3355,
-  "words_timed": 2234674,
-  "audio_hours": 767.6
+  "recordings": 33,
+  "reciters": 32,
+  "surah_files": 3697,
+  "words_timed": 2466961,
+  "audio_hours": 835.5
  },
  "endpoints": {
   "recordings": "recordings.json",
@@ -40,6 +40,11 @@
    "id": "abdulbari-muhammad-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "abdulbari-thubaiti-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-24"
   },
   {
    "id": "abdulhadi-kanakeri-r1",
@@ -137,6 +142,11 @@
    "updated": "2026-12-23"
   },
   {
+   "id": "muhammad-jibreel-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mukhtar-haj-r1",
    "version": "1.0.0",
    "updated": "2026-12-21"
@@ -160,6 +170,11 @@
    "id": "saber-abdulhakam-r2",
    "version": "1.0.0",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "salah-budair-r1",
+   "version": "1.0.0",
+   "updated": "2026-12-24"
   },
   {
    "id": "saleh-sahood-r1",

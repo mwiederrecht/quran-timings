@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 (source 81be288)
+
+- abdulbari-thubaiti-r1 1.0.0: First published: 114 surahs.
+- muhammad-jibreel-r1 1.0.0: First published: 114 surahs.
+- salah-budair-r1 1.0.0: First published: 114 surahs.
+
 ## 2026-12-23 (source 5740144)
 
 - muhammad-ayyub-r1 1.0.0: First published: 114 surahs.

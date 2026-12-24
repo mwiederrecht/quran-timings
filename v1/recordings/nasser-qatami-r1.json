@@ -180,7 +180,7 @@
   "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
   "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
-  "source_commit": "5740144c288d5b8209d160a800a724c6ce8f31d2"
+  "source_commit": "81be2884a439f6cccd04fd1e7d380a528606ef91"
  },
  "version": "1.0.0",
  "updated": "2026-12-22",

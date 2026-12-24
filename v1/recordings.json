@@ -1,5 +1,5 @@
 {
- "count": 30,
+ "count": 33,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -36,6 +36,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/abdulbari-muhammad-r1.json"
+  },
+  {
+   "id": "abdulbari-thubaiti-r1",
+   "reciter": {
+    "id": "abdulbari-thubaiti",
+    "name_en": "Abdelbari Al-Toubayti",
+    "name_ar": "عبدالبارئ الثبيتي"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 30,
+   "version": "1.0.0",
+   "updated": "2026-12-24",
+   "url": "recordings/abdulbari-thubaiti-r1.json"
   },
   {
    "id": "abdulhadi-kanakeri-r1",
@@ -380,6 +398,24 @@
    "url": "recordings/muhammad-ayyub-r1.json"
   },
   {
+   "id": "muhammad-jibreel-r1",
+   "reciter": {
+    "id": "muhammad-jibreel",
+    "name_en": "Mohammed Jibreel",
+    "name_ar": "محمد جبريل"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 9,
+   "version": "1.0.0",
+   "updated": "2026-12-24",
+   "url": "recordings/muhammad-jibreel-r1.json"
+  },
+  {
    "id": "mukhtar-haj-r1",
    "reciter": {
     "id": "mukhtar-haj",
@@ -468,6 +504,24 @@
    "version": "1.0.0",
    "updated": "2026-12-21",
    "url": "recordings/saber-abdulhakam-r2.json"
+  },
+  {
+   "id": "salah-budair-r1",
+   "reciter": {
+    "id": "salah-budair",
+    "name_en": "Salah Albudair",
+    "name_ar": "صلاح البدير"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mp3quran.net",
+   "surahs": 114,
+   "complete": true,
+   "words_timed": 77429,
+   "surahs_flagged": 11,
+   "version": "1.0.0",
+   "updated": "2026-12-24",
+   "url": "recordings/salah-budair-r1.json"
   },
   {
    "id": "saleh-sahood-r1",
