@@ -1,5 +1,5 @@
 {
- "count": 33,
+ "count": 34,
  "reciters": [
   {
    "id": "abdulbari-thubaiti",
@@ -191,6 +191,14 @@
    "name_ar": "محمد صديق المنشاوي",
    "recordings": [
     "muhammad-minshawi-r2"
+   ]
+  },
+  {
+   "id": "muhammad-abd-al-kareem",
+   "name_en": "Muhammad Abd Al-Kareem",
+   "name_ar": "محمد عبد الكريم",
+   "recordings": [
+    "muhammad-abd-al-kareem"
    ]
   },
   {

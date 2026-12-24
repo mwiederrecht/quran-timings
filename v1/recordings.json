@@ -1,5 +1,5 @@
 {
- "count": 34,
+ "count": 35,
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
@@ -362,6 +362,25 @@
    "url": "recordings/khalid-jalil-r1.json"
   },
   {
+   "id": "muhammad-abd-al-kareem",
+   "reciter": {
+    "id": "muhammad-abd-al-kareem",
+    "name_en": "Muhammad Abd Al-Kareem",
+    "name_ar": "محمد عبد الكريم"
+   },
+   "riwayah": "hafs",
+   "style": "murattal",
+   "source": "mushaftajweed.com",
+   "surahs": 113,
+   "complete": false,
+   "note": "Surah 36 (Ya-Sin) is missing: our copy of that file is cut off, so it is not published. The other 113 surahs are here.",
+   "words_timed": 76704,
+   "surahs_flagged": 31,
+   "version": "1.0.0",
+   "updated": "2026-12-24",
+   "url": "recordings/muhammad-abd-al-kareem.json"
+  },
+  {
    "id": "muhammad-luhaidan-r1",
    "reciter": {
     "id": "muhammad-luhaidan",
@@ -423,13 +442,13 @@
     "name_ar": "محمد صديق المنشاوي"
    },
    "riwayah": "hafs",
-   "style": "almusshaf al mojawwad",
+   "style": "mujawwad",
    "source": "mp3quran.net",
    "surahs": 114,
    "complete": true,
    "words_timed": 77429,
    "surahs_flagged": 94,
-   "version": "1.0.0",
+   "version": "1.0.1",
    "updated": "2026-12-24",
    "url": "recordings/muhammad-minshawi-r2.json"
   },

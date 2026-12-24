@@ -1,0 +1,2177 @@
+{
+ "id": "muhammad-abd-al-kareem",
+ "reciter": {
+  "id": "muhammad-abd-al-kareem",
+  "name_en": "Muhammad Abd Al-Kareem",
+  "name_ar": "محمد عبد الكريم"
+ },
+ "riwayah": {
+  "id": "hafs",
+  "name_en": "Hafs 'an 'Asim",
+  "name_ar": "حفص عن عاصم"
+ },
+ "style": "murattal",
+ "source": {
+  "name": "mushaftajweed.com",
+  "site": "https://mushaftajweed.com",
+  "audio_base": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/",
+  "mp3quran": null,
+  "qf_recitation_id": null,
+  "qul_recitation_id": null,
+  "name_as_published": "Muhammad Abd al-Kareem"
+ },
+ "licence": {
+  "timings": "CC-BY-4.0",
+  "credit": "Quran Timings Library, Melissa Wiederrecht (https://quran.software/timings), CC BY 4.0",
+  "audio": "Not included. The recording belongs to its reciter and publisher; the address is our own unchanged copy of the files at audio.mushaftajweed.com."
+ },
+ "coverage": {
+  "surahs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ],
+  "count": 113,
+  "complete": false,
+  "note": "Surah 36 (Ya-Sin) is missing: our copy of that file is cut off, so it is not published. The other 113 surahs are here."
+ },
+ "stats": {
+  "words_timed": 76704,
+  "audio_hours": 22.62
+ },
+ "quality": {
+  "machine_aligned": true,
+  "human_checked": false,
+  "gate": {
+   "passed": true,
+   "thresholds": {
+    "unexplained_per_hour_max": 30,
+    "structural_surah_share_max": 0.1,
+    "poor_fit_surah_share_max": 0.1,
+    "pause_share_min": 0.8
+   },
+   "measured": {
+    "audio_hours": 22.62,
+    "unexplained_per_hour": 2.3,
+    "structural_surah_share": 0,
+    "poor_fit_surah_share": 0.009,
+    "pause_share": 0.992
+   }
+  },
+  "fit_median": 0.091,
+  "surahs_flagged": 31,
+  "boundaries_in_pause": 0.992,
+  "repeats_found": 1561
+ },
+ "method": {
+  "aligner": "our own forced aligner (quran-align-anything 0.3.0)",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic (Apache-2.0)",
+  "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
+  "source_commit": "ecda0e7a1e053aecaea954de112fd25c44202941"
+ },
+ "version": "1.0.0",
+ "updated": "2026-12-24",
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-24",
+   "changes": "First published: 113 surahs.",
+   "source_commit": "ecda0e7"
+  }
+ ],
+ "surahs": [
+  {
+   "surah": 1,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/1.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/001.mp3",
+    "bytes": 675968,
+    "sha256": "0b3231668943c56ad52921c206bdfc971e3342afdda11d5472a0c3c7e519064d",
+    "duration_ms": 41652,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 29,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "6ca607e1ebdb83a5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 2,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/2.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/002.mp3",
+    "bytes": 101666944,
+    "sha256": "b78ed5448796533445a8eeb16896b5328c9a2f688f1e3a60398ad7e1306462d9",
+    "duration_ms": 6353604,
+    "format": "mp3"
+   },
+   "ayahs": 286,
+   "words": 6116,
+   "fit_median": 0.092,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "6e3257585eba2f57",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 3,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/3.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/003.mp3",
+    "bytes": 58650752,
+    "sha256": "31701d280da8aceb98c2ab03818ad47c870f1ca6c362231fffa43db66c3af399",
+    "duration_ms": 3665016,
+    "format": "mp3"
+   },
+   "ayahs": 200,
+   "words": 3481,
+   "fit_median": 0.093,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "dc61357c2ab37279",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 4,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/4.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/004.mp3",
+    "bytes": 63881344,
+    "sha256": "0bc51688cd8a93d00371eeee815bcac2ef0f52e8510741e6a8a9fba9a7797298",
+    "duration_ms": 3991932,
+    "format": "mp3"
+   },
+   "ayahs": 176,
+   "words": 3747,
+   "fit_median": 0.101,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "fa8c00a1fac7e00e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 5,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/5.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/005.mp3",
+    "bytes": 50581632,
+    "sha256": "dc896070808ac32cfc450ccd9a7e530a21158d077664f6234e438ea0b32c93b9",
+    "duration_ms": 3160764,
+    "format": "mp3"
+   },
+   "ayahs": 120,
+   "words": 2804,
+   "fit_median": 0.087,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "e4c850436c1fecde",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 6,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/6.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/006.mp3",
+    "bytes": 52949120,
+    "sha256": "5d61f6df725c78f7becca9b203a2990df79695c49ac45b6208f35df7f1fddca6",
+    "duration_ms": 3308652,
+    "format": "mp3"
+   },
+   "ayahs": 165,
+   "words": 3050,
+   "fit_median": 0.104,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "bf96395c1fe10576",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 7,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/7.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/007.mp3",
+    "bytes": 57102464,
+    "sha256": "8c28ec566d950ea79deba96dd61f2d8d55b5e8e8001cdc7d380d91dd25221ae2",
+    "duration_ms": 3568248,
+    "format": "mp3"
+   },
+   "ayahs": 206,
+   "words": 3320,
+   "fit_median": 0.088,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "55a56c1c335e85ea",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 8,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/8.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/008.mp3",
+    "bytes": 22063232,
+    "sha256": "5b9705de5053f56f2c6d95ca7477878c12b0d8ae294a3ca43b8572898ee1728d",
+    "duration_ms": 1378332,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1233,
+   "fit_median": 0.084,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "db7fc8fe4182760f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 9,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/9.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/009.mp3",
+    "bytes": 44277888,
+    "sha256": "67f89e7f6076a9570e8cf7a99cd7689798088e312be3270f780e75dc7f74fe78",
+    "duration_ms": 2766780,
+    "format": "mp3"
+   },
+   "ayahs": 129,
+   "words": 2498,
+   "fit_median": 0.095,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "1905316027726fdc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 10,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/10.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/010.mp3",
+    "bytes": 30128256,
+    "sha256": "f462f1f8e5190f7e91c230c789f426d53bb2f1f32b67e1277a08432d1bc9bec4",
+    "duration_ms": 1882368,
+    "format": "mp3"
+   },
+   "ayahs": 109,
+   "words": 1833,
+   "fit_median": 0.099,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ca0e6f175dfd273b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 11,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/11.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/011.mp3",
+    "bytes": 32608384,
+    "sha256": "bb8a89ae722ffcf96542ce36545a1a0998b45f2e8cf523ade951eb2ec7fca475",
+    "duration_ms": 2037384,
+    "format": "mp3"
+   },
+   "ayahs": 123,
+   "words": 1917,
+   "fit_median": 0.099,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "2db3d756244bc082",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 12,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/12.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/012.mp3",
+    "bytes": 28932224,
+    "sha256": "c2f77431033449164032acbd0def6969c2ac1369d1cee54f410b7be396a4f29a",
+    "duration_ms": 1807632,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1777,
+   "fit_median": 0.095,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "9388baa883cd7bce",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 13,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/13.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/013.mp3",
+    "bytes": 14440576,
+    "sha256": "baed06f728fef26085631d59519a88f22743a52432e0235be1c6552bcda675b8",
+    "duration_ms": 901872,
+    "format": "mp3"
+   },
+   "ayahs": 43,
+   "words": 853,
+   "fit_median": 0.09,
+   "flags": [],
+   "hash": "ae9fa83491cf9d61",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 14,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/14.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/014.mp3",
+    "bytes": 14151808,
+    "sha256": "97f770350ea86344dc01b363aa113d1e4a1bd7fe7dc78780cc203f4857258b7f",
+    "duration_ms": 883872,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 830,
+   "fit_median": 0.098,
+   "flags": [],
+   "hash": "e9af99504050147c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 15,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/15.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/015.mp3",
+    "bytes": 11366528,
+    "sha256": "3de81e50dec241a20acd786b75fa801cfd747daee8460be4a2129f23b765c1d7",
+    "duration_ms": 709812,
+    "format": "mp3"
+   },
+   "ayahs": 99,
+   "words": 655,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "ebac4411697be5b1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 16,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/16.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/016.mp3",
+    "bytes": 30353536,
+    "sha256": "bfc976d27009236774f8ab1422172117baa9b538aa7ce8d17ec6493b077638d9",
+    "duration_ms": 1896444,
+    "format": "mp3"
+   },
+   "ayahs": 128,
+   "words": 1844,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "d2b6b524cb26ec98",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 17,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/17.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/017.mp3",
+    "bytes": 26402944,
+    "sha256": "6ef6e24a65a0ff3160d3be70e856ecc9ccd54bad857edccc9a8719838f86a244",
+    "duration_ms": 1649520,
+    "format": "mp3"
+   },
+   "ayahs": 111,
+   "words": 1556,
+   "fit_median": 0.099,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "dcaeb84b90a1c884",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 18,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/18.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/018.mp3",
+    "bytes": 24504448,
+    "sha256": "859ba7608d45d48e3328a51ee9d4eab7426c6101c4a4ba5b05ec6790cb7e0c06",
+    "duration_ms": 1530864,
+    "format": "mp3"
+   },
+   "ayahs": 110,
+   "words": 1579,
+   "fit_median": 0.102,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "67bdb01398b98027",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 19,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/19.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/019.mp3",
+    "bytes": 15595648,
+    "sha256": "2046eaea2bc3ed47615c135f56f5c0366c58159af8a79a139c86434b68cb0fc3",
+    "duration_ms": 974052,
+    "format": "mp3"
+   },
+   "ayahs": 98,
+   "words": 961,
+   "fit_median": 0.106,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "563c73a226326dbf",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 20,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/20.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/020.mp3",
+    "bytes": 20314240,
+    "sha256": "15b7951b6c6c008cbe8f4247685cff53ac427ae6de6c113c0f8a1a8c5e47a9d4",
+    "duration_ms": 1269000,
+    "format": "mp3"
+   },
+   "ayahs": 135,
+   "words": 1335,
+   "fit_median": 0.121,
+   "flags": [],
+   "hash": "139b123478ae5c0c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 21,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/21.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/021.mp3",
+    "bytes": 19202176,
+    "sha256": "5dce716b18feab16ef190d4c664bda4b95ab417eed91024c3dc10f380f449675",
+    "duration_ms": 1199556,
+    "format": "mp3"
+   },
+   "ayahs": 112,
+   "words": 1169,
+   "fit_median": 0.078,
+   "flags": [],
+   "hash": "0ebebc4cc7e2a4cb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 22,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/22.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/022.mp3",
+    "bytes": 19454080,
+    "sha256": "3471dc1995a3c5d9ef1273f2889bb2da19dbf3c3adfeee1c13a54271f25fe809",
+    "duration_ms": 1215252,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 1274,
+   "fit_median": 0.088,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0c78ba2d6d759bfb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 23,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/23.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/023.mp3",
+    "bytes": 17496192,
+    "sha256": "d6da086c35784615d16f51893c5dcdcc5eaa5de0d962761081bac0af1e1a370d",
+    "duration_ms": 1092888,
+    "format": "mp3"
+   },
+   "ayahs": 118,
+   "words": 1050,
+   "fit_median": 0.066,
+   "flags": [],
+   "hash": "cda79b74cd037904",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 24,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/24.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/024.mp3",
+    "bytes": 21921920,
+    "sha256": "f55e272992a8fc13bac16ab37c716100f6821c9c0a0f2fe7efc07bb70948480b",
+    "duration_ms": 1369512,
+    "format": "mp3"
+   },
+   "ayahs": 64,
+   "words": 1316,
+   "fit_median": 0.097,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "ecbe0b27cc9db6e3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 25,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/25.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/025.mp3",
+    "bytes": 14766208,
+    "sha256": "53b477e0949d66803965a55eb8e57ad326c7a6e0eefe6158f336e66a6f134b4c",
+    "duration_ms": 922320,
+    "format": "mp3"
+   },
+   "ayahs": 77,
+   "words": 893,
+   "fit_median": 0.098,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "c7b2946a9b3bff20",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 26,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/26.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/026.mp3",
+    "bytes": 21411968,
+    "sha256": "baa7ce224ad729e13779c74b13df4a2a76e1a9ad12b78d728bff9c1ab21f4953",
+    "duration_ms": 1337580,
+    "format": "mp3"
+   },
+   "ayahs": 227,
+   "words": 1318,
+   "fit_median": 0.091,
+   "flags": [],
+   "hash": "58d467e32d3da090",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 27,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/27.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/027.mp3",
+    "bytes": 18735232,
+    "sha256": "00d03d79a375e77219d88992d084aa1091bc16ac30cd888ab69e3886a1fe7f28",
+    "duration_ms": 1170324,
+    "format": "mp3"
+   },
+   "ayahs": 93,
+   "words": 1151,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "78c87fadb0d6b549",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 28,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/28.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/028.mp3",
+    "bytes": 22765696,
+    "sha256": "195f6f6b4a0d8c54f9503f9ea4572fe6349ce0dcce5ea42308b61999b0e45f63",
+    "duration_ms": 1422288,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 1430,
+   "fit_median": 0.086,
+   "flags": [],
+   "hash": "72f8bd60e4f7b689",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 29,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/29.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/029.mp3",
+    "bytes": 16154752,
+    "sha256": "439396e236ea8879c29fe6efe29922eeba72e62a6ef95fc234593254d0c87285",
+    "duration_ms": 1009080,
+    "format": "mp3"
+   },
+   "ayahs": 69,
+   "words": 976,
+   "fit_median": 0.078,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "7a22b0c59e43786f",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 30,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/30.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/030.mp3",
+    "bytes": 13844608,
+    "sha256": "62c5144aa4410c2ca4cd5a8f7615a5a21612f536a1c4f1d7722411b1989f9a81",
+    "duration_ms": 864612,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 817,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "c13d0fd77796a224",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 31,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/31.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/031.mp3",
+    "bytes": 8489088,
+    "sha256": "3e28ce19c3530d2d07b55a155bdf33dc65a8000a068f71603efdd5299c474ebf",
+    "duration_ms": 529920,
+    "format": "mp3"
+   },
+   "ayahs": 34,
+   "words": 546,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "307f7bd8e357a183",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 32,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/32.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/032.mp3",
+    "bytes": 6348928,
+    "sha256": "453a1901a5e1712062093e969d63987b3d16cfa8cb23446ca277a7c8f5c97469",
+    "duration_ms": 396180,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 372,
+   "fit_median": 0.096,
+   "flags": [],
+   "hash": "ff3370d57e6c716c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 33,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/33.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/033.mp3",
+    "bytes": 21444736,
+    "sha256": "03518a7987f1585b2e55badb800a19a612d7f3ff3081095ded5cc1595632e802",
+    "duration_ms": 1339704,
+    "format": "mp3"
+   },
+   "ayahs": 73,
+   "words": 1287,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "a3d13fc3f4adf912",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 34,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/34.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/034.mp3",
+    "bytes": 14186624,
+    "sha256": "91f664ac541d61a06c6dec06df5568e1ffa90bb0dc7f25d59b2913a41f79a6bc",
+    "duration_ms": 886032,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 883,
+   "fit_median": 0.123,
+   "flags": [
+    "3 stretch(es) of speech not in the text"
+   ],
+   "hash": "d10ef2d86bdd7dca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 35,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/35.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/035.mp3",
+    "bytes": 12632192,
+    "sha256": "c914e9056c1d088ba8b0092aa8999f4e6652bc643e5130355745c2a66f646f7a",
+    "duration_ms": 788868,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 775,
+   "fit_median": 0.114,
+   "flags": [
+    "4 stretch(es) of speech not in the text"
+   ],
+   "hash": "bc636b1ddb04d5e7",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 37,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/37.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/037.mp3",
+    "bytes": 16001152,
+    "sha256": "0e522a4704f82578fb0edf33721fd2150b65286bdcf6eb2183fa9b176927bcb4",
+    "duration_ms": 999504,
+    "format": "mp3"
+   },
+   "ayahs": 182,
+   "words": 860,
+   "fit_median": 0.102,
+   "flags": [],
+   "hash": "9d339bfdac44aafd",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 38,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/38.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/038.mp3",
+    "bytes": 12701824,
+    "sha256": "9d07414fe9da0ae902f54b9756465ba10bc2f137c78b8002c7067ff667d94c31",
+    "duration_ms": 793224,
+    "format": "mp3"
+   },
+   "ayahs": 88,
+   "words": 733,
+   "fit_median": 0.103,
+   "flags": [],
+   "hash": "9782ff6ddf5e79fe",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 39,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/39.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/039.mp3",
+    "bytes": 19480704,
+    "sha256": "f952289665016ce037279f60443a74995f7846fb2a19a0de16e1dbd7fc37cf84",
+    "duration_ms": 1216944,
+    "format": "mp3"
+   },
+   "ayahs": 75,
+   "words": 1172,
+   "fit_median": 0.098,
+   "flags": [],
+   "hash": "0a0ae1c04022dd06",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 40,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/40.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/040.mp3",
+    "bytes": 20439168,
+    "sha256": "8a705de330c9f6c4a779c4f2898c6ae6db15deaee9213f2534193007b804f3d2",
+    "duration_ms": 1276848,
+    "format": "mp3"
+   },
+   "ayahs": 85,
+   "words": 1219,
+   "fit_median": 0.076,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0aeb29a40e6113f1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 41,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/41.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/041.mp3",
+    "bytes": 14545024,
+    "sha256": "e3809cbc41f32d6d1dd30468dc4aeb5c5bf89ffcda8a347e8c0a03e9764a4065",
+    "duration_ms": 908388,
+    "format": "mp3"
+   },
+   "ayahs": 54,
+   "words": 794,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "c44c98cd90138624",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 42,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/42.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/042.mp3",
+    "bytes": 14585984,
+    "sha256": "135a1ade4b221ea3364eeaf1e96c20046b402c7ef60bcb5163493a24453e396d",
+    "duration_ms": 911052,
+    "format": "mp3"
+   },
+   "ayahs": 53,
+   "words": 860,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "d5e00bc9122f25de",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 43,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/43.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/043.mp3",
+    "bytes": 14903424,
+    "sha256": "1722bdf80e6c23f06ef1930de24912bd7e41e86fb31cc4723801c6f1305d954c",
+    "duration_ms": 930888,
+    "format": "mp3"
+   },
+   "ayahs": 89,
+   "words": 830,
+   "fit_median": 0.064,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "cd0ef6394320227a",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 44,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/44.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/044.mp3",
+    "bytes": 6305920,
+    "sha256": "0b7913f43ac3fd23bcacc153ffd2706b80f236c42d6c5abfeb3d2384bf0c4e4d",
+    "duration_ms": 393444,
+    "format": "mp3"
+   },
+   "ayahs": 59,
+   "words": 346,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "0a36f0921c7173ef",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 45,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/45.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/045.mp3",
+    "bytes": 8327296,
+    "sha256": "fee609ac6cff228fc29edd3fd556cfdb2d9b9dfbff3b42cf191c1df649cf547a",
+    "duration_ms": 519804,
+    "format": "mp3"
+   },
+   "ayahs": 37,
+   "words": 488,
+   "fit_median": 0.076,
+   "flags": [],
+   "hash": "11b1b81e86d5fdb0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 46,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/46.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/046.mp3",
+    "bytes": 11051136,
+    "sha256": "1758933107a29104b47fc5b1c528827a112e1f1046ea9a854418db8ea57ded10",
+    "duration_ms": 690120,
+    "format": "mp3"
+   },
+   "ayahs": 35,
+   "words": 643,
+   "fit_median": 0.078,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "0c5d958f8e4d50db",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 47,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/47.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/047.mp3",
+    "bytes": 10100864,
+    "sha256": "5a7d3f5516ce089b35f36f1a9ac10319163d17e60eb7e4a44466818c008027a7",
+    "duration_ms": 630684,
+    "format": "mp3"
+   },
+   "ayahs": 38,
+   "words": 539,
+   "fit_median": 0.13,
+   "flags": [],
+   "hash": "1dfc4ad39a07f801",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 48,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/48.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/048.mp3",
+    "bytes": 9433216,
+    "sha256": "a1e6957b6126991b69c1b6f929908cf49ad88a7b5048dea034a2cf962a4bc4aa",
+    "duration_ms": 588924,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 560,
+   "fit_median": 0.113,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "9da446f1fd6181a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 49,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/49.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/049.mp3",
+    "bytes": 6445184,
+    "sha256": "2aaefe93d5c5b20a372b69f086220a0021cb43ce3072019cdca34a4dc20cf73f",
+    "duration_ms": 402228,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 347,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "80990a0dfbe18f0e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 50,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/50.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/050.mp3",
+    "bytes": 6015104,
+    "sha256": "73440bb7d9cb2384bd67920885927723ad621b751dd9910f076c9d907db8d4d1",
+    "duration_ms": 375372,
+    "format": "mp3"
+   },
+   "ayahs": 45,
+   "words": 373,
+   "fit_median": 0.112,
+   "flags": [],
+   "hash": "6ade2e003c77ce5d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 51,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/51.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/051.mp3",
+    "bytes": 6135936,
+    "sha256": "496ecfef5aa66e88007735a1a373c09efd80d2069e4b903f9c8df4c5c2e51bb7",
+    "duration_ms": 382896,
+    "format": "mp3"
+   },
+   "ayahs": 60,
+   "words": 360,
+   "fit_median": 0.086,
+   "flags": [],
+   "hash": "d418bf0f2e3cb2cc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 52,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/52.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/052.mp3",
+    "bytes": 5529728,
+    "sha256": "d30b0c4a91d058e006317bcb415b33c127a4d56e7810aa43f0ba0ad61ec99fde",
+    "duration_ms": 344952,
+    "format": "mp3"
+   },
+   "ayahs": 49,
+   "words": 312,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "677547d4636bd3ae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 53,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/53.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/053.mp3",
+    "bytes": 5916800,
+    "sha256": "d3336c432c3e08ded21d534cb8658bc60781fbdb43bb0a7a09fc164c60ad1f57",
+    "duration_ms": 369180,
+    "format": "mp3"
+   },
+   "ayahs": 62,
+   "words": 360,
+   "fit_median": 0.136,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "5bf663cfc85c1d09",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 54,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/54.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/054.mp3",
+    "bytes": 6097024,
+    "sha256": "4a016e1cdb5a16f948409e978c444b494b487ad815a0ddcc5b3a3d1877b0d539",
+    "duration_ms": 380448,
+    "format": "mp3"
+   },
+   "ayahs": 55,
+   "words": 342,
+   "fit_median": 0.124,
+   "flags": [],
+   "hash": "36832af711d6943b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 55,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/55.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/055.mp3",
+    "bytes": 7149696,
+    "sha256": "dbb39553a5f42fae57c079103034c5e2e9383fac99475d13ce99d3903debe909",
+    "duration_ms": 446220,
+    "format": "mp3"
+   },
+   "ayahs": 78,
+   "words": 351,
+   "fit_median": 0.071,
+   "flags": [],
+   "hash": "e63f821ff67a9ff1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 56,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/56.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/056.mp3",
+    "bytes": 6846592,
+    "sha256": "1b907abb239589a640c5debd215fbc74591d281a30d8397b5bdb155c1514e288",
+    "duration_ms": 427284,
+    "format": "mp3"
+   },
+   "ayahs": 96,
+   "words": 379,
+   "fit_median": 0.11,
+   "flags": [],
+   "hash": "8fe89de337f7f1e5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 57,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/57.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/057.mp3",
+    "bytes": 9758848,
+    "sha256": "95e13878bc15cf1eefb5abf3b91218822242bfea15b98fc3b492986d3b4b26fe",
+    "duration_ms": 609336,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 574,
+   "fit_median": 0.123,
+   "flags": [
+    "2 stretch(es) of speech not in the text"
+   ],
+   "hash": "de0df7fb5915f82d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 58,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/58.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/058.mp3",
+    "bytes": 7780480,
+    "sha256": "1c75199fe78af6f95e644d627b15a4bd6235b11656bd410a6b4d796ee7f53298",
+    "duration_ms": 485676,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 472,
+   "fit_median": 0.079,
+   "flags": [],
+   "hash": "c24f01af9ab906e0",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 59,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/59.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/059.mp3",
+    "bytes": 7956608,
+    "sha256": "1cacc3f4defb887046ebb585c662280418132879085fe646d9dfd1770eac84ec",
+    "duration_ms": 496656,
+    "format": "mp3"
+   },
+   "ayahs": 24,
+   "words": 445,
+   "fit_median": 0.094,
+   "flags": [],
+   "hash": "a7bd2d9fb7b698b2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 60,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/60.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/060.mp3",
+    "bytes": 6297728,
+    "sha256": "46867991b93848e57cd6bee66371c3447c49df175062f5a9547115d9d8ca300c",
+    "duration_ms": 392976,
+    "format": "mp3"
+   },
+   "ayahs": 13,
+   "words": 348,
+   "fit_median": 0.08,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "6a8f155139466a43",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 61,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/61.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/061.mp3",
+    "bytes": 3991680,
+    "sha256": "fac3359265a67be4ca078963ed84243c3a17db177b27b5f7295303ffb57cd35c",
+    "duration_ms": 248868,
+    "format": "mp3"
+   },
+   "ayahs": 14,
+   "words": 221,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "332f6ee686381c45",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 62,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/62.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/062.mp3",
+    "bytes": 3029120,
+    "sha256": "ed087b7db566343462e67cb0867345829b39c2649850ea05e6e763805ca54ab0",
+    "duration_ms": 188640,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 175,
+   "fit_median": 0.081,
+   "flags": [],
+   "hash": "11b5c8d874d60422",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 63,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/63.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/063.mp3",
+    "bytes": 3195008,
+    "sha256": "c7ee8b77f05ae060734fdcccc8742869b8f6b40eb01e9b16bb95f7ac3a9d9ad0",
+    "duration_ms": 199008,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 180,
+   "fit_median": 0.064,
+   "flags": [],
+   "hash": "e201346483371ff2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 64,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/64.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/064.mp3",
+    "bytes": 4153472,
+    "sha256": "d3ed7c17066d3a4849f96f9dff6529bf4e16878242ebb8ba69460bc5e7356219",
+    "duration_ms": 258912,
+    "format": "mp3"
+   },
+   "ayahs": 18,
+   "words": 241,
+   "fit_median": 0.062,
+   "flags": [],
+   "hash": "43a052fc457d2903",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 65,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/65.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/065.mp3",
+    "bytes": 4921472,
+    "sha256": "2e1b8b217c36ac48d0e916b71b835b7e2ec25e54602c4ef15f2c9356200f2958",
+    "duration_ms": 307008,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 287,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "f7939f1cce4a14d4",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 66,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/66.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/066.mp3",
+    "bytes": 4520064,
+    "sha256": "1a991cd2303f34eca0c97ebbbf2613f39ad47dc0b8453aa983312ddb308660a8",
+    "duration_ms": 281916,
+    "format": "mp3"
+   },
+   "ayahs": 12,
+   "words": 249,
+   "fit_median": 0.074,
+   "flags": [],
+   "hash": "700556269cc93a2b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 67,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/67.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/067.mp3",
+    "bytes": 5759104,
+    "sha256": "0cfeb29a8069c5f73259d117d079165d4fedea74e8807958b1a46608f17d007e",
+    "duration_ms": 359352,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 333,
+   "fit_median": 0.082,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b6e52afb9e49937c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 68,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/68.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/068.mp3",
+    "bytes": 5378176,
+    "sha256": "b6e80cb9a38c32be91039f7dbe33c0dc5fcbcfcaa4275ab4c7c7582f538b09c4",
+    "duration_ms": 335484,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 300,
+   "fit_median": 0.095,
+   "flags": [],
+   "hash": "5e3120ca7ac1c47c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 69,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/69.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/069.mp3",
+    "bytes": 4788352,
+    "sha256": "875988c8c5a5aa01ce152d446d449d1ec83884d5e3d38cb7839572691d0324ea",
+    "duration_ms": 298656,
+    "format": "mp3"
+   },
+   "ayahs": 52,
+   "words": 258,
+   "fit_median": 0.088,
+   "flags": [],
+   "hash": "842bcb4886156ec8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 70,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/70.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/070.mp3",
+    "bytes": 3987584,
+    "sha256": "853b00cb8b2871b0c7a4b5fe06d6afda9d820a4d50ed3ea9ba8f50c7b7a742b9",
+    "duration_ms": 248580,
+    "format": "mp3"
+   },
+   "ayahs": 44,
+   "words": 217,
+   "fit_median": 0.09,
+   "flags": [],
+   "hash": "9da3f1bada54bcd3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 71,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/71.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/071.mp3",
+    "bytes": 3983488,
+    "sha256": "4d934806839c33c54dcb8b6fe739f0087d0e803fd433038d0f373de902624235",
+    "duration_ms": 248364,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 226,
+   "fit_median": 0.109,
+   "flags": [],
+   "hash": "ce1a7b6f624f26f3",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 72,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/72.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/072.mp3",
+    "bytes": 4497536,
+    "sha256": "68916df3240b9b56cbdbe74004647907a96ef15e265beaea2ebc679140ca6acc",
+    "duration_ms": 280440,
+    "format": "mp3"
+   },
+   "ayahs": 28,
+   "words": 285,
+   "fit_median": 0.085,
+   "flags": [
+    "1 stretch(es) of speech not in the text"
+   ],
+   "hash": "b8afee4e03c52375",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 73,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/73.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/073.mp3",
+    "bytes": 3528832,
+    "sha256": "1f09a76244b441b6bc93b5d5344815c71fbf309cbbf632cbaaea8e201835803c",
+    "duration_ms": 219924,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 199,
+   "fit_median": 0.107,
+   "flags": [],
+   "hash": "93c0f18073690e74",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 74,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/74.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/074.mp3",
+    "bytes": 4378752,
+    "sha256": "7999509c057eeaa4296f64c8df9a07a6733d833312e771febbcf83a06c38b32d",
+    "duration_ms": 273096,
+    "format": "mp3"
+   },
+   "ayahs": 56,
+   "words": 255,
+   "fit_median": 0.082,
+   "flags": [],
+   "hash": "82c2ee1125655039",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 75,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/75.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/075.mp3",
+    "bytes": 2963584,
+    "sha256": "f5c57223f7abcba7a656fe9c287f6a9d16f0907b5ec4fce74599b9a62e40e80c",
+    "duration_ms": 184608,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 164,
+   "fit_median": 0.11,
+   "flags": [],
+   "hash": "314022b111e30ef9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 76,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/76.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/076.mp3",
+    "bytes": 4892800,
+    "sha256": "1013d75c73b5a5c03885ea0f68607a9af01d29dd3dfe226fec52eada7cad9a51",
+    "duration_ms": 305208,
+    "format": "mp3"
+   },
+   "ayahs": 31,
+   "words": 243,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "144b53e26d67c1ca",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 77,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/77.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/077.mp3",
+    "bytes": 3926144,
+    "sha256": "cd115885fe6ae177de9afa446545c76090f08b8f0bb16a252bee9fe3c4234d7d",
+    "duration_ms": 244692,
+    "format": "mp3"
+   },
+   "ayahs": 50,
+   "words": 181,
+   "fit_median": 0.084,
+   "flags": [],
+   "hash": "caa06e922077a608",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 78,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/78.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/078.mp3",
+    "bytes": 3442816,
+    "sha256": "c97d7c42708e12397609f99aa47a3def0b8a90dba2a32f06a3ae033eaaf40101",
+    "duration_ms": 214524,
+    "format": "mp3"
+   },
+   "ayahs": 40,
+   "words": 173,
+   "fit_median": 0.065,
+   "flags": [],
+   "hash": "a853fff3fc67ec35",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 79,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/79.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/079.mp3",
+    "bytes": 3207296,
+    "sha256": "a0c07e4f4790f2072adca27c6f4435fd9cba08cd5dc0e82921d7fbbf719c57cf",
+    "duration_ms": 199872,
+    "format": "mp3"
+   },
+   "ayahs": 46,
+   "words": 179,
+   "fit_median": 0.097,
+   "flags": [],
+   "hash": "d57c85774c4cd4ee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 80,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/80.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/080.mp3",
+    "bytes": 2500736,
+    "sha256": "04bb5e3274a556d60d497fb38bb2b512146428fd5be27aec20811896e779b32c",
+    "duration_ms": 155700,
+    "format": "mp3"
+   },
+   "ayahs": 42,
+   "words": 133,
+   "fit_median": 0.123,
+   "flags": [],
+   "hash": "eaba9957b214ef7c",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 81,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/81.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/081.mp3",
+    "bytes": 1781888,
+    "sha256": "9a31ec129f52cf59dc70b3eb92f5c8943d3c278f5478d719655f2c4b490226fb",
+    "duration_ms": 110736,
+    "format": "mp3"
+   },
+   "ayahs": 29,
+   "words": 104,
+   "fit_median": 0.086,
+   "flags": [],
+   "hash": "76a6000d8c891ad9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 82,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/82.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/082.mp3",
+    "bytes": 1419392,
+    "sha256": "b1bb67b8d637264e34726427651ecf73f4a60e3637ae8f62d8d5f1651c072f4b",
+    "duration_ms": 88092,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 80,
+   "fit_median": 0.055,
+   "flags": [],
+   "hash": "522b4c252fea783e",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 83,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/83.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/083.mp3",
+    "bytes": 3164288,
+    "sha256": "9a5e4d5ded1b975034c6b07214a5129eba16fd706fe8a1aef85b8f29d272b16c",
+    "duration_ms": 197136,
+    "format": "mp3"
+   },
+   "ayahs": 36,
+   "words": 169,
+   "fit_median": 0.086,
+   "flags": [],
+   "hash": "86d63bed5fbb6231",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 84,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/84.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/084.mp3",
+    "bytes": 1912960,
+    "sha256": "21c44751d9d0fab03768eceac656782de50d2ce01c82a693be96950f4a056dd0",
+    "duration_ms": 118908,
+    "format": "mp3"
+   },
+   "ayahs": 25,
+   "words": 107,
+   "fit_median": 0.103,
+   "flags": [],
+   "hash": "32a9874a7f5fcaf2",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 85,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/85.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/085.mp3",
+    "bytes": 1898624,
+    "sha256": "3ff543c2b8e08f89d7b17b9f68e88456d126a5682d98395ab3c5fa6b46f0a8fe",
+    "duration_ms": 118080,
+    "format": "mp3"
+   },
+   "ayahs": 22,
+   "words": 109,
+   "fit_median": 0.111,
+   "flags": [],
+   "hash": "0997c6c3bd9a7131",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 86,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/86.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/086.mp3",
+    "bytes": 1302656,
+    "sha256": "1a915d701bbbf953d09e01e3938af49387df68262234661e7a61f1cca59ba41e",
+    "duration_ms": 80748,
+    "format": "mp3"
+   },
+   "ayahs": 17,
+   "words": 61,
+   "fit_median": 0.092,
+   "flags": [],
+   "hash": "096d6c3efb4b55a8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 87,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/87.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/087.mp3",
+    "bytes": 1243264,
+    "sha256": "5c8a03fc8dd2ae90eab48e72b0a47be7bd000cb4477d54b5efa9a1b1b0e57be7",
+    "duration_ms": 77112,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.167,
+   "flags": [
+    "poor overall fit 0.167 (reciter median 0.09)"
+   ],
+   "hash": "d161b1ee43bfaae5",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 88,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/88.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/088.mp3",
+    "bytes": 1613952,
+    "sha256": "66715b5c338472ffffa3ac0bf3645f9ebfed1b1633806e1db9b5bae8a1b19fa2",
+    "duration_ms": 100188,
+    "format": "mp3"
+   },
+   "ayahs": 26,
+   "words": 92,
+   "fit_median": 0.09,
+   "flags": [],
+   "hash": "b3462eb48cf1b596",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 89,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/89.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/089.mp3",
+    "bytes": 2525312,
+    "sha256": "841f1afa81e86a92f51fcb187577ddafa763e0a6d269687e5c7bd84d1e4ac421",
+    "duration_ms": 157212,
+    "format": "mp3"
+   },
+   "ayahs": 30,
+   "words": 137,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "c94d9756aa7cafd8",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 90,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/90.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/090.mp3",
+    "bytes": 1411200,
+    "sha256": "4ce8e23dc70e8ba5d674a2be6c90664fe917428ddccf11cb45df39e668de5924",
+    "duration_ms": 87516,
+    "format": "mp3"
+   },
+   "ayahs": 20,
+   "words": 82,
+   "fit_median": 0.07,
+   "flags": [],
+   "hash": "fccd2b3d346276bb",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 91,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/91.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/091.mp3",
+    "bytes": 1083520,
+    "sha256": "84b4ea414de697d524e7eb1a955753dea8361931b360c71ec48604cfff15ad6b",
+    "duration_ms": 67104,
+    "format": "mp3"
+   },
+   "ayahs": 15,
+   "words": 54,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "db57f3d829a51476",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 92,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/92.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/092.mp3",
+    "bytes": 1364096,
+    "sha256": "c36ee215465b2e62caa99e68f7eb3beffa9553b4cdb1c0b9721a78132c705929",
+    "duration_ms": 84672,
+    "format": "mp3"
+   },
+   "ayahs": 21,
+   "words": 71,
+   "fit_median": 0.133,
+   "flags": [],
+   "hash": "70dfc36391f5bf51",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 93,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/93.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/093.mp3",
+    "bytes": 755840,
+    "sha256": "03954df03749c6d53085f106e087c073c3ac12f95c3582a4e3ba8dfefcaeed22",
+    "duration_ms": 46620,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.121,
+   "flags": [],
+   "hash": "15a88517433c3d14",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 94,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/94.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/094.mp3",
+    "bytes": 454784,
+    "sha256": "a4b628277f938ad10d4891e6c6b42698152414decf5d119cd6043ebf3927fa96",
+    "duration_ms": 27756,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 27,
+   "fit_median": 0.108,
+   "flags": [],
+   "hash": "93d70e6da6276849",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 95,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/95.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/095.mp3",
+    "bytes": 637056,
+    "sha256": "6dc0c533003afc9ac2a86b57dc028849f89b5ae9ddf4c1208cb2af5560fb744a",
+    "duration_ms": 39132,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 34,
+   "fit_median": 0.106,
+   "flags": [],
+   "hash": "216647fb6b80e232",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 96,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/96.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/096.mp3",
+    "bytes": 1206400,
+    "sha256": "b3ce1b1dd3a59ed4c6143bb90b6e00168356a8ce10577f71633c00eaa046b2b9",
+    "duration_ms": 74808,
+    "format": "mp3"
+   },
+   "ayahs": 19,
+   "words": 72,
+   "fit_median": 0.153,
+   "flags": [],
+   "hash": "06e4942fef0af166",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 97,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/97.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/097.mp3",
+    "bytes": 594048,
+    "sha256": "1c135a18bedd8fda64eecb7f1bfe42c35180b6307899c9c1afaa986f141a0172",
+    "duration_ms": 36468,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 30,
+   "fit_median": 0.153,
+   "flags": [],
+   "hash": "4e14c24d19b9dfd1",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 98,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/98.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/098.mp3",
+    "bytes": 1718400,
+    "sha256": "2425979c1cf13d57fbd15a6344a0965430bc925cd53b72ee15305e7ede9bc338",
+    "duration_ms": 106812,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 94,
+   "fit_median": 0.11,
+   "flags": [],
+   "hash": "21127c73991ba007",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 99,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/99.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/099.mp3",
+    "bytes": 745600,
+    "sha256": "ae7d221bdd27fa9641101d92567d0ebe2a63856bc680448226891bf2d9d8b52c",
+    "duration_ms": 45972,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 36,
+   "fit_median": 0.148,
+   "flags": [],
+   "hash": "d6c2d95cc5dcb3c9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 100,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/100.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/100.mp3",
+    "bytes": 768128,
+    "sha256": "61928a13573f106b876fe80d0a743e3edd9343a02bf37fd06a3a201205f70ec7",
+    "duration_ms": 47412,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 40,
+   "fit_median": 0.069,
+   "flags": [],
+   "hash": "0872850409656a78",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 101,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/101.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/101.mp3",
+    "bytes": 712832,
+    "sha256": "fa0d227198b2a828bbb16b85fd296a38dca2d9a8c44f457f0d2cee67c4826849",
+    "duration_ms": 43956,
+    "format": "mp3"
+   },
+   "ayahs": 11,
+   "words": 36,
+   "fit_median": 0.101,
+   "flags": [],
+   "hash": "4525c09782b959a9",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 102,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/102.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/102.mp3",
+    "bytes": 596096,
+    "sha256": "a07f83a38afd22e8915bb7af0d1932285b76492e7913423cf87400a92b648ac3",
+    "duration_ms": 36576,
+    "format": "mp3"
+   },
+   "ayahs": 8,
+   "words": 28,
+   "fit_median": 0.068,
+   "flags": [],
+   "hash": "56310aa7d06f2f52",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 103,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/103.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/103.mp3",
+    "bytes": 336000,
+    "sha256": "d4ed16b2b039fdf6c154cffc3d2be3be60ec490bba31769057dd5eccc383e535",
+    "duration_ms": 20412,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 14,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "081db61598cc34fa",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 104,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/104.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/104.mp3",
+    "bytes": 632960,
+    "sha256": "a3026ec8284a0367e7ead1df8a7ac4455dabd8c5728af677fa617cdd65b8fcbd",
+    "duration_ms": 38916,
+    "format": "mp3"
+   },
+   "ayahs": 9,
+   "words": 33,
+   "fit_median": 0.129,
+   "flags": [],
+   "hash": "b4480f1fc2931aee",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 105,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/105.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/105.mp3",
+    "bytes": 467072,
+    "sha256": "c711f0a7dba1318fb7fa880110bb9a23228b9c6a5113dbe160d2b99bedf72b65",
+    "duration_ms": 28548,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "225cee4167b7d211",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 106,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/106.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/106.mp3",
+    "bytes": 426112,
+    "sha256": "1c3082214ca7435fa58a8021857df53a3357fae7ba7842d6782b088376428961",
+    "duration_ms": 25956,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 17,
+   "fit_median": 0.118,
+   "flags": [],
+   "hash": "f2f11fcef9b51cba",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 107,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/107.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/107.mp3",
+    "bytes": 477312,
+    "sha256": "5d597d9b59a57d98f74275dce4b9e133e505db1608480ef72b7b7034bf67ce39",
+    "duration_ms": 29196,
+    "format": "mp3"
+   },
+   "ayahs": 7,
+   "words": 25,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "12679f10f43e5354",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 108,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/108.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/108.mp3",
+    "bytes": 260224,
+    "sha256": "92e97740aaa2702f70fa1183e271ea9c81cb5479a72fd72c44562b9e4889653c",
+    "duration_ms": 15588,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 10,
+   "fit_median": 0.08,
+   "flags": [],
+   "hash": "38f1827d42ee7b7d",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 109,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/109.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/109.mp3",
+    "bytes": 544896,
+    "sha256": "141fa30274903f907c9bdfc633c2c4cb07d382938e33290dea5e3d6c534e0a19",
+    "duration_ms": 33408,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 26,
+   "fit_median": 0.026,
+   "flags": [],
+   "hash": "26b0cfd9e831dd8b",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 110,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/110.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/110.mp3",
+    "bytes": 395392,
+    "sha256": "144ae0a94b7ebc62c949877835e16e509e4c0a81425b88b058364ca916b1d6fd",
+    "duration_ms": 24084,
+    "format": "mp3"
+   },
+   "ayahs": 3,
+   "words": 19,
+   "fit_median": 0.115,
+   "flags": [],
+   "hash": "fd411bd27e75c6dc",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 111,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/111.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/111.mp3",
+    "bytes": 430208,
+    "sha256": "f25b3a2630030444b3c14386191b4031608ffae2329476def16428f320cac960",
+    "duration_ms": 26244,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.085,
+   "flags": [],
+   "hash": "59f2483d0d7dd492",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 112,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/112.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/112.mp3",
+    "bytes": 235648,
+    "sha256": "eba6d9840b5cf84594c6e4556a1935839e62f8308aab6d54777704807a469ca8",
+    "duration_ms": 14040,
+    "format": "mp3"
+   },
+   "ayahs": 4,
+   "words": 15,
+   "fit_median": 0.057,
+   "flags": [],
+   "hash": "ba8a376812207790",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 113,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/113.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/113.mp3",
+    "bytes": 381056,
+    "sha256": "dc26127a6a1e82fbbf29b2f0f1c287ec90972dd7a63f9570a768d582356dee62",
+    "duration_ms": 23220,
+    "format": "mp3"
+   },
+   "ayahs": 5,
+   "words": 23,
+   "fit_median": 0.063,
+   "flags": [],
+   "hash": "c4fbb202db4a74ae",
+   "version": "1.0.0"
+  },
+  {
+   "surah": 114,
+   "url": "recordings/muhammad-abd-al-kareem/surahs/114.json",
+   "audio": {
+    "url": "https://audio.mushaftajweed.com/muhammad-abd-al-kareem/114.mp3",
+    "bytes": 411776,
+    "sha256": "4e31cbd9a60ee04551e40abf56fbd2419d5f443cee62c6802861368a5c4cea4c",
+    "duration_ms": 25092,
+    "format": "mp3"
+   },
+   "ayahs": 6,
+   "words": 20,
+   "fit_median": 0.031,
+   "flags": [],
+   "hash": "1fbde0c89dbf2dae",
+   "version": "1.0.0"
+  }
+ ]
+}

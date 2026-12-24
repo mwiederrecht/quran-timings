@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 (source ecda0e7)
+
+- muhammad-abd-al-kareem 1.0.0: First published: 113 surahs.
+- muhammad-minshawi-r2 1.0.1: Metadata updated.
+
 ## 2026-12-24 (source 64642e4)
 
 - muhammad-minshawi-r2 1.0.0: First published: 114 surahs.
