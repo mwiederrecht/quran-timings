@@ -57,7 +57,8 @@ const TIM = join(snap, "data", "timings");
 
 // ------------------------------------------------------------- 2. helpers
 const RIWAYAH = { "Rewayat Hafs A'n Assem": { id: "hafs", name_en: "Hafs 'an 'Asim", name_ar: "حفص عن عاصم" } };
-const STYLE = { Murattal: "murattal", Mujawwad: "mujawwad", Muallim: "muallim" };
+const STYLE = { Murattal: "murattal", Mujawwad: "mujawwad", Muallim: "muallim",
+  "Almusshaf Al Mojawwad": "mujawwad", "Almusshaf Al Mo'lim": "muallim" };
 
 function gate(dir) {
   const c = readJSON(join(dir, "checks.json"));
