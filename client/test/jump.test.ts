@@ -7,6 +7,9 @@ import { frames, withSilence } from "../src/mp3.js";
 
 const V1 = join(__dirname, "..", "..", "v1");
 const load = (p: string) => JSON.parse(readFileSync(join(V1, p), "utf8"));
+let turn = 0;
+/** thousands of files: let the test runner breathe */
+const breathe = async () => { if (++turn % 100 === 0) await new Promise((ok) => setTimeout(ok)); };
 const audio = { url: "https://example.com/1.mp3", bytes: 10_000, sha256: "a".repeat(64), duration_ms: 60_000 };
 const table: JumpTable = { recording: "x-r1", surah: 1, audio, end: [60_000, 10_000], points: [[0, 100, 3], [4_000, 900, 20], [7_000, 1_500, 9], [11_000, 2_000, 4], [15_000, 3_000, 25], [30_000, 5_000, 18], [58_900, 9_900, 30]] };
 
@@ -69,8 +72,9 @@ describe("getJumpTable()", () => {
 
 describe("every published jump table", () => {
   const all = (load("recordings.json").recordings as { id: string }[]).flatMap(({ id }) => (load(`recordings/${id}.json`) as Recording).surahs.map((s) => ({ id, s })));
-  it("is there where the surah says so, fits the audio file, and has a place just before every ayah", () => {
+  it("is there where the surah says so, fits the audio file, and has a place just before every ayah", async () => {
     for (const { id, s } of all) {
+      await breathe();
       const f = `recordings/${id}/surahs/${s.surah}/jump.json`;
       expect(existsSync(join(V1, f)), f).toBe(s.jump === "table");
       if (s.jump !== "table") continue;
@@ -83,9 +87,10 @@ describe("every published jump table", () => {
       expect(Math.max(...j.points.map((p, i) => (j.points[i + 1]?.[0] ?? j.end[0]) - p[0])), f).toBeLessThan(8200);
       for (const a of t.ayahs) { const d = a.start - jumpPoint(j, a.start - 150).ms; expect(d >= 0 && d < 260 || a.start < 260, `${f} ayah ${a.ayah}: ${d}`).toBe(true); }
     }
-  }, 60_000);
-  it("cuts into pieces a browser can play, from every place, on a fast and on a slow line", () => {
+  }, 120_000);
+  it("cuts into pieces a browser can play, from every place, on a fast and on a slow line", async () => {
     for (const { id, s } of all) {
+      await breathe();
       if (s.jump !== "table") continue;
       const j: JumpTable = load(`recordings/${id}/surahs/${s.surah}/jump.json`), n = j.points.length, ms = (k: number) => (k < n ? j.points[k][0] : j.end[0]);
       for (const next of [[60_000, 150_000], [4_000, 10_000]]) for (let from = 0; from < n; from++) {
@@ -102,18 +107,22 @@ describe("every published jump table", () => {
 
 describe("the highlight follows the reciter", () => {
   const files = (load("recordings.json").recordings as { id: string }[]).flatMap(({ id }) => readdirSync(join(V1, "recordings", id, "surahs")).filter((f) => f.endsWith(".json")).map((f) => `recordings/${id}/surahs/${f}`));
-  it("back over an ayah boundary, on every word he repeats there", () => {
+  it("back over an ayah boundary, on every word he repeats there", async () => {
     let seen = 0;
     for (const f of files) {
+      await breathe();
       const t: SurahTimings = load(f);
       for (const p of t.repeats) for (const [ayah, word, start, end] of p.words) { expect(wordAt(t, (start + end) / 2, { hold: true }), f).toMatchObject({ ayah, word, repeat: true }); seen++; }
     }
     expect(seen).toBeGreaterThan(1000);
-  }, 60_000);
-  it("has no false step back in the first words of an ayah", () => {
-    for (const f of files) for (const a of (load(f) as SurahTimings).ayahs) {
-      const [p, q, r] = a.words;
-      if (r && p[2] - p[1] <= 40 && r[0] === p[0] && q[0] !== p[0]) throw new Error(`${f} ayah ${a.ayah}: ${JSON.stringify(a.words.slice(0, 4))}`);
+  }, 120_000);
+  it("has no false step back in the first words of an ayah", async () => {
+    for (const f of files) {
+      await breathe();
+      for (const a of (load(f) as SurahTimings).ayahs) {
+        const [p, q, r] = a.words;
+        if (r && p[2] - p[1] <= 40 && r[0] === p[0] && q[0] !== p[0]) throw new Error(`${f} ayah ${a.ayah}: ${JSON.stringify(a.words.slice(0, 4))}`);
+      }
     }
-  }, 60_000);
+  }, 120_000);
 });

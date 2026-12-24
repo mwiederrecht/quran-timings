@@ -305,7 +305,9 @@ class TablePlayer implements Player {
   private async fetchPiece(i: number, from: number, [min, max]: number[], signal: AbortSignal): Promise<Piece> {
     const t = this.table!, { url, bytes: size } = t.audio, next = pieceEnd(t, i, from, min, max);
     const [a, first] = t.points[i], [b, last] = next < t.points.length ? t.points[next] : t.end, t0 = now();
-    const r = await fetch(url, { headers: { Range: `bytes=${first}-${last - 1}` }, signal });
+    const r = await fetch(url, { headers: { Range: `bytes=${first}-${last - 1}` }, signal }).catch((e) => {
+      throw isAbort(e) ? e : new TimingsError("The audio could not be fetched: no connection, or the publisher's server does not let web pages read its files (source.audio_server.cross_origin in the recording)", undefined, url);
+    });
     if (r.status !== 206) { r.body?.cancel().catch(() => {}); throw new TimingsError(r.status === 200 ? "The publisher's server did not give a part of the file" : `HTTP ${r.status} for ${url}`, r.status, url); }
     const total = r.headers.get("Content-Range")?.split("/")[1];
     const bytes = new Uint8Array(await r.arrayBuffer()), f = frames(bytes);

@@ -105,7 +105,7 @@ If you only ever play a surah from its beginning, skip this section.
 
 To start at 13:05, a player has to know which byte of the mp3 that is. If the file has one constant
 bitrate, that is simple arithmetic and every player gets it right. But some publishers' files change
-bitrate on the way, or were joined from parts. There most browsers guess, and the sound can start
+bitrate on the way, or were joined from parts. There a browser may guess, and the sound can start
 seconds away from the ayah **while the player's clock says it is in the right place**, so the wrong words
 light up. The timings are right; the jump is wrong.
 
@@ -165,8 +165,8 @@ to PCM anyway (ffmpeg, a video editor), you do not need the table: count samples
 
 **What the publisher's server allows** is in `source.audio_server` of `recordings/{id}.json`:
 `byte_ranges` (it gives parts of a file) and `cross_origin` (a web page may read the bytes, not only play them).
-The table is of use only where `byte_ranges` is true, and in a web page only where both are. Both are true for every recording
-in the library so far; they are listed because servers differ and can change.
+The table is of use only where `byte_ranges` is true, and in a web page only where both are. Read them rather than assume:
+publishers' servers differ. Missing: not every file of the recording has been checked yet.
 
 ## Ayah starts only
 

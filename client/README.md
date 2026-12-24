@@ -123,7 +123,8 @@ player.addEventListener("timeupdate", () => { if (player.currentTime * 1000 >= e
 How it plays a file with a table: it asks the publisher's server for the bytes from the right place on, in pieces that end where
 the reciter is silent, and plays them one after the other; the sound itself is not changed. If your site has a Content Security Policy, allow
 `media-src blob:` and the publisher in `connect-src` (now `https://cdn.mp3quran.net`).
-If the publisher ever changes the file, it stops with an error rather than play the wrong ayah.
+In Safari the sound of such a file starts about a second after the jump, and there can be a pause of 0.1 to 0.2 seconds where two pieces
+meet (at a breath, once every minute or two). If the publisher ever changes the file, it stops with an error rather than play the wrong ayah.
 
 Not in a browser (React Native, a server, your own audio engine)? `jumpPoint(table, ms)` gives `{ ms, byte }`: where to start reading
 the file, and the time of the sound there. The steps are in the

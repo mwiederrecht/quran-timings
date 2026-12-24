@@ -38,9 +38,10 @@ describe("time lookups", () => {
 
 describe("every published surah is well formed", () => {
   const ids = (load("recordings.json").recordings as { id: string }[]).map((r) => r.id);
-  it("times are ordered, inside the audio, ayahs complete", () => {
+  it("times are ordered, inside the audio, ayahs complete", async () => {
     let files = 0;
     for (const id of ids) {
+      await new Promise((ok) => setTimeout(ok));   // thousands of files: let the test runner breathe
       for (const f of readdirSync(join(V1, "recordings", id, "surahs")).filter((f) => f.endsWith(".json"))) {
         const t: SurahTimings = load(`recordings/${id}/surahs/${f}`);
         files++;

@@ -3,9 +3,11 @@
 ## 2026-12-24 (npm quran-timings 0.3.0, API v1)
 
 - New: every surah says whether a player can start its audio file in the middle by itself (`jump`: `"plain"` or `"table"`), and
-  `recordings/{id}/surahs/{n}/jump.json` gives exact places to start for the files where it cannot. The timings themselves are unchanged.
+  `recordings/{id}/surahs/{n}/jump.json` gives exact places to start for the files where it cannot.
+- Corrected: where the reciter goes back over the boundary of two ayahs, some ayahs began with 20 ms slivers of their first words, so a
+  highlight stepped back although he repeated nothing there. Ayah starts and ends are unchanged.
 - New in `recordings/{id}.json`: `source.audio_server`, what the publisher's server allows.
-- npm 0.3.0: `createPlayer()` starts and jumps exactly in every file; `getJumpTable()`, `jumpPoint()`. Nothing else changes.
+- npm 0.3.0: `createPlayer()` starts and jumps exactly in every file; `getJumpTable()`, `jumpPoint()`. Everything from 0.2.0 works as before.
 
 ## 2026-12-24 (source 64642e4)
 

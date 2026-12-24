@@ -56,6 +56,7 @@ footer p{max-width:none}
 .demo label{font-weight:600;font-size:.9rem;display:block;margin-bottom:.25rem}
 .demo select{font:inherit;padding:.45rem .5rem;border:1px solid #b9bec9;border-radius:6px;background:#fff;min-width:12rem;max-width:100%}
 .demo .controls{display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-end}
+.demo .controls>div{min-width:0;max-width:100%}
 .demo audio{width:100%;margin-top:1rem}
 .demo audio[hidden],.demo .bar[hidden]{display:none}
 .demo .bar{display:flex;gap:.8rem;align-items:center;margin-top:1rem;min-height:54px}
