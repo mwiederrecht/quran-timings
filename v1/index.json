@@ -25,6 +25,7 @@
   "recording_ayahs": "recordings/{id}/ayahs.json",
   "surah_ayahs_all_recordings": "surahs/{n}/ayahs.json",
   "letters": "recordings/{id}/surahs/{n}/letters.json (beta)",
+  "jump_table": "recordings/{id}/surahs/{n}/jump.json (surahs whose jump is \"table\")",
   "exports": "export/{id}/{n}/{words.vtt|ayahs.vtt|words.srt|ayahs.srt|lyrics.lrc|qf.json|tanzil.txt}",
   "bundle": "recordings/{id}/bundle.json",
   "who_covers_surah": "surahs/{n}.json",
@@ -33,178 +34,178 @@
  "recordings": [
   {
    "id": "abdulaziz-turki-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdulbari-muhammad-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdulbari-thubaiti-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-24"
-  },
-  {
-   "id": "abdulhadi-kanakeri-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdullah-abdal-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "abdullah-ghailan-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdullah-juhani-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-23"
-  },
-  {
-   "id": "abdulmohsen-harthi-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdulrahman-oosi-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "abdulrasheed-sufi-r3",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "adel-rayyan-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "badr-turki-r1",
-   "version": "1.1.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "fahad-kandari-r1",
-   "version": "1.1.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "fares-abbad-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-23"
-  },
-  {
-   "id": "hazza-balushi-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "idrees-abkar-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "islam-sobhi-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "jamal-abdullah-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "khalid-abdulkafi-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "khalid-jalil-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-23"
-  },
-  {
-   "id": "muhammad-abd-al-kareem",
-   "version": "1.0.0",
-   "updated": "2026-12-24"
-  },
-  {
-   "id": "muhammad-luhaidan-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
-  },
-  {
-   "id": "muhammad-ayyub-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-23"
-  },
-  {
-   "id": "muhammad-jibreel-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-24"
-  },
-  {
-   "id": "muhammad-minshawi-r2",
    "version": "1.0.1",
    "updated": "2026-12-24"
   },
   {
+   "id": "abdulbari-muhammad-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdulbari-thubaiti-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdulhadi-kanakeri-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdullah-abdal-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdullah-ghailan-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdullah-juhani-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdulmohsen-harthi-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdulrahman-oosi-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "abdulrasheed-sufi-r3",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "adel-rayyan-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "badr-turki-r1",
+   "version": "1.1.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "fahad-kandari-r1",
+   "version": "1.2.0",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "fares-abbad-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "hazza-balushi-r1",
+   "version": "1.1.0",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "idrees-abkar-r1",
+   "version": "1.1.0",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "islam-sobhi-r1",
+   "version": "1.1.0",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "jamal-abdullah-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "khalid-abdulkafi-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "khalid-jalil-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "muhammad-abd-al-kareem",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "muhammad-luhaidan-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "muhammad-ayyub-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "muhammad-jibreel-r1",
+   "version": "1.0.1",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "muhammad-minshawi-r2",
+   "version": "1.0.2",
+   "updated": "2026-12-24"
+  },
+  {
    "id": "mukhtar-haj-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "mustafa-ismail-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-23"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "nasser-qatami-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-22"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "saber-abdulhakam-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "saber-abdulhakam-r2",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "salah-budair-r1",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "updated": "2026-12-24"
   },
   {
    "id": "saleh-sahood-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "sayed-ramadan-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "shirzad-taher-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   },
   {
    "id": "zain-ahmad-r1",
-   "version": "1.0.0",
-   "updated": "2026-12-21"
+   "version": "1.0.1",
+   "updated": "2026-12-24"
   }
  ]
 }

@@ -21,7 +21,11 @@
   },
   "qf_recitation_id": null,
   "qul_recitation_id": 9,
-  "name_as_published": "Mohammed Siddiq Al-Minshawi"
+  "name_as_published": "Mohammed Siddiq Al-Minshawi",
+  "audio_server": {
+   "byte_ranges": true,
+   "cross_origin": true
+  }
  },
  "licence": {
   "timings": "CC-BY-4.0",
@@ -182,9 +186,15 @@
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
   "source_commit": "ecda0e7a1e053aecaea954de112fd25c44202941"
  },
- "version": "1.0.1",
+ "version": "1.0.2",
  "updated": "2026-12-24",
  "changelog": [
+  {
+   "version": "1.0.2",
+   "date": "2026-12-24",
+   "changes": "jumps checked in 114 surahs, 5 with a jump table; timings unchanged.",
+   "source_commit": "ecda0e7"
+  },
   {
    "version": "1.0.1",
    "date": "2026-12-24",
@@ -215,6 +225,7 @@
    "flags": [
     "7 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "8e6e15d8da136897",
    "version": "1.0.0"
@@ -235,6 +246,7 @@
    "flags": [
     "77 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "4f14607e51203236",
    "version": "1.0.0"
@@ -257,6 +269,7 @@
     "1 gap(s) over 25 s between words",
     "32 stretch(es) of speech not in the text; 1 gap(s) over 25 s between words"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "e029a7cc8ddf676c",
    "version": "1.0.0"
@@ -277,6 +290,7 @@
    "flags": [
     "36 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "8259f6730d56fa6b",
    "version": "1.0.0"
@@ -297,6 +311,7 @@
    "flags": [
     "19 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "848b8c6930b81d01",
    "version": "1.0.0"
@@ -317,6 +332,7 @@
    "flags": [
     "32 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "382a2f916bbb2150",
    "version": "1.0.0"
@@ -337,6 +353,7 @@
    "flags": [
     "30 stretch(es) of speech not in the text"
    ],
+   "jump": "table",
    "has_letters": true,
    "hash": "a53a5adc186bda50",
    "version": "1.0.0"
@@ -357,6 +374,7 @@
    "flags": [
     "21 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "d89dbc2750d7edcf",
    "version": "1.0.0"
@@ -377,6 +395,7 @@
    "flags": [
     "37 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "c0815c2f9413c9c6",
    "version": "1.0.0"
@@ -397,6 +416,7 @@
    "flags": [
     "19 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "8e15db08256cd755",
    "version": "1.0.0"
@@ -417,6 +437,7 @@
    "flags": [
     "13 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "b12ce66d53353ab8",
    "version": "1.0.0"
@@ -437,6 +458,7 @@
    "flags": [
     "47 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2c93e2d298ec2029",
    "version": "1.0.0"
@@ -457,6 +479,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "c5eaff5d4161c760",
    "version": "1.0.0"
@@ -477,6 +500,7 @@
    "flags": [
     "6 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "59dde4b0c9d628fd",
    "version": "1.0.0"
@@ -497,6 +521,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "50275710060030e8",
    "version": "1.0.0"
@@ -517,6 +542,7 @@
    "flags": [
     "18 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "7121945309c89022",
    "version": "1.0.0"
@@ -537,6 +563,7 @@
    "flags": [
     "14 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "976aceba1d5a26b7",
    "version": "1.0.0"
@@ -557,6 +584,7 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "81d4141c0368a7d1",
    "version": "1.0.0"
@@ -577,6 +605,7 @@
    "flags": [
     "4 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "9e6ba7cf959c460b",
    "version": "1.0.0"
@@ -597,6 +626,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "bb60a0e51d2b8201",
    "version": "1.0.0"
@@ -617,6 +647,7 @@
    "flags": [
     "6 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2b48b219b002bc85",
    "version": "1.0.0"
@@ -637,6 +668,7 @@
    "flags": [
     "34 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "3873dde608907568",
    "version": "1.0.0"
@@ -660,6 +692,7 @@
     "1 gap(s) over 25 s between words",
     "120 stretch(es) of speech not in the text; 23 verse(s) too short for their text (missing audio?); 1 gap(s) over 25 s between words"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "136b33644368cdb2",
    "version": "1.0.0"
@@ -680,6 +713,7 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "fc8502fe3f1f6695",
    "version": "1.0.0"
@@ -700,6 +734,7 @@
    "flags": [
     "17 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "673bec203240c05d",
    "version": "1.0.0"
@@ -720,6 +755,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2220ffe83257fc98",
    "version": "1.0.0"
@@ -740,6 +776,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "3914641b5c617417",
    "version": "1.0.0"
@@ -760,6 +797,7 @@
    "flags": [
     "9 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "a4e1760e0b8f472a",
    "version": "1.0.0"
@@ -780,6 +818,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "60b6e4e15b54e849",
    "version": "1.0.0"
@@ -800,6 +839,7 @@
    "flags": [
     "18 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "44a7a5e10fef1e6f",
    "version": "1.0.0"
@@ -820,6 +860,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "9d27ae5740af5b2b",
    "version": "1.0.0"
@@ -840,6 +881,7 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "6cc95cb6f051eac1",
    "version": "1.0.0"
@@ -860,6 +902,7 @@
    "flags": [
     "34 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "897cd773b75264a1",
    "version": "1.0.0"
@@ -880,6 +923,7 @@
    "flags": [
     "7 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "b71bff46483d6bbb",
    "version": "1.0.0"
@@ -900,6 +944,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "e2d8b9af4afdecb6",
    "version": "1.0.0"
@@ -920,6 +965,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "6c4ffb6f6a6e72cf",
    "version": "1.0.0"
@@ -940,6 +986,7 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "9f307d54e071a9c1",
    "version": "1.0.0"
@@ -960,6 +1007,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "d07b4471dee23109",
    "version": "1.0.0"
@@ -980,6 +1028,7 @@
    "flags": [
     "53 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "f38441b4931e37f9",
    "version": "1.0.0"
@@ -1000,6 +1049,7 @@
    "flags": [
     "36 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "27c619bee612b343",
    "version": "1.0.0"
@@ -1020,6 +1070,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "36e2ee75351546ee",
    "version": "1.0.0"
@@ -1040,6 +1091,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "table",
    "has_letters": true,
    "hash": "736f363280da093d",
    "version": "1.0.0"
@@ -1060,6 +1112,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "88e62d421b9b9e04",
    "version": "1.0.0"
@@ -1080,6 +1133,7 @@
    "flags": [
     "8 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "0544656fe0dcf087",
    "version": "1.0.0"
@@ -1100,6 +1154,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "c2cb9353f642d046",
    "version": "1.0.0"
@@ -1120,6 +1175,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "table",
    "has_letters": true,
    "hash": "d630bf6cae1b6c24",
    "version": "1.0.0"
@@ -1140,6 +1196,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "c2a885fda71aff1e",
    "version": "1.0.0"
@@ -1160,6 +1217,7 @@
    "flags": [
     "4 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "1f77078aefd18b82",
    "version": "1.0.0"
@@ -1180,6 +1238,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "1be8f4456958cdcd",
    "version": "1.0.0"
@@ -1202,6 +1261,7 @@
     "speech before the text (16 letters)",
     "3 stretch(es) of speech not in the text; speech before the text (16 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "7eb82aa9f6ecd9d8",
    "version": "1.0.0"
@@ -1222,6 +1282,7 @@
    "flags": [
     "14 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "08b6494c2e01139e",
    "version": "1.0.0"
@@ -1242,6 +1303,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "eddcf872aeb246b7",
    "version": "1.0.0"
@@ -1262,6 +1324,7 @@
    "flags": [
     "11 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "46d83092eca093bc",
    "version": "1.0.0"
@@ -1282,6 +1345,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "1821c4a949e89a92",
    "version": "1.0.0"
@@ -1302,6 +1366,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "33f4c34ceeaffaaf",
    "version": "1.0.0"
@@ -1320,6 +1385,7 @@
    "words": 379,
    "fit_median": 0.108,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "e86b2200dc6de34d",
    "version": "1.0.0"
@@ -1340,6 +1406,7 @@
    "flags": [
     "18 stretch(es) of speech not in the text"
    ],
+   "jump": "table",
    "has_letters": true,
    "hash": "ddcc1b51006d2325",
    "version": "1.0.0"
@@ -1360,6 +1427,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "a54c471d4c8c2a50",
    "version": "1.0.0"
@@ -1380,6 +1448,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "9b72dc43231ad2fc",
    "version": "1.0.0"
@@ -1400,6 +1469,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2d9d96400730e320",
    "version": "1.0.0"
@@ -1418,6 +1488,7 @@
    "words": 221,
    "fit_median": 0.102,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "05e38b6b6b75479e",
    "version": "1.0.0"
@@ -1440,6 +1511,7 @@
     "speech before the text (22 letters)",
     "3 stretch(es) of speech not in the text; speech before the text (22 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "63432346b82a066b",
    "version": "1.0.0"
@@ -1460,6 +1532,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "c56abb7cb58cdd13",
    "version": "1.0.0"
@@ -1480,6 +1553,7 @@
    "flags": [
     "6 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2e40a1d4fb6d3b33",
    "version": "1.0.0"
@@ -1498,6 +1572,7 @@
    "words": 287,
    "fit_median": 0.093,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "a147eb7d1d98d99f",
    "version": "1.0.0"
@@ -1518,6 +1593,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "e6ee17cf78fdfd36",
    "version": "1.0.0"
@@ -1538,6 +1614,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "1e223d144d5b18f4",
    "version": "1.0.0"
@@ -1556,6 +1633,7 @@
    "words": 300,
    "fit_median": 0.097,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "f60f34755993e755",
    "version": "1.0.0"
@@ -1576,6 +1654,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "4aabcd6b971fb709",
    "version": "1.0.0"
@@ -1596,6 +1675,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "d60bbdab4b50b906",
    "version": "1.0.0"
@@ -1618,6 +1698,7 @@
     "speech before the text (22 letters)",
     "4 stretch(es) of speech not in the text; speech before the text (22 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "defa23c9b7f27744",
    "version": "1.0.0"
@@ -1638,6 +1719,7 @@
    "flags": [
     "speech before the text (16 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "18fdd288ef23ef9e",
    "version": "1.0.0"
@@ -1658,6 +1740,7 @@
    "flags": [
     "4 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "ce090e08ba3fecc8",
    "version": "1.0.0"
@@ -1678,6 +1761,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "73baef8e34a73263",
    "version": "1.0.0"
@@ -1696,6 +1780,7 @@
    "words": 164,
    "fit_median": 0.139,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "15f25f747b4b7e08",
    "version": "1.0.0"
@@ -1716,6 +1801,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "b5221601278518e2",
    "version": "1.0.0"
@@ -1736,6 +1822,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "5564aceb7b36c432",
    "version": "1.0.0"
@@ -1756,6 +1843,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "89e675ef1fdf0e22",
    "version": "1.0.0"
@@ -1774,6 +1862,7 @@
    "words": 179,
    "fit_median": 0.113,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "072575099fc8e40a",
    "version": "1.0.0"
@@ -1792,6 +1881,7 @@
    "words": 133,
    "fit_median": 0.116,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "142c02176001d7cf",
    "version": "1.0.0"
@@ -1812,6 +1902,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "507a94b78cbdf5d0",
    "version": "1.0.0"
@@ -1832,6 +1923,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "9d18463a2ca8be8d",
    "version": "1.0.0"
@@ -1854,6 +1946,7 @@
     "speech before the text (19 letters)",
     "3 stretch(es) of speech not in the text; speech before the text (19 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "930d9cb3c3014d86",
    "version": "1.0.0"
@@ -1874,6 +1967,7 @@
    "flags": [
     "speech before the text (15 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "e3f0e4c6a3baeda4",
    "version": "1.0.0"
@@ -1894,6 +1988,7 @@
    "flags": [
     "6 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "ebb4ca2679aad385",
    "version": "1.0.0"
@@ -1914,6 +2009,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "a8d791bf0b095fde",
    "version": "1.0.0"
@@ -1932,6 +2028,7 @@
    "words": 72,
    "fit_median": 0.134,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "567b4597020358ed",
    "version": "1.0.0"
@@ -1952,6 +2049,7 @@
    "flags": [
     "5 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "6345322066d2cd0f",
    "version": "1.0.0"
@@ -1972,6 +2070,7 @@
    "flags": [
     "7 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "fa1523d9d367d7e7",
    "version": "1.0.0"
@@ -1992,6 +2091,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "f0d1c111d6710416",
    "version": "1.0.0"
@@ -2010,6 +2110,7 @@
    "words": 54,
    "fit_median": 0.114,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "00f02eb424b2d785",
    "version": "1.0.0"
@@ -2028,6 +2129,7 @@
    "words": 71,
    "fit_median": 0.159,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "caa56f6ea35df2d8",
    "version": "1.0.0"
@@ -2050,6 +2152,7 @@
     "speech after the text (15 letters)",
     "1 stretch(es) of speech not in the text; speech after the text (15 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "056b7ec956022ccc",
    "version": "1.0.0"
@@ -2068,6 +2171,7 @@
    "words": 27,
    "fit_median": 0.116,
    "flags": [],
+   "jump": "table",
    "has_letters": true,
    "hash": "35d41d216796f01c",
    "version": "1.0.0"
@@ -2088,6 +2192,7 @@
    "flags": [
     "4 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "728f16e03d24fae9",
    "version": "1.0.0"
@@ -2108,6 +2213,7 @@
    "flags": [
     "speech after the text (43 letters)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "7fc40c88f1df6ac7",
    "version": "1.0.0"
@@ -2128,6 +2234,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "fbdf98ebd5b383b8",
    "version": "1.0.0"
@@ -2146,6 +2253,7 @@
    "words": 94,
    "fit_median": 0.102,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "46fc02792780efdb",
    "version": "1.0.0"
@@ -2166,6 +2274,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "051d22cb2ac5f07a",
    "version": "1.0.0"
@@ -2184,6 +2293,7 @@
    "words": 40,
    "fit_median": 0.112,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "bc9d4a55869823bb",
    "version": "1.0.0"
@@ -2204,6 +2314,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "321f80f85b783a6e",
    "version": "1.0.0"
@@ -2224,6 +2335,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "4bea54863b7cafd2",
    "version": "1.0.0"
@@ -2244,6 +2356,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "5a1b023454ad5c41",
    "version": "1.0.0"
@@ -2262,6 +2375,7 @@
    "words": 33,
    "fit_median": 0.113,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "412ff9569e2f618e",
    "version": "1.0.0"
@@ -2280,6 +2394,7 @@
    "words": 23,
    "fit_median": 0.148,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "a80a7992a35903d5",
    "version": "1.0.0"
@@ -2300,6 +2415,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "96240baa47b94bd3",
    "version": "1.0.0"
@@ -2318,6 +2434,7 @@
    "words": 25,
    "fit_median": 0.149,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "eab6b6474cbf8af9",
    "version": "1.0.0"
@@ -2338,6 +2455,7 @@
    "flags": [
     "poor overall fit 0.182 (reciter median 0.10)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "2c16b2dd93ba391d",
    "version": "1.0.0"
@@ -2356,6 +2474,7 @@
    "words": 26,
    "fit_median": 0.11,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "f6bab112052f7713",
    "version": "1.0.0"
@@ -2374,6 +2493,7 @@
    "words": 19,
    "fit_median": 0.143,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "ef9af32095f5541f",
    "version": "1.0.0"
@@ -2392,6 +2512,7 @@
    "words": 23,
    "fit_median": 0.076,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "b4f5a871c50b1e6d",
    "version": "1.0.0"
@@ -2412,6 +2533,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "bf6fa80f47336fbc",
    "version": "1.0.0"
@@ -2430,6 +2552,7 @@
    "words": 23,
    "fit_median": 0.098,
    "flags": [],
+   "jump": "plain",
    "has_letters": true,
    "hash": "bce9b2dbe61ea1b1",
    "version": "1.0.0"
@@ -2450,6 +2573,7 @@
    "flags": [
     "poor overall fit 0.177 (reciter median 0.10)"
    ],
+   "jump": "plain",
    "has_letters": true,
    "hash": "40c996ae9984e8f7",
    "version": "1.0.0"

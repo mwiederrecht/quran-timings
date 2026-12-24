@@ -21,7 +21,11 @@
   },
   "qf_recitation_id": null,
   "qul_recitation_id": null,
-  "name_as_published": "Abdulrahman Aloosi"
+  "name_as_published": "Abdulrahman Aloosi",
+  "audio_server": {
+   "byte_ranges": true,
+   "cross_origin": true
+  }
  },
  "licence": {
   "timings": "CC-BY-4.0",
@@ -182,9 +186,15 @@
   "word_numbering": "Quran Foundation word positions (quran.com API v4, words=true, end-of-ayah marker excluded); 1-based within each ayah",
   "source_commit": "ecda0e7a1e053aecaea954de112fd25c44202941"
  },
- "version": "1.0.0",
- "updated": "2026-12-21",
+ "version": "1.0.1",
+ "updated": "2026-12-24",
  "changelog": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-24",
+   "changes": "jumps checked in 114 surahs; timings unchanged.",
+   "source_commit": "ecda0e7"
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-21",
@@ -209,6 +219,7 @@
    "flags": [
     "poor overall fit 0.099 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "97e126f8716417fc",
    "version": "1.0.0"
   },
@@ -228,6 +239,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "607af981e3ee1ce3",
    "version": "1.0.0"
   },
@@ -245,6 +257,7 @@
    "words": 3481,
    "fit_median": 0.049,
    "flags": [],
+   "jump": "plain",
    "hash": "7fd8dc96b34488a1",
    "version": "1.0.0"
   },
@@ -262,6 +275,7 @@
    "words": 3747,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "e25abe99445d0ecd",
    "version": "1.0.0"
   },
@@ -279,6 +293,7 @@
    "words": 2804,
    "fit_median": 0.053,
    "flags": [],
+   "jump": "plain",
    "hash": "55b2655ebd375685",
    "version": "1.0.0"
   },
@@ -296,6 +311,7 @@
    "words": 3050,
    "fit_median": 0.047,
    "flags": [],
+   "jump": "plain",
    "hash": "07b88c192cfbfb56",
    "version": "1.0.0"
   },
@@ -315,6 +331,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "5caec2d04b7684b6",
    "version": "1.0.0"
   },
@@ -334,6 +351,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "679c67cb57ca8248",
    "version": "1.0.0"
   },
@@ -353,6 +371,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "74fb3200bec2e287",
    "version": "1.0.0"
   },
@@ -370,6 +389,7 @@
    "words": 1833,
    "fit_median": 0.052,
    "flags": [],
+   "jump": "plain",
    "hash": "a8a32b84713a9760",
    "version": "1.0.0"
   },
@@ -387,6 +407,7 @@
    "words": 1917,
    "fit_median": 0.055,
    "flags": [],
+   "jump": "plain",
    "hash": "e4c4ff1a2e21ba28",
    "version": "1.0.0"
   },
@@ -406,6 +427,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "dccc15fafe021b4a",
    "version": "1.0.0"
   },
@@ -423,6 +445,7 @@
    "words": 853,
    "fit_median": 0.04,
    "flags": [],
+   "jump": "plain",
    "hash": "d4730d8492e51567",
    "version": "1.0.0"
   },
@@ -442,6 +465,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "20219274a62371a0",
    "version": "1.0.0"
   },
@@ -459,6 +483,7 @@
    "words": 655,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "c78e364b0a682cc6",
    "version": "1.0.0"
   },
@@ -478,6 +503,7 @@
    "flags": [
     "6 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "7e3c002de413f2d2",
    "version": "1.0.0"
   },
@@ -497,6 +523,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "1d6a67799f64d2d9",
    "version": "1.0.0"
   },
@@ -514,6 +541,7 @@
    "words": 1579,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "ac5fc7f8b92f369f",
    "version": "1.0.0"
   },
@@ -531,6 +559,7 @@
    "words": 961,
    "fit_median": 0.039,
    "flags": [],
+   "jump": "plain",
    "hash": "9619414bd0aeabb5",
    "version": "1.0.0"
   },
@@ -548,6 +577,7 @@
    "words": 1335,
    "fit_median": 0.066,
    "flags": [],
+   "jump": "plain",
    "hash": "0a30bb5529d4e125",
    "version": "1.0.0"
   },
@@ -565,6 +595,7 @@
    "words": 1169,
    "fit_median": 0.042,
    "flags": [],
+   "jump": "plain",
    "hash": "4e1e9576cfe5b757",
    "version": "1.0.0"
   },
@@ -584,6 +615,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "b32c69f6f59bbf82",
    "version": "1.0.0"
   },
@@ -601,6 +633,7 @@
    "words": 1050,
    "fit_median": 0.039,
    "flags": [],
+   "jump": "plain",
    "hash": "f97adb9ee52f9aa1",
    "version": "1.0.0"
   },
@@ -620,6 +653,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "a05dcd94fdc259e7",
    "version": "1.0.0"
   },
@@ -637,6 +671,7 @@
    "words": 893,
    "fit_median": 0.056,
    "flags": [],
+   "jump": "plain",
    "hash": "d9913f73072410f6",
    "version": "1.0.0"
   },
@@ -654,6 +689,7 @@
    "words": 1318,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "5d97587d9fe0e517",
    "version": "1.0.0"
   },
@@ -671,6 +707,7 @@
    "words": 1151,
    "fit_median": 0.04,
    "flags": [],
+   "jump": "plain",
    "hash": "2e210ff2d1224c0f",
    "version": "1.0.0"
   },
@@ -690,6 +727,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "f3acdd2aa2f1d833",
    "version": "1.0.0"
   },
@@ -709,6 +747,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "813d4365ed9ce613",
    "version": "1.0.0"
   },
@@ -728,6 +767,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "ec3e5c515fd70a28",
    "version": "1.0.0"
   },
@@ -745,6 +785,7 @@
    "words": 546,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "d31108b72b4844f1",
    "version": "1.0.0"
   },
@@ -762,6 +803,7 @@
    "words": 372,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "5b366eceb3f45821",
    "version": "1.0.0"
   },
@@ -781,6 +823,7 @@
    "flags": [
     "3 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "85d8a5693a6dcd5e",
    "version": "1.0.0"
   },
@@ -798,6 +841,7 @@
    "words": 883,
    "fit_median": 0.058,
    "flags": [],
+   "jump": "plain",
    "hash": "d67d0e00525cc80e",
    "version": "1.0.0"
   },
@@ -815,6 +859,7 @@
    "words": 775,
    "fit_median": 0.046,
    "flags": [],
+   "jump": "plain",
    "hash": "bec1c6f6a8bf9181",
    "version": "1.0.0"
   },
@@ -832,6 +877,7 @@
    "words": 725,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "096acc056b1fedfc",
    "version": "1.0.0"
   },
@@ -849,6 +895,7 @@
    "words": 860,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "2b9b999a30246f6c",
    "version": "1.0.0"
   },
@@ -866,6 +913,7 @@
    "words": 733,
    "fit_median": 0.05,
    "flags": [],
+   "jump": "plain",
    "hash": "944ed6436b1cd3bb",
    "version": "1.0.0"
   },
@@ -885,6 +933,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "c67eb4a847a7bcd0",
    "version": "1.0.0"
   },
@@ -904,6 +953,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "a64099c86ccfa3e6",
    "version": "1.0.0"
   },
@@ -921,6 +971,7 @@
    "words": 794,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "9cb99ee13dd5fcb0",
    "version": "1.0.0"
   },
@@ -938,6 +989,7 @@
    "words": 860,
    "fit_median": 0.041,
    "flags": [],
+   "jump": "plain",
    "hash": "5b95d0c93ce609a0",
    "version": "1.0.0"
   },
@@ -955,6 +1007,7 @@
    "words": 830,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "b1d3d5fe64156c39",
    "version": "1.0.0"
   },
@@ -972,6 +1025,7 @@
    "words": 346,
    "fit_median": 0.049,
    "flags": [],
+   "jump": "plain",
    "hash": "e44684cd75aa95a1",
    "version": "1.0.0"
   },
@@ -991,6 +1045,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "52b02242e7ea5fec",
    "version": "1.0.0"
   },
@@ -1010,6 +1065,7 @@
    "flags": [
     "2 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "900a16184409aff3",
    "version": "1.0.0"
   },
@@ -1027,6 +1083,7 @@
    "words": 539,
    "fit_median": 0.058,
    "flags": [],
+   "jump": "plain",
    "hash": "71e24ad529a92ef2",
    "version": "1.0.0"
   },
@@ -1044,6 +1101,7 @@
    "words": 560,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "b37aea784211c628",
    "version": "1.0.0"
   },
@@ -1061,6 +1119,7 @@
    "words": 347,
    "fit_median": 0.041,
    "flags": [],
+   "jump": "plain",
    "hash": "1747a3cdc9edef72",
    "version": "1.0.0"
   },
@@ -1078,6 +1137,7 @@
    "words": 373,
    "fit_median": 0.05,
    "flags": [],
+   "jump": "plain",
    "hash": "7dfebeaa6b88917f",
    "version": "1.0.0"
   },
@@ -1095,6 +1155,7 @@
    "words": 360,
    "fit_median": 0.031,
    "flags": [],
+   "jump": "plain",
    "hash": "9f82bfce33c6e523",
    "version": "1.0.0"
   },
@@ -1112,6 +1173,7 @@
    "words": 312,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "47793206d604d8f2",
    "version": "1.0.0"
   },
@@ -1131,6 +1193,7 @@
    "flags": [
     "poor overall fit 0.096 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "52a810faf387d3ee",
    "version": "1.0.0"
   },
@@ -1148,6 +1211,7 @@
    "words": 342,
    "fit_median": 0.065,
    "flags": [],
+   "jump": "plain",
    "hash": "9e8063a3e4a3e6ad",
    "version": "1.0.0"
   },
@@ -1165,6 +1229,7 @@
    "words": 351,
    "fit_median": 0.034,
    "flags": [],
+   "jump": "plain",
    "hash": "f2a57fdbffaa2231",
    "version": "1.0.0"
   },
@@ -1182,6 +1247,7 @@
    "words": 379,
    "fit_median": 0.034,
    "flags": [],
+   "jump": "plain",
    "hash": "ce5a8b20b1b7e67b",
    "version": "1.0.0"
   },
@@ -1201,6 +1267,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "b9662a398f29f61f",
    "version": "1.0.0"
   },
@@ -1218,6 +1285,7 @@
    "words": 472,
    "fit_median": 0.056,
    "flags": [],
+   "jump": "plain",
    "hash": "53e927f4dd46e9c2",
    "version": "1.0.0"
   },
@@ -1237,6 +1305,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "01cea5ad53bf140c",
    "version": "1.0.0"
   },
@@ -1254,6 +1323,7 @@
    "words": 348,
    "fit_median": 0.04,
    "flags": [],
+   "jump": "plain",
    "hash": "d6aa5da66d79e0aa",
    "version": "1.0.0"
   },
@@ -1271,6 +1341,7 @@
    "words": 221,
    "fit_median": 0.035,
    "flags": [],
+   "jump": "plain",
    "hash": "0a5efacbb9e7c6cb",
    "version": "1.0.0"
   },
@@ -1288,6 +1359,7 @@
    "words": 175,
    "fit_median": 0.045,
    "flags": [],
+   "jump": "plain",
    "hash": "972a24591ff2d3a9",
    "version": "1.0.0"
   },
@@ -1305,6 +1377,7 @@
    "words": 180,
    "fit_median": 0.03,
    "flags": [],
+   "jump": "plain",
    "hash": "8b93851d585e5f3d",
    "version": "1.0.0"
   },
@@ -1322,6 +1395,7 @@
    "words": 241,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "b31383a8e66db021",
    "version": "1.0.0"
   },
@@ -1341,6 +1415,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "b5da4590d7cfa0a7",
    "version": "1.0.0"
   },
@@ -1360,6 +1435,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "6a3b15bd3f4ddb9d",
    "version": "1.0.0"
   },
@@ -1377,6 +1453,7 @@
    "words": 333,
    "fit_median": 0.034,
    "flags": [],
+   "jump": "plain",
    "hash": "95dce95b2f62af4c",
    "version": "1.0.0"
   },
@@ -1394,6 +1471,7 @@
    "words": 300,
    "fit_median": 0.056,
    "flags": [],
+   "jump": "plain",
    "hash": "84e5212fe485afe0",
    "version": "1.0.0"
   },
@@ -1411,6 +1489,7 @@
    "words": 258,
    "fit_median": 0.037,
    "flags": [],
+   "jump": "plain",
    "hash": "e7c4d6062c0e7ce0",
    "version": "1.0.0"
   },
@@ -1428,6 +1507,7 @@
    "words": 217,
    "fit_median": 0.033,
    "flags": [],
+   "jump": "plain",
    "hash": "a99ea0836d737810",
    "version": "1.0.0"
   },
@@ -1445,6 +1525,7 @@
    "words": 226,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "87449a13ac8b4fe9",
    "version": "1.0.0"
   },
@@ -1462,6 +1543,7 @@
    "words": 285,
    "fit_median": 0.037,
    "flags": [],
+   "jump": "plain",
    "hash": "af66cb2a2b3e1c06",
    "version": "1.0.0"
   },
@@ -1479,6 +1561,7 @@
    "words": 199,
    "fit_median": 0.049,
    "flags": [],
+   "jump": "plain",
    "hash": "4299da3f712565e0",
    "version": "1.0.0"
   },
@@ -1498,6 +1581,7 @@
    "flags": [
     "1 stretch(es) of speech not in the text"
    ],
+   "jump": "plain",
    "hash": "74883003b8d58609",
    "version": "1.0.0"
   },
@@ -1515,6 +1599,7 @@
    "words": 164,
    "fit_median": 0.054,
    "flags": [],
+   "jump": "plain",
    "hash": "b656aac63bad6963",
    "version": "1.0.0"
   },
@@ -1532,6 +1617,7 @@
    "words": 243,
    "fit_median": 0.045,
    "flags": [],
+   "jump": "plain",
    "hash": "5b98f68693ea3ed9",
    "version": "1.0.0"
   },
@@ -1549,6 +1635,7 @@
    "words": 181,
    "fit_median": 0.065,
    "flags": [],
+   "jump": "plain",
    "hash": "e0ab318b98909e48",
    "version": "1.0.0"
   },
@@ -1566,6 +1653,7 @@
    "words": 173,
    "fit_median": 0.029,
    "flags": [],
+   "jump": "plain",
    "hash": "84230fb684e9a27f",
    "version": "1.0.0"
   },
@@ -1583,6 +1671,7 @@
    "words": 179,
    "fit_median": 0.073,
    "flags": [],
+   "jump": "plain",
    "hash": "08c727e338b424f9",
    "version": "1.0.0"
   },
@@ -1600,6 +1689,7 @@
    "words": 133,
    "fit_median": 0.07,
    "flags": [],
+   "jump": "plain",
    "hash": "9622faaba74d2eb0",
    "version": "1.0.0"
   },
@@ -1617,6 +1707,7 @@
    "words": 104,
    "fit_median": 0.045,
    "flags": [],
+   "jump": "plain",
    "hash": "f85b0888d4d57208",
    "version": "1.0.0"
   },
@@ -1634,6 +1725,7 @@
    "words": 80,
    "fit_median": 0.038,
    "flags": [],
+   "jump": "plain",
    "hash": "c3679a8f64e33344",
    "version": "1.0.0"
   },
@@ -1651,6 +1743,7 @@
    "words": 169,
    "fit_median": 0.057,
    "flags": [],
+   "jump": "plain",
    "hash": "042a278978d9d868",
    "version": "1.0.0"
   },
@@ -1668,6 +1761,7 @@
    "words": 107,
    "fit_median": 0.036,
    "flags": [],
+   "jump": "plain",
    "hash": "840c137c0245ac35",
    "version": "1.0.0"
   },
@@ -1685,6 +1779,7 @@
    "words": 109,
    "fit_median": 0.072,
    "flags": [],
+   "jump": "plain",
    "hash": "815aeb103c212d03",
    "version": "1.0.0"
   },
@@ -1702,6 +1797,7 @@
    "words": 61,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "d1734b64a5322474",
    "version": "1.0.0"
   },
@@ -1721,6 +1817,7 @@
    "flags": [
     "poor overall fit 0.107 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "71e859b222b06eb0",
    "version": "1.0.0"
   },
@@ -1738,6 +1835,7 @@
    "words": 92,
    "fit_median": 0.052,
    "flags": [],
+   "jump": "plain",
    "hash": "fbde6380874b586b",
    "version": "1.0.0"
   },
@@ -1755,6 +1853,7 @@
    "words": 137,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "2925a6139eaf7453",
    "version": "1.0.0"
   },
@@ -1772,6 +1871,7 @@
    "words": 82,
    "fit_median": 0.053,
    "flags": [],
+   "jump": "plain",
    "hash": "9555854931707847",
    "version": "1.0.0"
   },
@@ -1789,6 +1889,7 @@
    "words": 54,
    "fit_median": 0.055,
    "flags": [],
+   "jump": "plain",
    "hash": "0e97cd875190f9b0",
    "version": "1.0.0"
   },
@@ -1808,6 +1909,7 @@
    "flags": [
     "poor overall fit 0.113 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "bd28b880a5fe9e35",
    "version": "1.0.0"
   },
@@ -1827,6 +1929,7 @@
    "flags": [
     "poor overall fit 0.1 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "7c4bde06cf1e9809",
    "version": "1.0.0"
   },
@@ -1846,6 +1949,7 @@
    "flags": [
     "poor overall fit 0.091 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "eb6ede3966cdb657",
    "version": "1.0.0"
   },
@@ -1863,6 +1967,7 @@
    "words": 34,
    "fit_median": 0.08,
    "flags": [],
+   "jump": "plain",
    "hash": "e5d576b9ecbf18cc",
    "version": "1.0.0"
   },
@@ -1882,6 +1987,7 @@
    "flags": [
     "poor overall fit 0.11 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "c321794f36eaa4d4",
    "version": "1.0.0"
   },
@@ -1899,6 +2005,7 @@
    "words": 30,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "500efb53eb4f9bb6",
    "version": "1.0.0"
   },
@@ -1916,6 +2023,7 @@
    "words": 94,
    "fit_median": 0.055,
    "flags": [],
+   "jump": "plain",
    "hash": "46e87303bfc5c1db",
    "version": "1.0.0"
   },
@@ -1933,6 +2041,7 @@
    "words": 36,
    "fit_median": 0.067,
    "flags": [],
+   "jump": "plain",
    "hash": "90db3b1e4712e236",
    "version": "1.0.0"
   },
@@ -1950,6 +2059,7 @@
    "words": 40,
    "fit_median": 0.02,
    "flags": [],
+   "jump": "plain",
    "hash": "74f0ae334f4533dd",
    "version": "1.0.0"
   },
@@ -1967,6 +2077,7 @@
    "words": 36,
    "fit_median": 0.068,
    "flags": [],
+   "jump": "plain",
    "hash": "ccfcf9f939b15fda",
    "version": "1.0.0"
   },
@@ -1984,6 +2095,7 @@
    "words": 28,
    "fit_median": 0.072,
    "flags": [],
+   "jump": "plain",
    "hash": "95366e1eee831b2c",
    "version": "1.0.0"
   },
@@ -2003,6 +2115,7 @@
    "flags": [
     "poor overall fit 0.139 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "d5836fd4f9ce7ce9",
    "version": "1.0.0"
   },
@@ -2020,6 +2133,7 @@
    "words": 33,
    "fit_median": 0.036,
    "flags": [],
+   "jump": "plain",
    "hash": "217f66bd12832b19",
    "version": "1.0.0"
   },
@@ -2037,6 +2151,7 @@
    "words": 23,
    "fit_median": 0.051,
    "flags": [],
+   "jump": "plain",
    "hash": "a7eab955576a8fa0",
    "version": "1.0.0"
   },
@@ -2054,6 +2169,7 @@
    "words": 17,
    "fit_median": 0.057,
    "flags": [],
+   "jump": "plain",
    "hash": "bc2b21a2ffe6226b",
    "version": "1.0.0"
   },
@@ -2071,6 +2187,7 @@
    "words": 25,
    "fit_median": 0.043,
    "flags": [],
+   "jump": "plain",
    "hash": "91336a488ceb63b1",
    "version": "1.0.0"
   },
@@ -2088,6 +2205,7 @@
    "words": 10,
    "fit_median": 0.078,
    "flags": [],
+   "jump": "plain",
    "hash": "d4f8d22b6c31c489",
    "version": "1.0.0"
   },
@@ -2105,6 +2223,7 @@
    "words": 26,
    "fit_median": 0.021,
    "flags": [],
+   "jump": "plain",
    "hash": "978bd2d8429c3c5b",
    "version": "1.0.0"
   },
@@ -2122,6 +2241,7 @@
    "words": 19,
    "fit_median": 0.046,
    "flags": [],
+   "jump": "plain",
    "hash": "3c27de8c58e29c84",
    "version": "1.0.0"
   },
@@ -2139,6 +2259,7 @@
    "words": 23,
    "fit_median": 0.048,
    "flags": [],
+   "jump": "plain",
    "hash": "9d14f67abdff696c",
    "version": "1.0.0"
   },
@@ -2156,6 +2277,7 @@
    "words": 15,
    "fit_median": 0.042,
    "flags": [],
+   "jump": "plain",
    "hash": "252b89a7ac43393b",
    "version": "1.0.0"
   },
@@ -2173,6 +2295,7 @@
    "words": 23,
    "fit_median": 0.045,
    "flags": [],
+   "jump": "plain",
    "hash": "7f2d67b8df42436a",
    "version": "1.0.0"
   },
@@ -2192,6 +2315,7 @@
    "flags": [
     "poor overall fit 0.122 (reciter median 0.05)"
    ],
+   "jump": "plain",
    "hash": "9888dacdc35bf1c7",
    "version": "1.0.0"
   }
