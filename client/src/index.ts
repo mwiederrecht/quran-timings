@@ -7,3 +7,6 @@ export type { ExportOptions, CueText } from "./exports.js";
 export { syncAudio, verifyAudio } from "./sync.js";
 export type { MediaLike, SyncOptions } from "./sync.js";
 export { tanzilWords, splitAyah, MERGES } from "./text.js";
+export { createPlayer } from "./player.js";
+export type { Player, PlayerEvent, Place } from "./player.js";
+export { jumpPoint } from "./jump.js";

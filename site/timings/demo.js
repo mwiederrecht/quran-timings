@@ -1,9 +1,11 @@
 // Live demo: pick a recording and a surah, press play, words light up.
-// Plain JS, no dependencies; the same lookups the npm package does.
+// Plain JS. For files a browser cannot jump in by itself it uses the npm package's player (quran-timings.js here is a copy
+// of client/dist/index.js: `npm run build:site` in client/), with the small bar #d-bar in place of the browser's own controls.
+import { createPlayer } from "./quran-timings.js";
 const API = "/timings/v1/";
 const $ = (s) => document.querySelector(s);
-const recSel = $("#d-rec"), surSel = $("#d-surah"), audio = $("#d-audio"), box = $("#d-text"), now = $("#d-now"), dl = $("#d-dl");
-let T = null, list = [], spans = new Map(), cur = null, textP = null, raf = 0;
+const recSel = $("#d-rec"), surSel = $("#d-surah"), native = $("#d-audio"), bar = $("#d-bar"), btn = $("#d-play"), pos = $("#d-pos"), clock = $("#d-clock"), box = $("#d-text"), now = $("#d-now"), dl = $("#d-dl");
+let audio = native, player = null, T = null, list = [], spans = new Map(), cur = null, textP = null, raf = 0;
 
 const getJSON = (p) => fetch(API + p).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
 const loadText = () => (textP ||= fetch("/timings/text/quran-uthmani.txt").then((r) => r.text()).then(parseTanzil));
@@ -49,6 +51,31 @@ function show(x) {
     now.textContent = `${T.surah}:${k}  ·  ${(x.s / 1000).toFixed(2)} s → ${(x.e / 1000).toFixed(2)} s`;
   }
 }
+let dragging = false;
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+const showBar = () => {
+  btn.textContent = player.paused ? "Play" : "Pause";
+  if (!dragging) pos.value = player.currentTime;
+  pos.setAttribute("aria-valuetext", mmss(player.currentTime));
+  clock.textContent = `${mmss(player.currentTime)} / ${mmss(player.duration)}`;
+};
+function usePlayer(t, table) {
+  if (player) player.pause();
+  native.pause();
+  native.hidden = !!table; bar.hidden = !table;
+  if (!table) { audio = native; native.preload = "none"; native.src = t.audio.url; return; } // nothing is fetched until you press play
+  if (!player) {
+    player = createPlayer();
+    listen(player);
+    for (const e of ["play", "pause", "timeupdate", "seeked", "ended", "loadedmetadata"]) player.addEventListener(e, showBar);
+    player.addEventListener("error", () => { now.textContent = "The audio could not be loaded. Press play to try again."; });
+  }
+  native.removeAttribute("src");
+  audio = player;
+  player.open(t, table);
+  pos.max = Math.floor(player.duration);
+  showBar();
+}
 const tick = () => { if (T) show(at(audio.currentTime * 1000)); if (!audio.paused) raf = requestAnimationFrame(tick); };
 
 async function load() {
@@ -57,9 +84,9 @@ async function load() {
   box.textContent = "Loading…";
   try {
     const [t, text] = await Promise.all([getJSON(`recordings/${id}/surahs/${n}.json`), loadText()]);
+    const table = t.jump === "table" ? await getJSON(`recordings/${id}/surahs/${n}/jump.json`) : null;
     T = t; list = flatten(t); spans = new Map(); cur = null;
-    audio.preload = "none";
-    audio.src = t.audio.url; // the publisher's own file; nothing is fetched until you press play
+    usePlayer(t, table); // the publisher's own file
     const frag = document.createDocumentFragment();
     for (const a of t.ayahs) {
       const words = text[n][a.ayah] || [];
@@ -90,10 +117,16 @@ box.addEventListener("click", (e) => {
   if (!k || !T) return;
   const [a, w] = k.split(":").map(Number);
   const seg = T.ayahs.find((v) => v.ayah === a)?.words.find((x) => x[0] === w);
-  if (seg) { audio.currentTime = seg[1] / 1000; audio.play(); }
+  if (seg) { audio.currentTime = seg[1] / 1000; audio.play().catch(() => {}); }
 });
-audio.addEventListener("play", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
-audio.addEventListener("seeked", tick);
+function listen(a) {
+  a.addEventListener("play", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
+  a.addEventListener("seeked", tick);
+}
+listen(native);
+btn.addEventListener("click", () => { if (player.paused) player.play().catch(() => {}); else player.pause(); });
+pos.addEventListener("input", () => { dragging = true; });
+pos.addEventListener("change", () => { dragging = false; player.currentTime = +pos.value; });
 
 async function init() {
   const recs = (await getJSON("recordings.json")).recordings.sort((a, b) => a.reciter.name_en.localeCompare(b.reciter.name_en));

@@ -35,6 +35,28 @@ export interface RepeatPass {
   words: RepeatSegment[];
 }
 
+/**
+ * "plain": the file has one constant bitrate, so any player jumps to the right place by itself.
+ * "table": it has not, and a browser may land seconds away; get the jump table.
+ * Missing: not checked.
+ */
+export type Jump = "plain" | "table";
+
+/** [ms, byte, quiet]: the audio from `byte` on starts at `ms`. `quiet`: how many dB the sound there lies under the
+ * reciter's usual loudness (18 or more: silence, a good place to join two pieces). */
+export type JumpPoint = [ms: number, byte: number, quiet: number];
+
+/** GET {base}/recordings/{id}/surahs/{n}/jump.json: exact places in a file whose `jump` is "table". */
+export interface JumpTable {
+  recording: string;
+  surah: number;
+  audio: AudioRef;
+  /** where the audio ends: [ms, byte] (the byte after the last one) */
+  end: [ms: number, byte: number];
+  /** in time order: a place just before every ayah, and one at least every 8 s */
+  points: JumpPoint[];
+}
+
 /** One surah of one recording: GET {base}/recordings/{id}/surahs/{n}.json */
 export interface SurahTimings {
   recording: string;
@@ -47,6 +69,8 @@ export interface SurahTimings {
   /** Why the automatic checks say a person should listen to this surah (empty if none). */
   flags: string[];
   machine_aligned: true;
+  /** can a player jump in this file by itself? */
+  jump?: Jump;
 }
 
 export interface Name {
@@ -78,6 +102,7 @@ export interface SurahEntry {
   words: number;
   fit_median: number | null;
   flags: string[];
+  jump?: Jump;
   hash: string;
   version: string;
 }
@@ -96,6 +121,8 @@ export interface Recording {
     qf_recitation_id: number | null;
     qul_recitation_id: number | null;
     name_as_published: string;
+    /** what the publisher's server allows: parts of a file (HTTP Range), and reading from a web page (CORS) */
+    audio_server?: { byte_ranges: boolean; cross_origin: boolean };
   };
   licence: { timings: string; credit: string; audio: string };
   coverage: { surahs: number[]; count: number; complete: boolean; note?: string };
@@ -146,6 +173,8 @@ export interface SurahCoverage {
 export interface Bundle {
   recording: Recording;
   surahs: Record<string, SurahTimings>;
+  /** the jump tables of the surahs whose `jump` is "table" */
+  jumps?: Record<string, JumpTable>;
 }
 
 /** An ayah's timing in the ayah-level files: [ayah, start ms, end ms]. */
@@ -162,6 +191,8 @@ export interface SurahAyahs {
   audio: AudioRef;
   preamble: Preamble[];
   ayahs: AyahRow[];
+  /** can a player jump in this file by itself? */
+  jump?: Jump;
 }
 
 /** GET {base}/recordings/{id}/ayahs.json: every ayah of a whole recording. */

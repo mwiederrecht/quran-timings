@@ -1,4 +1,4 @@
-import type { Bundle, Index, Lookup, Recording, RecordingSummary, SurahCoverage, SurahTimings, AyahTiming, Name, SurahAyahs, RecordingAyahs, SurahAyahsAllRecordings } from "./types.js";
+import type { Bundle, Index, Lookup, Recording, RecordingSummary, SurahCoverage, SurahTimings, AyahTiming, Name, SurahAyahs, RecordingAyahs, SurahAyahsAllRecordings, JumpTable } from "./types.js";
 
 /** The API root. Mirrors with the same layout: the jsDelivr URL below, or a local copy of v1/. */
 export const DEFAULT_BASE_URL = "https://quran.software/timings/v1/";
@@ -46,6 +46,8 @@ export interface Client {
   getAyahTimings(recording: string, surah: number): Promise<SurahAyahs>;
   /** one ayah with its words (fetches the surah, then picks the ayah) */
   getAyahTimings(recording: string, surah: number, ayah: number): Promise<AyahTiming>;
+  /** exact places to start in a surah whose file a browser cannot jump in by itself; null when a plain jump is right */
+  getJumpTable(recording: string, surah: number): Promise<JumpTable | null>;
   /** every ayah of a whole recording, in one small file */
   getRecordingAyahs(recording: string): Promise<RecordingAyahs>;
   /** one surah's ayah timings in every recording that has it */
@@ -91,6 +93,10 @@ export function createClient(opts: ClientOptions = {}): Client {
       if (!x) throw new TimingsError(`No ayah ${n}:${a} in ${id}`, 404);
       return x;
     },
+    async getJumpTable(id, n) {
+      const t = await client.getSurahTimings(id, n);
+      return t.jump === "table" ? get<JumpTable>(`recordings/${enc(id)}/surahs/${n}/jump.json`) : null;
+    },
     getRecordingAyahs: (id) => get<RecordingAyahs>(`recordings/${enc(id)}/ayahs.json`),
     getSurahAyahsAllRecordings: async (n) => { checkSurah(n); return get<SurahAyahsAllRecordings>(`surahs/${n}/ayahs.json`); },
     getSurahCoverage: async (n) => { checkSurah(n); return get<SurahCoverage>(`surahs/${n}.json`); },
@@ -114,7 +120,7 @@ export function createClient(opts: ClientOptions = {}): Client {
  * A client that answers from a bundle you stored earlier (getBundle()), with no network.
  * Only that recording's calls work; the others throw.
  */
-export function createOfflineClient(bundle: Bundle): Pick<Client, "getRecording" | "getSurahTimings" | "getAyahTimings"> {
+export function createOfflineClient(bundle: Bundle): Pick<Client, "getRecording" | "getSurahTimings" | "getAyahTimings" | "getJumpTable"> {
   const id = bundle.recording.id;
   const surah = (r: string, n: number) => {
     const t = r === id ? bundle.surahs[String(n)] : undefined;
@@ -124,11 +130,17 @@ export function createOfflineClient(bundle: Bundle): Pick<Client, "getRecording"
   return {
     getRecording: async (r) => { if (r !== id) throw new TimingsError(`Not in this bundle: ${r}`, 404); return bundle.recording; },
     getSurahTimings: async (r, n) => surah(r, n),
+    getJumpTable: async (r, n) => {
+      if (surah(r, n).jump !== "table") return null;
+      const j = bundle.jumps?.[String(n)];
+      if (!j) throw new TimingsError(`No jump table in this bundle: ${r} surah ${n}`, 404);
+      return j;
+    },
     getAyahTimings: async (r: string, n: number, a?: number): Promise<any> => {
       const t = surah(r, n);
       if (a === undefined) {
         const { url, bytes, sha256, duration_ms } = t.audio;
-        return { recording: r, surah: n, version: t.version, audio: { url, bytes, sha256, duration_ms }, preamble: t.preamble, ayahs: t.ayahs.map((v) => [v.ayah, v.start, v.end]) };
+        return { recording: r, surah: n, version: t.version, audio: { url, bytes, sha256, duration_ms }, preamble: t.preamble, ayahs: t.ayahs.map((v) => [v.ayah, v.start, v.end]), ...(t.jump ? { jump: t.jump } : {}) };
       }
       const x = t.ayahs.find((v) => v.ayah === a);
       if (!x) throw new TimingsError(`No ayah ${n}:${a} in ${r}`, 404);

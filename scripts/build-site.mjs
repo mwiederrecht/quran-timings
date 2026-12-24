@@ -46,11 +46,16 @@ const full = {};
 for (const r of recs) {
   const rec = json(`v1/recordings/${r.id}.json`);
   full[r.id] = rec;
-  const surahs = {};
-  for (const s of rec.surahs) surahs[s.surah] = json(`v1/recordings/${r.id}/surahs/${s.surah}.json`);
-  writeFileSync(join(DATA, "recordings", r.id, "bundle.json"), JSON.stringify({ recording: rec, surahs }));
+  const surahs = {}, jumps = {};
+  for (const s of rec.surahs) {
+    surahs[s.surah] = json(`v1/recordings/${r.id}/surahs/${s.surah}.json`);
+    if (s.jump === "table") jumps[s.surah] = json(`v1/recordings/${r.id}/surahs/${s.surah}/jump.json`);
+  }
+  writeFileSync(join(DATA, "recordings", r.id, "bundle.json"), JSON.stringify({ recording: rec, surahs, ...(Object.keys(jumps).length ? { jumps } : {}) }));
 }
 const C = index.counts;
+// the demo reads parts of the publishers' files (createPlayer)
+const audioHosts = [...new Set(Object.values(full).flatMap((r) => r.surahs.map((s) => new URL(s.audio.url).origin)))].join(" ");
 
 // ------------------------------------------------------------------ tiny markdown -> html
 function inline(s) {
@@ -296,6 +301,7 @@ write("timings/index.html", page({
 <div><label for="d-surah">Surah</label><select id="d-surah">${surahOptions}</select></div>
 </div>
 <audio id="d-audio" controls preload="none"></audio>
+<div id="d-bar" class="bar" hidden><button id="d-play" type="button">Play</button><input id="d-pos" type="range" min="0" step="1" value="0" aria-label="Position in the surah"><span id="d-clock"></span></div>
 <div id="d-text" class="text quran" lang="ar" aria-live="off"></div>
 <p id="d-now" class="now" aria-live="polite"></p>
 <p id="d-dl" class="small"></p>
@@ -320,6 +326,15 @@ syncAudio(audio, t, (word, prev) =&gt; {
   word &amp;&amp; document.getElementById(\`w-\${word.ayah}-\${word.word}\`)?.classList.add("on");
 });
 audio.play();</code></pre>
+<h3>Start on the exact ayah</h3>
+<p>Some publishers' files change bitrate on the way, and a browser told to start in the middle of one lands seconds away while its clock says it is right. Each surah here says whether its file is one of them (<code>jump</code>), and those come with a table of exact places to start. The package's player uses it for you:</p>
+<pre><code>import { createPlayer } from "quran-timings";
+
+const player = createPlayer();             // used like an &lt;audio&gt; element
+player.open(t, await qt.getJumpTable("badr-turki-r1", 1));
+syncAudio(player, t, (word, prev) =&gt; { /* as above */ });
+button.onclick = () =&gt; { player.jumpTo({ ayah: 5 }); player.play(); };</code></pre>
+<p>Not in JavaScript? <a href="/timings/api/#starting-in-the-middle-of-a-file">Four steps in the API reference</a>.</p>
 <p>Also in the package: <code>wordAt(t, ms)</code>, <code>ayahAt(t, ms)</code>, <code>span(t, {ayah})</code> for repeat-this-ayah loops, <code>toVTT</code> / <code>toSRT</code> / <code>toLRC</code>, <code>verifyAudio()</code>, <code>lookup()</code> by mp3quran.net moshaf id or audio URL, and offline bundles. Typed, ESM and CommonJS, no dependencies. Works in browsers, Node 18+, Deno, Bun and React Native.</p>
 <h3>Swift, Kotlin, Dart, Python</h3>
 <p>There is nothing to install: it is plain JSON over HTTPS with open CORS. Fetch the surah file, decode <code>ayahs[].words</code> as arrays of three integers, and binary-search the start times against your player's position. To ship it inside an app, download <code>recordings/{id}/bundle.json</code> (one recording, every surah) or a zip from the <a href="${GH}/releases/latest">releases page</a>.</p>
@@ -394,7 +409,7 @@ write("_headers", `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src https: blob:; connect-src 'self' ${audioHosts}; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
 /timings/text/*

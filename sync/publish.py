@@ -3,6 +3,7 @@
 Runs hidden (pythonw), every 6 hours:
   1. node sync/sync.mjs: copy newly published, gate-passed recordings from the alignment repo
      (C:/Development/tajweed-reciter-timings, read only, committed state only) into v1/
+     then sync/jumps.py: check whether a player can jump in the audio files that are new, and sync again if so
   2. if anything changed: commit and push to github.com/mwiederrecht/quran-timings
   3. build and deploy quran.software on the Mac (ssh imac; the PC only orchestrates)
   4. make the bulk zips and a GitHub release "data-YYYY-MM-DD-HHMM" (keeps the newest 10)
@@ -73,6 +74,18 @@ def main():
     try:
         res = run(["node", "sync/sync.mjs"] + (["--dry-run"] if dry else []))
         summary = json.loads(res.stdout.strip().splitlines()[-1])
+        if not dry:
+            # new audio files: can a player jump in them? (a failure here never holds the timings back)
+            try:
+                before = {f: f.read_bytes() for f in (ROOT / "sync" / "jumps").glob("*.json")}
+                j = run([sys.executable.replace("pythonw", "python"), "sync/jumps.py"], check=False, timeout=2 * 3600)
+                if j.stdout.strip() or j.returncode:
+                    log("jumps: " + " | ".join((j.stdout + j.stderr).strip().splitlines()[-6:]))
+                if before != {f: f.read_bytes() for f in (ROOT / "sync" / "jumps").glob("*.json")}:
+                    again = json.loads(run(["node", "sync/sync.mjs"]).stdout.strip().splitlines()[-1])
+                    summary = {**again, "changes": summary["changes"] + again["changes"], "removed": summary["removed"]}
+            except Exception as e:
+                log(f"jumps: {e}")
         log(f"sync: {summary}")
         # A failed upload must not wait for the next new recording: compare with what is live, not only with the last sync.
         try:
@@ -86,7 +99,7 @@ def main():
         tok = gh_token()
         genv = {"QT_GH": tok, "GIT_TERMINAL_PROMPT": "0"}
         helper = ["-c", "credential.helper=", "-c", "credential.helper=!f(){ echo username=mwiederrecht; echo password=$QT_GH; }; f"]
-        run(["git", "add", "v1", "CHANGELOG.md"])
+        run(["git", "add", "v1", "sync/jumps", "CHANGELOG.md"])
         if run(["git", "diff", "--cached", "--quiet"], check=False).returncode:
             msg = f"Data: {summary['changes']} recording(s) updated (source {summary['source']})"
             run(["git", "commit", "-q", "-m", msg + "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"])
