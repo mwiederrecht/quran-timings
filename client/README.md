@@ -26,6 +26,9 @@ audio.play();
 This plays a surah from its beginning. To start in the middle (an ayah list, "repeat this ayah", tap a
 word), use [`createPlayer()`](#starting-in-the-middle) instead of `new Audio()`.
 
+Without a bundler, load it as a module: `<script type="module">import { createClient } from
+"https://cdn.jsdelivr.net/npm/quran-timings/dist/index.js"</script>`, or from your own copy of `dist/index.js`.
+
 Zero dependencies. ESM + CommonJS + TypeScript types. Browsers, Node 18+, Deno, Bun, React Native
 (anything with `fetch`). The package holds no data: it fetches from
 `https://quran.software/timings/v1/` (or any mirror you give it).
@@ -76,7 +79,7 @@ await offline.getSurahTimings("badr-turki-r1", 112);
 ## Highlighting an `<audio>` element
 
 `syncAudio(audio, t, onChange, { offsetMs?, hold?, repeats? })` calls `onChange(word, previous)` each
-time the current word changes; smooth (requestAnimationFrame while playing), and it follows seeks.
+time the current word changes (`null` between ayahs; in a pause inside an ayah the last word stays, unless `hold: false`); smooth (requestAnimationFrame while playing), and it follows seeks.
 Returns `stop()`. Works with any object that has `currentTime`, `paused` and `addEventListener`.
 
 ## Starting in the middle
@@ -93,9 +96,10 @@ const player = createPlayer();                            // one is enough for t
 let stop = () => {};
 
 async function show(id: string, n: number) {
-  const t = await qt.getSurahTimings(id, n);
-  player.open(t, await qt.getJumpTable(id, n));           // null when this file needs no table
+  const t = await qt.getSurahTimings(id, n), table = await qt.getJumpTable(id, n);  // null when this file needs none
   stop();
+  highlight(null);                                        // your function: light this word, or none
+  player.open(t, table);
   stop = syncAudio(player, t, (word) => highlight(word)); // as with an <audio> element
 }
 
@@ -104,20 +108,27 @@ ayahButton.onclick = () => { player.jumpTo({ ayah: 5 }); player.play(); };
 
 | | |
 |---|---|
-| `open(t, table)` | take a surah. Downloads no audio yet when there is a table; stops what was playing |
+| `open(t, table)` | take a surah. Stops what was playing (you get a `"pause"` event); the highlight is yours to clear, as above |
 | `jumpTo({ ayah, word? })`, `jumpTo(ms)` | go there; goes on playing if it was. Starts 150 ms before an ayah and 50 ms before a word, so that the first letter is not cut; `{ leadMs }` changes that. Resolves to `true` when it is there, `false` when a newer jump replaced it |
-| `play()`, `pause()` | as in `<audio>`. The first `play()` must come straight from a tap or click, not after an `await`: `jumpTo()` and then `play()`, as above |
+| `play()`, `pause()` | as in `<audio>`. The first `play()` must come straight from a tap or click, not after an `await`: `jumpTo()` and then `play()`, as above. Both reject if the audio cannot be had, `play()` also if the browser allows no sound yet; a pause or a newer jump is no error |
+| `position` | the time in ms to look things up by: `ayahAt(t, player.position)` is the ayah you jumped to even in the 150 ms before it starts. `syncAudio()` uses it |
 | `currentTime` (seconds; set it to jump), `duration`, `paused`, `ended`, `seeking`, `playbackRate`, `volume`, `muted` | as in `<audio>` |
 | `addEventListener("play" \| "pause" \| "timeupdate" \| "waiting" \| "seeked" \| "ended" \| "error" …)` | as in `<audio>`, but your function gets no event object: read the player |
 | `error` | why it stopped, after an `"error"` event. `play()` or `jumpTo()` tries again |
 | `usesTable` | is this surah played through its table? |
+| `elements` | the two `<audio>` elements inside. For Web Audio, set `crossOrigin = "anonymous"` on both before `open()` |
 | `close()` | stop and free the memory |
 
-It has no controls of its own: draw your own button and slider. To repeat an ayah, jump when its end has passed:
+It has no controls of its own: draw your own button and slider. To repeat an ayah, go back when the next one begins:
 
 ```ts
-const [, end] = span(t, { ayah: 5 })!;
-player.addEventListener("timeupdate", () => { if (player.currentTime * 1000 >= end) player.jumpTo({ ayah: 5 }); });
+let repeat = 0;                                           // the ayah to repeat; 0: none
+const again = () => { player.jumpTo({ ayah: repeat }); player.play(); };
+stop = syncAudio(player, t, (word) => {                   // in show(), instead of the line there
+  if (repeat && word && word.ayah > repeat) again(); else highlight(word);
+});
+player.addEventListener("ended", () => { if (repeat) again(); });        // the last ayah; add this once
+repeatButton.onclick = () => { repeat = repeat ? 0 : ayahAt(t, player.position)?.ayah ?? 0; };
 ```
 
 How it plays a file with a table: it asks the publisher's server for the bytes from the right place on, in pieces that end where

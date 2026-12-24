@@ -146,6 +146,7 @@ So every surah says which kind its file is, in `jump` (in the surah file, in `ay
    `206 Partial Content`; check that the total in `Content-Range` equals `audio.bytes`.
 3. Give those bytes to your player as an mp3 of its own (as a stream, or a temporary file).
 4. Your place in the surah is now `point.ms + the player's position`. Use that to look up the word.
+   To stop at a certain time, end the range at the byte of a later point: `bytes={byte}-{later byte - 1}`.
    To jump again, start again at 1; do not let the player seek inside what you gave it.
 
 ```python
@@ -338,7 +339,7 @@ If you play mp3quran.net audio, the moshaf id from their API (`/api/v3/reciters`
 `moshaf[].id`) finds the recording; use the moshaf id, not the reciter id, because one reciter
 can have recordings in different riwayat. Otherwise match the start of your audio URL against
 `audio_base`. Then compare the file hash: a match on the folder is not proof that the files
-are the same. `qf_recitation` and `qul_recitation` are empty for now: recordings timed on
+are the same. `qf_recitation` is empty for now: recordings timed on
 quran.com's audio are not in the library yet.
 
 ## Errors and versions

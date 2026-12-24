@@ -243,7 +243,7 @@ function syncAudio(audio, timings, onChange, opts = {}) {
   const raf_ = globalThis.requestAnimationFrame;
   const caf_ = globalThis.cancelAnimationFrame;
   const tick = () => {
-    const ms = audio.currentTime * 1e3 + (opts.offsetMs || 0);
+    const ms = (audio.position ?? audio.currentTime * 1e3) + (opts.offsetMs || 0);
     const w = wordAt(timings, ms, { hold: opts.hold !== false, repeats: opts.repeats });
     const same = w && current && w.ayah === current.ayah && w.word === current.word && w.start === current.start;
     if (!same && (w || current)) {
@@ -433,6 +433,8 @@ var TablePlayer = class {
     this.timings = null;
     this.table = null;
     this.rate = 1;
+    this.aim = null;
+    // the lead before the place jumped to, in ms
     this.lead = silenceNeeded();
     this.unlocked = false;
     this.nothing = "";
@@ -508,7 +510,11 @@ var TablePlayer = class {
   open(t, table = null) {
     if (t.jump === "table" && !table) throw new TimingsError(`Surah ${t.surah} of ${t.recording} needs its jump table: player.open(t, await qt.getJumpTable("${t.recording}", ${t.surah}))`);
     if (table && table.audio.sha256 !== t.audio.sha256) throw new TimingsError("This jump table belongs to another audio file");
+    const was = !!this.timings && !this.paused;
     this.drop();
+    this.timings = null;
+    this.table = null;
+    if (was) this.emit("pause");
     this.timings = t;
     this.table = table;
     if (table) {
@@ -521,21 +527,24 @@ var TablePlayer = class {
       return this.emit("loadedmetadata");
     }
     const e = this.el;
+    e.preload = "metadata";
     e.src = t.audio.url;
     e.defaultPlaybackRate = e.playbackRate = this.rate;
   }
   async jumpTo(place, opts = {}) {
     const t = this.need();
-    let ms, lead = 0;
-    if (typeof place === "number") ms = place;
+    let ms, to, lead = 0;
+    if (typeof place === "number") ms = to = place;
     else {
       const a = t.ayahs.find((x) => x.ayah === place.ayah);
       const w = place.word == null ? void 0 : a?.words.find((x) => x[0] === place.word);
       if (!a || place.word != null && !w) throw new TimingsError(`No ${t.surah}:${place.ayah}${place.word != null ? ":" + place.word : ""} in ${t.recording}`, 404);
       ms = w ? w[1] : a.words.length ? Math.min(a.start, a.words[0][1]) : a.start;
+      to = w ? ms : Math.max(a.start, a.words[0]?.[1] ?? 0);
       lead = w ? 50 : 150;
     }
     ms = Math.max(0, ms - (opts.leadMs ?? lead));
+    this.aim = to > ms ? [ms, to] : null;
     if (this.table) return this.go(ms);
     const e = this.el, g = ++this.gen, sec = ms / 1e3;
     this.reload();
@@ -567,15 +576,19 @@ var TablePlayer = class {
   play() {
     this.need();
     this.unlock();
+    const quietly = (e) => {
+      if (!isAbort(e)) throw e;
+    };
     if (!this.table) {
       this.reload();
-      return this.el.play();
+      return this.el.play().catch(quietly);
     }
     const was = this.on;
     if (this.over) this.go(0);
     this.on = true;
     if (!was) this.emit("play");
-    if (!this.pending && this.cur) return this.start();
+    if (!this.pending && this.cur) return this.start().catch(quietly);
+    if (this.job) this.emit("waiting");
     return (this.job || this.go(this.pos)).then(() => {
     });
   }
@@ -594,8 +607,13 @@ var TablePlayer = class {
     return Math.min(p.to, Math.max(p.floor, p.from - p.lead + this.el.currentTime * 1e3)) / 1e3;
   }
   set currentTime(s) {
+    this.aim = null;
     if (!this.table) this.el.currentTime = s;
     else this.go(Math.max(0, s) * 1e3);
+  }
+  get position() {
+    const ms = this.currentTime * 1e3, a = this.aim;
+    return a && ms > a[0] - 60 && ms < a[1] ? a[1] : ms;
   }
   get duration() {
     return this.table ? this.table.end[0] / 1e3 : this.el.duration;
@@ -607,7 +625,7 @@ var TablePlayer = class {
     return this.table ? this.over : this.el.ended;
   }
   get seeking() {
-    return this.table ? this.pending : this.el.seeking;
+    return this.table ? !!this.job : this.el.seeking;
   }
   get playbackRate() {
     return this.rate;
@@ -679,7 +697,7 @@ var TablePlayer = class {
       }
     }
     this.cur = this.following = null;
-    this.job = null;
+    this.job = this.aim = null;
     this.error = null;
     this.on = this.over = this.pending = this.early = this.starved = false;
   }
@@ -709,6 +727,7 @@ var TablePlayer = class {
       else z = m - 1;
     }
     const old = this.hasPiece(e) ? e.src : "";
+    e.preload = "auto";
     const q = lead && a + 1 < p.at.length ? withSilence(p.bytes, p.at, a, lead) : { parts: [p.bytes.subarray(p.at[a][0])], lead: 0 };
     e.src = URL.createObjectURL(new Blob(q.parts, { type: "audio/mpeg" }));
     if (old) URL.revokeObjectURL(old);
@@ -753,7 +772,7 @@ var TablePlayer = class {
     this.error = null;
     this.over = this.early = this.starved = false;
     this.pos = ms;
-    this.emit("seeking");
+    if (!have && this.on) this.emit("waiting");
     const job = (async () => {
       const p = have || await this.fetchPiece(pointIndex(t.points, ms), ms, FIRST, signal);
       if (g !== this.gen) throw aborted();
@@ -764,6 +783,7 @@ var TablePlayer = class {
       this.job = null;
       this.emit("canplay");
       this.emit("seeked");
+      this.emit("timeupdate");
       this.fetchNext();
       if (this.on) await this.start();
       return true;
@@ -774,6 +794,7 @@ var TablePlayer = class {
       throw e;
     });
     this.job = job;
+    this.emit("seeking");
     job.catch(() => {
     });
     return job;

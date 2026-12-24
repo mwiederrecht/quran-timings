@@ -5,6 +5,8 @@ import { wordAt } from "./time.js";
 export interface MediaLike {
   currentTime: number;
   paused: boolean;
+  /** ms to look words up by, when it is not currentTime * 1000 (createPlayer() has it) */
+  readonly position?: number;
   addEventListener(type: string, fn: () => void): void;
   removeEventListener(type: string, fn: () => void): void;
 }
@@ -37,7 +39,7 @@ export function syncAudio(
   const caf_ = (globalThis as any).cancelAnimationFrame as ((h: number) => void) | undefined;
 
   const tick = () => {
-    const ms = audio.currentTime * 1000 + (opts.offsetMs || 0);
+    const ms = (audio.position ?? audio.currentTime * 1000) + (opts.offsetMs || 0);
     const w = wordAt(timings, ms, { hold: opts.hold !== false, repeats: opts.repeats });
     const same = w && current && w.ayah === current.ayah && w.word === current.word && w.start === current.start;
     if (!same && (w || current)) { const prev = current; current = w; onChange(w, prev); }

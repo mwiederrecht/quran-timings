@@ -31,7 +31,7 @@
   "keywords": ["quran", "recitation", "timings", "word-by-word", "forced-alignment", "subtitles", "webvtt", "tajweed", "hifz", "karaoke"],
   "author": "Melissa Wiederrecht",
   "repository": { "type": "git", "url": "git+https://github.com/mwiederrecht/quran-timings.git", "directory": "client" },
-  "homepage": "https://quran-timings.pages.dev",
+  "homepage": "https://quran.software/timings/",
   "bugs": { "url": "https://github.com/mwiederrecht/quran-timings/issues" },
   "engines": { "node": ">=18" }
 }

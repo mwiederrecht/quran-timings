@@ -59,7 +59,7 @@ const t = await qt.getSurahTimings("badr-turki-r1", 36);    // Ya-Sin
 
 const audio = new Audio(t.audio.url);
 const stop = syncAudio(audio, t, (word, prev) => {
-  // word = { ayah, word, start, end, repeat } or null in a pause
+  // word = { ayah, word, start, end, repeat } or null between ayahs
   if (prev) document.getElementById(`w-${prev.ayah}-${prev.word}`)?.classList.remove("on");
   if (word) document.getElementById(`w-${word.ayah}-${word.word}`)?.classList.add("on");
 });
@@ -76,7 +76,7 @@ import { createPlayer } from "quran-timings";
 
 const player = createPlayer();                              // plays like an <audio> element
 player.open(t, await qt.getJumpTable("badr-turki-r1", 36)); // the table is null when the file does not need one
-syncAudio(player, t, highlight);                            // the same highlighter as above
+syncAudio(player, t, (word, prev) => { /* as above */ });
 button.onclick = () => { player.jumpTo({ ayah: 58 }); player.play(); };
 ```
 

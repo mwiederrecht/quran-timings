@@ -332,7 +332,7 @@ audio.play();</code></pre>
 
 const player = createPlayer();             // used like an &lt;audio&gt; element
 player.open(t, await qt.getJumpTable("badr-turki-r1", 1));
-syncAudio(player, t, highlight);
+syncAudio(player, t, (word, prev) =&gt; { /* as above */ });
 button.onclick = () =&gt; { player.jumpTo({ ayah: 5 }); player.play(); };</code></pre>
 <p>Not in JavaScript? <a href="/timings/api/#starting-in-the-middle-of-a-file">Four steps in the API reference</a>.</p>
 <p>Also in the package: <code>wordAt(t, ms)</code>, <code>ayahAt(t, ms)</code>, <code>span(t, {ayah})</code> for repeat-this-ayah loops, <code>toVTT</code> / <code>toSRT</code> / <code>toLRC</code>, <code>verifyAudio()</code>, <code>lookup()</code> by mp3quran.net moshaf id or audio URL, and offline bundles. Typed, ESM and CommonJS, no dependencies. Works in browsers, Node 18+, Deno, Bun and React Native.</p>

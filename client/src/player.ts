@@ -20,7 +20,7 @@ export type PlayerEvent = "play" | "playing" | "pause" | "waiting" | "timeupdate
 
 /** Plays one surah at a time; the parts of an <audio> element most players use, with jumps that land where they should. */
 export interface Player extends MediaLike {
-  /** Take a surah (and its jump table, from getJumpTable()). Nothing is downloaded until you jump or play. */
+  /** Take a surah (and its jump table, from getJumpTable()). Stops what was playing, with a "pause" event. */
   open(timings: SurahTimings, table?: JumpTable | null): void;
   /**
    * Go to a place; it goes on playing if it was playing. Resolves to true when it is there, to false when a newer jump
@@ -29,11 +29,15 @@ export interface Player extends MediaLike {
    * 0 for a time in ms.
    */
   jumpTo(place: Place, opts?: { leadMs?: number }): Promise<boolean>;
-  /** Call it straight from a tap or click the first time (browsers want that); it may come right after jumpTo(). */
+  /** Call it straight from a tap or click the first time (browsers want that); it may come right after jumpTo().
+   * Rejects when the browser does not allow sound yet (NotAllowedError) or the audio cannot be had; not when you pause meanwhile. */
   play(): Promise<void>;
   pause(): void;
   /** seconds from the start of the surah's file, as in <audio>; set it to jump */
   currentTime: number;
+  /** The time in ms to look up words and ayahs by: currentTime * 1000, but already the start of the ayah or word you jumped to
+   * during the moment of lead before it. syncAudio() uses it. */
+  readonly position: number;
   /** seconds; NaN until it is known */
   readonly duration: number;
   readonly paused: boolean;
@@ -46,7 +50,7 @@ export interface Player extends MediaLike {
   muted: boolean;
   /** true while this surah is played through its jump table */
   readonly usesTable: boolean;
-  /** the two <audio> elements inside, for Web Audio or settings of your own */
+  /** the two <audio> elements inside, for Web Audio (set crossOrigin = "anonymous" on both before open()) or settings of your own */
   readonly elements: readonly [HTMLAudioElement, HTMLAudioElement];
   addEventListener(type: PlayerEvent | (string & {}), fn: () => void): void;
   removeEventListener(type: PlayerEvent | (string & {}), fn: () => void): void;
@@ -111,6 +115,7 @@ class TablePlayer implements Player {
   private timings: SurahTimings | null = null;
   private table: JumpTable | null = null;
   private rate = 1;
+  private aim: [from: number, to: number] | null = null;  // the lead before the place jumped to, in ms
   private lead = silenceNeeded();
   private unlocked = false;
   private nothing = "";
@@ -169,7 +174,11 @@ class TablePlayer implements Player {
   open(t: SurahTimings, table: JumpTable | null = null): void {
     if (t.jump === "table" && !table) throw new TimingsError(`Surah ${t.surah} of ${t.recording} needs its jump table: player.open(t, await qt.getJumpTable("${t.recording}", ${t.surah}))`);
     if (table && table.audio.sha256 !== t.audio.sha256) throw new TimingsError("This jump table belongs to another audio file");
+    const was = !!this.timings && !this.paused;
     this.drop();
+    this.timings = null;                                 // the old surah is silent now, and says no more
+    this.table = null;
+    if (was) this.emit("pause");
     this.timings = t;
     this.table = table;
     if (table) {
@@ -179,22 +188,25 @@ class TablePlayer implements Player {
       return this.emit("loadedmetadata");
     }
     const e = this.el;
+    e.preload = "metadata";
     e.src = t.audio.url;
     e.defaultPlaybackRate = e.playbackRate = this.rate;
   }
 
   async jumpTo(place: Place, opts: { leadMs?: number } = {}): Promise<boolean> {
     const t = this.need();
-    let ms: number, lead = 0;
-    if (typeof place === "number") ms = place;
+    let ms: number, to: number, lead = 0;
+    if (typeof place === "number") ms = to = place;
     else {
       const a = t.ayahs.find((x) => x.ayah === place.ayah);
       const w = place.word == null ? undefined : a?.words.find((x) => x[0] === place.word);
       if (!a || (place.word != null && !w)) throw new TimingsError(`No ${t.surah}:${place.ayah}${place.word != null ? ":" + place.word : ""} in ${t.recording}`, 404);
       ms = w ? w[1] : a.words.length ? Math.min(a.start, a.words[0][1]) : a.start;
+      to = w ? ms : Math.max(a.start, a.words[0]?.[1] ?? 0);   // the first word may begin a few ms after its ayah
       lead = w ? 50 : 150;
     }
     ms = Math.max(0, ms - (opts.leadMs ?? lead));
+    this.aim = to > ms ? [ms, to] : null;
     if (this.table) return this.go(ms);
     const e = this.el, g = ++this.gen, sec = ms / 1000;
     this.reload();
@@ -224,12 +236,14 @@ class TablePlayer implements Player {
   play(): Promise<void> {
     this.need();
     this.unlock();
-    if (!this.table) { this.reload(); return this.el.play(); }
+    const quietly = (e: any) => { if (!isAbort(e)) throw e; };
+    if (!this.table) { this.reload(); return this.el.play().catch(quietly); }
     const was = this.on;
     if (this.over) this.go(0);
     this.on = true;
     if (!was) this.emit("play");
-    if (!this.pending && this.cur) return this.start();
+    if (!this.pending && this.cur) return this.start().catch(quietly);
+    if (this.job) this.emit("waiting");
     return (this.job || this.go(this.pos)).then(() => {});  // a jump starts the sound itself when it arrives
   }
 
@@ -249,13 +263,19 @@ class TablePlayer implements Player {
     return Math.min(p.to, Math.max(p.floor, p.from - p.lead + this.el.currentTime * 1000)) / 1000;
   }
   set currentTime(s: number) {
+    this.aim = null;
     if (!this.table) this.el.currentTime = s;
     else this.go(Math.max(0, s) * 1000);
+  }
+  get position(): number {
+    const ms = this.currentTime * 1000, a = this.aim;
+    // (a file starts on a whole frame, up to 30 ms before the place asked for)
+    return a && ms > a[0] - 60 && ms < a[1] ? a[1] : ms;
   }
   get duration(): number { return this.table ? this.table.end[0] / 1000 : this.el.duration; }
   get paused(): boolean { return this.table ? !this.on : this.el.paused; }
   get ended(): boolean { return this.table ? this.over : this.el.ended; }
-  get seeking(): boolean { return this.table ? this.pending : this.el.seeking; }
+  get seeking(): boolean { return this.table ? !!this.job : this.el.seeking; }
   get playbackRate(): number { return this.rate; }
   set playbackRate(r: number) { this.rate = r; this.unjoin(); for (const e of this.elements) e.defaultPlaybackRate = e.playbackRate = r; }
   get volume(): number { return this.el.volume; }
@@ -296,7 +316,7 @@ class TablePlayer implements Player {
       if (this.hasPiece(e)) { URL.revokeObjectURL(e.src); e.removeAttribute("src"); }
     }
     this.cur = this.following = null;
-    this.job = null;
+    this.job = this.aim = null;
     this.error = null;
     this.on = this.over = this.pending = this.early = this.starved = false;
   }
@@ -321,6 +341,7 @@ class TablePlayer implements Player {
     let a = 0, z = p.at.length - 1;
     while (a < z) { const m = (a + z + 1) >> 1; if (p.from + p.at[m][1] <= ms + 0.5) a = m; else z = m - 1; }
     const old = this.hasPiece(e) ? e.src : "";
+    e.preload = "auto";
     const q = lead && a + 1 < p.at.length ? withSilence(p.bytes, p.at, a, lead) : { parts: [p.bytes.subarray(p.at[a][0])], lead: 0 };
     e.src = URL.createObjectURL(new Blob(q.parts as BlobPart[], { type: "audio/mpeg" }));
     if (old) URL.revokeObjectURL(old);
@@ -358,7 +379,7 @@ class TablePlayer implements Player {
     this.error = null;
     this.over = this.early = this.starved = false;
     this.pos = ms;
-    this.emit("seeking");
+    if (!have && this.on) this.emit("waiting");
     const job = (async () => {
       const p = have || (await this.fetchPiece(pointIndex(t.points, ms), ms, FIRST, signal));
       if (g !== this.gen) throw aborted();
@@ -369,6 +390,7 @@ class TablePlayer implements Player {
       this.job = null;
       this.emit("canplay");
       this.emit("seeked");
+      this.emit("timeupdate");
       this.fetchNext();
       if (this.on) await this.start();
       return true;
@@ -379,6 +401,7 @@ class TablePlayer implements Player {
       throw e;
     });
     this.job = job;
+    this.emit("seeking");
     job.catch(() => {});                                 // whoever does not wait for it hears of it by the "error" event
     return job;
   }
