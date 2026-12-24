@@ -17,7 +17,8 @@ const SRC = join(ROOT, "dist-data");
 const ACCOUNT = process.env.CLOUDFLARE_ACCOUNT_ID || "23c4ed86016680e63c6c038a14a9806b";
 const i = process.argv.indexOf("--bucket");
 const BUCKET = i > 0 ? process.argv[i + 1] : "quran-timings-v1";
-const TOKEN = process.env.CLOUDFLARE_API_TOKEN;
+// trim: a token piped from Windows arrives with a carriage return; it passes "verify" but spoils sha256(token)
+const TOKEN = process.env.CLOUDFLARE_API_TOKEN?.trim();
 if (!TOKEN) { console.error("CLOUDFLARE_API_TOKEN missing"); process.exit(1); }
 const TYPES = { json: "application/json", txt: "text/plain; charset=utf-8" };
 
