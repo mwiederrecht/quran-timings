@@ -8,7 +8,7 @@
   },
   "exclude": {
     "badr-al-turki": "Same recording as badr-turki-r1, but timed on a Way2Quran mirror whose files have damaged frames; badr-turki-r1 (mp3quran.net) and qul177-badr-al-turki (quranicaudio.com) replace it.",
-    "muhammad-abd-al-kareem": "Timed on a self-hosted copy of an IslamHouse recording (audio.mushaftajweed.com). The library only links to the publisher's own files; to be added once the timings point at IslamHouse's own file URLs."
+    "muhammad-abd-al-kareem": "Timed on a self-hosted copy (audio.mushaftajweed.com). The library only links to the publisher's own files; muhammad-abd-al-kareem-r1, timed on IslamHouse.com's own files of the same recording (item 85455), takes its place."
   },
   "exclude_hosts": {
     "_why": "Quran Foundation's developer terms (dated 2026-11-20, api-docs.quran.foundation/legal/developer-terms) count recordings on these hosts as QF Content even when fetched directly, and restrict derived materials, public redistribution and use to develop ML models; quranicaudio.com/about says personal, non-commercial use only. Timings made on these files stay out of the public library until Melissa decides (or QF agrees).",
@@ -69,6 +69,7 @@
     "sudais": "Abdur-Rahman As-Sudais",
     "shuraym": "Saud Ash-Shuraym",
     "shatri": "Abu Bakr Al-Shatri",
+    "muhammad-abd-al-kareem": "Muhammad Abd Al-Kareem",
     "abubakr-shatri": "Abu Bakr Al-Shatri",
     "abdulrahman-sudais": "Abdur-Rahman As-Sudais",
     "mishary-alafasy": "Mishary Rashid Alafasy",
@@ -82,6 +83,7 @@
     "khalifa-tunaiji": "Khalifa Al-Tunaiji"
   },
   "reciter_ids": {
+    "muhammad-abd-al-kareem-r1": "muhammad-abd-al-kareem",
     "muhammad-al-luhaidan": "muhammad-luhaidan",
     "qul177-badr-al-turki": "badr-turki",
     "qf13-saad-alghamdi": "saad-alghamdi",

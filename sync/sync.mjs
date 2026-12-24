@@ -95,6 +95,7 @@ function sourceOf(meta) {
     return { name: "mp3quran.net", site: "https://mp3quran.net" };
   }
   if (host.endsWith("quranicaudio.com")) return { name: "quranicaudio.com", site: "https://quranicaudio.com" };
+  if (host.endsWith("islamhouse.com")) return { name: "islamhouse.com", site: "https://islamhouse.com" };
   return { name: host, site: `https://${host}` };
 }
 
